@@ -154,12 +154,13 @@ export const ADDONS: Addon[] = [
     },
     facts: [
       { k: "Licence", v: "The publisher's research-only licence: no commercial use. You read and accept it before anything downloads." },
-      { k: "Needs", v: "[GPU, disk and download size: to come from the builder]", placeholder: true },
+      // Unset until the builder sends them: an empty value renders nothing.
+      { k: "Needs", v: "" },
     ],
     ways: {
       Windows: {
         dash: "Research preview › SHARP",
-        cli: "[command line: to come from the builder]",
+        // cli: the command line, once the builder sends it.
       },
     },
     unavailable: "Available on Windows.",

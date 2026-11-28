@@ -41,7 +41,7 @@ function AddonCard({ a, os, data }: { a: Addon; os: Platform; data: DownloadsDat
         <p className="text-sm leading-relaxed text-text-secondary">{a.descOn?.[os] ?? a.desc}</p>
       </div>
       <dl className="grid grid-cols-[84px_minmax(0,1fr)] gap-x-3 gap-y-1.5 text-sm">
-        {a.facts.map((f) => (
+        {a.facts.filter((f) => f.v).map((f) => (
           <div key={f.k} className="contents">
             <dt className="text-text-secondary">{f.k}</dt>
             <dd className={f.placeholder ? "text-warning" : "text-text-primary"}>{f.v}</dd>
