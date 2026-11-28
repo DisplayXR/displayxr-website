@@ -42,8 +42,10 @@
     "date": "2026-11-28",
     "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.11.5",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-gaussiansplat@v1.29.11",
