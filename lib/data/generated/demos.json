@@ -20,8 +20,8 @@
     "type": "3d",
     "icon": "/demos/displayxr-demo-modelviewer/model_viewer_icon.png",
     "repoUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.39.1",
-    "tag": "v0.39.1"
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.39.2",
+    "tag": "v0.39.2"
   },
   {
     "id": "earthview",
@@ -44,8 +44,8 @@
     "type": "3d",
     "icon": "/demos/displayxr-demo-gaussiansplat/icon.png",
     "repoUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.11",
-    "tag": "v1.29.11"
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.12",
+    "tag": "v1.29.12"
   },
   {
     "id": "mediaplayer",

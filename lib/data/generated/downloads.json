@@ -163,28 +163,23 @@
     {
       "id": "gauss_demo",
       "repo": "displayxr-demo-gaussiansplat",
-      "version": "1.29.11",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.11",
+      "version": "1.29.12",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.12",
       "files": {
         "Windows": {
-          "file": "DisplayXRGaussianSplatSetup-1.29.11.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.11/DisplayXRGaussianSplatSetup-1.29.11.exe",
-          "size": 6465992
+          "file": "DisplayXRGaussianSplatSetup-1.29.12.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.12/DisplayXRGaussianSplatSetup-1.29.12.exe",
+          "size": 6374729
         },
         "macOS": {
-          "file": "DisplayXRGaussianSplat-1.29.11.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.11/DisplayXRGaussianSplat-1.29.11.pkg",
-          "size": 8161132
-        },
-        "Linux": {
-          "file": "displayxr-gaussiansplat_1.29.11_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.11/displayxr-gaussiansplat_1.29.11_amd64.deb",
-          "size": 5651528
+          "file": "DisplayXRGaussianSplat-1.29.12.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.12/DisplayXRGaussianSplat-1.29.12.pkg",
+          "size": 8214538
         },
         "Android": {
-          "file": "DisplayXRGaussianSplat-1.29.11.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.11/DisplayXRGaussianSplat-1.29.11.apk",
-          "size": 7783781
+          "file": "DisplayXRGaussianSplat-1.29.12.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.12/DisplayXRGaussianSplat-1.29.12.apk",
+          "size": 7783777
         }
       }
     },
