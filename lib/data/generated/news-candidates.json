@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-demo-avatar@v0.14.7",
+    "repo": "displayxr-demo-avatar",
+    "tag": "v0.14.7",
+    "title": "v0.14.7",
+    "date": "2026-11-28",
+    "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.14.7",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-earthview@v0.11.4",
     "repo": "displayxr-demo-earthview",
     "tag": "v0.11.4",
@@ -22,6 +33,17 @@
       "Linux: enable `XR_DXR_workspace_client_input`, so EarthView receives mouse and keyboard input while running under a workspace controller (#92)"
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-demo-earthview@v0.11.5",
+    "repo": "displayxr-demo-earthview",
+    "tag": "v0.11.5",
+    "title": "v0.11.5",
+    "date": "2026-11-28",
+    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.11.5",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-demo-gaussiansplat@v1.29.11",
@@ -786,22 +808,6 @@
     "looksMechanical": true
   },
   {
-    "id": "displayxr-demo-avatar@v0.14.3",
-    "repo": "displayxr-demo-avatar",
-    "tag": "v0.14.3",
-    "title": "v0.14.3",
-    "date": "2026-10-11",
-    "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.14.3",
-    "prerelease": false,
-    "featureLines": [
-      "**Depth-aware cursor** (live on macOS; wired on Windows/Linux, active once the runtime draws in display-zones frames): the runtime draws the pointer just in front of the tiger where it pops out of the glass, using `XR_DXR_cursor_depth` w…",
-      "**Smoother Vulkan frame pacing on every platform.** The renderer now submits once per frame with 3 frames in flight (`dxr::VkFrameRing` from displayxr-common). On the NP02J tablet it goes from 29.5 to 31.9 fps; the phone is capped by vsy…",
-      "Depth-aware cursor (`XR_DXR_cursor_depth` v6, displayxr-common v2.29.0 `dxr::CursorDepth`): a BVH ray cast per rigid cluster that follows node and skin animation. It is wired on Windows/Linux through the zone-scoped rig locate, and stays…",
-      "Android: client AAR pinned to v2.34.0, which ships the `VK_LAYER_DXR_queue_lock` layer (60 Hz face refresh, displayxr-runtime#1905). (#115)"
-    ],
-    "looksMechanical": false
-  },
-  {
     "id": "displayxr-demo-earthview@v0.11.2",
     "repo": "displayxr-demo-earthview",
     "tag": "v0.11.2",
@@ -880,17 +886,6 @@
     "title": "DisplayXR Unity Samples v2.3.0",
     "date": "2026-10-03",
     "url": "https://github.com/DisplayXR/displayxr-unity-samples/releases/tag/v2.3.0",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-earthview@v0.11.1",
-    "repo": "displayxr-demo-earthview",
-    "tag": "v0.11.1",
-    "title": "v0.11.1",
-    "date": "2026-10-02",
-    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.11.1",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
