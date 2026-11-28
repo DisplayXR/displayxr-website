@@ -64,8 +64,10 @@
     "date": "2026-11-28",
     "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.12",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-modelviewer@v0.39.1",
