@@ -18,8 +18,10 @@
     "date": "2026-11-28",
     "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.14.7",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-earthview@v0.11.4",
@@ -90,8 +92,10 @@
     "date": "2026-11-28",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.39.2",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-installer@v2.9.46",
@@ -100,6 +104,17 @@
     "title": "DisplayXR v2.9.46",
     "date": "2026-11-28",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.46",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-installer@v2.9.47",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.47",
+    "title": "DisplayXR v2.9.47",
+    "date": "2026-11-28",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.47",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -233,17 +248,6 @@
       "Pins displayxr-common v2.37.0 (#196)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.44",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.44",
-    "title": "DisplayXR v2.9.44",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.44",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-installer@v2.9.45",
