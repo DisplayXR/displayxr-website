@@ -64,7 +64,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "Are the installers signed?",
-        a: "Yes, the official Windows installers are code-signed and the macOS packages are signed and notarized. The one exception today is the macOS all-in-one bundle package, so on a Mac you may see a warning for that one. Builds you make yourself from source are unsigned.",
+        a: "Yes, the official Windows installers are code-signed and the macOS packages are signed and notarized. That includes the all-in-one installer on every system, from version 2.9.47. Builds you make yourself from source are unsigned.",
       },
       {
         q: "Does eye tracking send my camera images anywhere?",
