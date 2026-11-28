@@ -233,7 +233,7 @@ export const NEWS: NewsItem[] = [
     tier: "list",
     headline: "An open-model converter, so every box can do 2D to 3D",
     blurb:
-      "The first release of the open-model conversion provider runs depth models on ONNX Runtime (DirectML with CPU fallback on Windows, CPU on Linux) and needs no vendor module; models are fetched by the runtime's model store on first use. First release, and the Windows installer is unsigned.",
+      "The first release of the open-model conversion provider runs depth models on ONNX Runtime (DirectML with CPU fallback on Windows, CPU on Linux) and needs no vendor module; models are fetched by the runtime's model store on first use. First release, and the Windows installer is unsigned (signed as of 0.2.2).",
     href: "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.1.0",
   },
   {

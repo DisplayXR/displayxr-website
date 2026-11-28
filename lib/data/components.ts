@@ -160,7 +160,6 @@ export const componentClasses: ComponentClass[] = [
         role: "reference",
         note: "Depth models on ONNX Runtime (DirectML on Windows, CPU elsewhere), so every box has a converter without a vendor module. Models come from the runtime's model store.",
         href: REPO_URLS.conversionOpen,
-        chip: { label: "build-verified", title: "First release; the installer is unsigned" },
       },
       {
         name: "Conversion template",
