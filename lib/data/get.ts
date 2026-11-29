@@ -188,6 +188,19 @@ export const ADDONS: Addon[] = [
     follow: "displayxr-tracking-open",
     upcoming: true,
   },
+  // No shipping stylus provider (David, 2026-11-28): only the pen interaction
+  // profile and the sim-stylus reference exist. No version, no download, and
+  // no claim that any particular pen works today.
+  {
+    id: "stylus",
+    name: "Stylus",
+    badge: { label: "Coming soon", tone: "soon" },
+    desc: "Draw and point in 3D apps with a pen, on the glass or above it.",
+    facts: [],
+    ways: {},
+    later: "Not released yet.",
+    upcoming: true,
+  },
 ];
 
 /** "Individual installers" rows, in bundle order, keyed to downloads.json parts. */
