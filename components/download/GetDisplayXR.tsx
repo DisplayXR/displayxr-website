@@ -69,7 +69,7 @@ function AddonCard({ a, os, data }: { a: Addon; os: Platform; data: DownloadsDat
         {way?.cli && (
           <details className="text-sm text-text-secondary">
             <summary className="flex min-h-[44px] cursor-pointer items-center">Command line</summary>
-            <code className="mt-1 block whitespace-pre-wrap rounded-md border border-border bg-background p-3 font-mono text-xs text-warning">{way.cli}</code>
+            <code className="mt-1 block whitespace-pre-wrap rounded-md border border-border bg-background p-3 font-mono text-xs text-text-primary">{way.cli}</code>
           </details>
         )}
         {!any && (
