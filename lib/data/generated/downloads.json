@@ -91,18 +91,18 @@
     {
       "id": "leia_plugin",
       "repo": "displayxr-leia-plugin",
-      "version": "2.24.2",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.24.2",
+      "version": "2.25.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.25.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaSRSetup-2.24.2.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.24.2/DisplayXRLeiaSRSetup-2.24.2.exe",
-          "size": 873328
+          "file": "DisplayXRLeiaSRSetup-2.25.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.25.0/DisplayXRLeiaSRSetup-2.25.0.exe",
+          "size": 768749
         },
         "Linux": {
-          "file": "displayxr-leia-sr_2.24.2_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.24.2/displayxr-leia-sr_2.24.2_amd64.deb",
-          "size": 194578
+          "file": "displayxr-leia-sr_2.25.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.25.0/displayxr-leia-sr_2.25.0_amd64.deb",
+          "size": 195786
         }
       }
     },
