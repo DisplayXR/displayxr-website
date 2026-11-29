@@ -6,7 +6,7 @@
       "Windows": {
         "file": "DisplayXRBundle-2.9.47.exe",
         "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.47/DisplayXRBundle-2.9.47.exe",
-        "size": 162703274
+        "size": 162713856
       },
       "macOS": {
         "file": "DisplayXRBundle-2.9.47.pkg",
@@ -344,8 +344,8 @@
       "id": "ultraleap",
       "repo": "displayxr-ultraleap",
       "repoUrl": "https://github.com/DisplayXR/displayxr-ultraleap",
-      "version": null,
-      "releaseUrl": null,
+      "version": "0.1.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.1.0",
       "files": {}
     }
   ]

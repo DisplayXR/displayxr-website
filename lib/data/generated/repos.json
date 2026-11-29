@@ -195,6 +195,13 @@
     "archived": false
   },
   {
+    "name": "displayxr-media",
+    "description": "dxrmedia: reference writer/reader for the DisplayXR stereo media format (MPF stereo stills + SBS video with dxr XMP)",
+    "url": "https://github.com/DisplayXR/displayxr-media",
+    "topics": [],
+    "archived": false
+  },
+  {
     "name": "displayxr-models",
     "description": "Content-addressed ONNX model blobs for DisplayXR Convert-to-3D (permissive licences only)",
     "url": "https://github.com/DisplayXR/displayxr-models",
