@@ -27,7 +27,7 @@ export const PLAY_PORTING_GUIDE = `${PLAY_ANDROID_REPO}/blob/main/docs/android-g
 // Rules: "based on Dolphin", never implying the Dolphin team endorses it; no
 // console-maker marks; no games, BIOS or firmware shipped or linked; no
 // performance numbers. Not in GAMES (it is not a game), not in the
-// display-makers band, not in /catalog (OEM-facing).
+// display-makers band (OEM-facing).
 export const DOLPHIN_REPO = "https://github.com/DisplayXR/dolphin";
 export const DOLPHIN_RELEASES = `${DOLPHIN_REPO}/releases`;
 export const DOLPHIN_RELEASE = `${DOLPHIN_RELEASES}/tag/v0.1.0`;

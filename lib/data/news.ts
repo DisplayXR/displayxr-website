@@ -108,7 +108,7 @@ export const NEWS_KIND_LABELS: Record<NewsKind, string> = {
 export const NEWS: NewsItem[] = [
   {
     id: "play-dolphin-3d",
-    date: "2026-12-09",
+    date: "2026-11-28",
     kind: "product",
     tier: "list",
     headline: "Dolphin 3D for Android: an emulator with a DisplayXR output",
