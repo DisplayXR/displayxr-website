@@ -346,7 +346,27 @@
       "repoUrl": "https://github.com/DisplayXR/displayxr-ultraleap",
       "version": "0.1.0",
       "releaseUrl": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.1.0",
-      "files": {}
+      "files": {
+        "Windows": {
+          "file": "DisplayXRUltraleapSetup-0.1.0.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.1.0/DisplayXRUltraleapSetup-0.1.0.0.exe",
+          "size": 225088
+        }
+      }
+    },
+    {
+      "id": "model_builder",
+      "repo": "displayxr-conversion-open",
+      "repoUrl": "https://github.com/DisplayXR/displayxr-conversion-open",
+      "version": "1.0.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.0.0",
+      "files": {
+        "Windows": {
+          "file": "DisplayXRModelBuilderSetup-1.0.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.0.0/DisplayXRModelBuilderSetup-1.0.0.exe",
+          "size": 245287240
+        }
+      }
     }
   ]
 }

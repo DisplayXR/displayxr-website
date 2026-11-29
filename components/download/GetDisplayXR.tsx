@@ -47,9 +47,9 @@ function AddonCard({ a, os, data }: { a: Addon; os: Platform; data: DownloadsDat
             <dd className={f.placeholder ? "text-warning" : "text-text-primary"}>{f.v}</dd>
           </div>
         ))}
-        {gen?.version && (
+        {gen?.version && !a.upcoming && (
           <>
-            <dt className="text-text-secondary">Version</dt>
+            <dt className="text-text-secondary">{a.versionLabel ?? "Version"}</dt>
             <dd className="font-mono text-text-primary">{gen.version}</dd>
           </>
         )}
@@ -62,7 +62,7 @@ function AddonCard({ a, os, data }: { a: Addon; os: Platform; data: DownloadsDat
         )}
         {file && (
           <div className="flex flex-wrap items-center gap-3">
-            <DlLink f={file} label={way?.dash ? `Or download for ${os}` : `Download for ${os}`} primary={!way?.dash} className="text-sm" />
+            <DlLink f={file} label={way?.downloadLabel ?? (way?.dash ? `Or download for ${os}` : `Download for ${os}`)} primary={!way?.dash} className="text-sm" />
             <span className="text-xs text-text-secondary">{formatSize(file.size)}</span>
           </div>
         )}

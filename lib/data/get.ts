@@ -91,13 +91,17 @@ export type AddonWay = {
   dash?: string;
   /** Offer the generated release file for this OS. */
   download?: boolean;
+  /** Link text for that file, when it is not the add-on itself. */
+  downloadLabel?: string;
   cli?: string;
 };
 
 export type Addon = {
   id: string; // anchor: #addon-<id>
   /** downloads.json addon id that supplies version and files, if any. */
-  gen?: "shell" | "tracking_open" | "ultraleap";
+  gen?: "shell" | "tracking_open" | "ultraleap" | "model_builder";
+  /** Label for the generated version row, when it is not the add-on's own. */
+  versionLabel?: string;
   name: string;
   badge: { label: string; tone: "who" | "research" | "soon" };
   desc: string;
@@ -145,6 +149,10 @@ export const ADDONS: Addon[] = [
   },
   {
     id: "sharp",
+    // The download is OUR model builder, never the model: SHARP itself has no
+    // download button. The builder link stays secondary to the Dashboard route.
+    gen: "model_builder",
+    versionLabel: "Model builder",
     name: "SHARP photo-to-3D",
     badge: { label: "Research preview · non-commercial", tone: "research" },
     desc: "A research model that turns a single photo into a 3D scene. Your computer downloads the original model from its publisher and prepares it locally. We don't host it.",
@@ -157,11 +165,13 @@ export const ADDONS: Addon[] = [
       // From model-builder-v1.0.0 (2026-11-28). The builder is a separate,
       // optional install; no download button for it until its catalog row lands.
       // Not yet: Linux (.deb unreleased), macOS (later), `--model auto`.
-      { k: "Needs", v: "Windows, with its 2D-to-3D conversion, plus the model builder: a separate, optional install from the Dashboard. About 12 GB of free memory and 12 GB of free disk space during the one-time build on your computer, and an internet connection for the one-time model download." },
+      { k: "Needs", v: "Windows, with its 2D-to-3D conversion, plus the model builder: a separate, optional install, from the Dashboard or the link below. About 12 GB of free memory and 12 GB of free disk space during the one-time build on your computer, and an internet connection for the one-time model download." },
     ],
     ways: {
       Windows: {
         dash: "Research preview › SHARP",
+        download: true,
+        downloadLabel: "Or get the model builder for Windows",
         cli: "displayxr-cli conv models fetch dxr-open-sharp --model sharp-int4-1536 --accept-license apple-amlr",
       },
     },

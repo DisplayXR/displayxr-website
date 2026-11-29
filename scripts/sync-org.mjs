@@ -322,6 +322,9 @@ const ADDONS = [
   { id: "shell", vkey: "shell", repo: "displayxr-shell-releases" },
   { id: "tracking_open", vkey: null, repo: "displayxr-tracking-open" },
   { id: "ultraleap", vkey: "ultraleap", repo: "displayxr-ultraleap" },
+  // Shares its repo with the open converter (v* tags), so pick by tag prefix.
+  // The runtime catalog row `open-conversion-model-builder` pins it (runtime #2890).
+  { id: "model_builder", vkey: null, repo: "displayxr-conversion-open", tagPrefix: "model-builder-v" },
 ];
 
 async function buildDownloads(versions) {
@@ -362,7 +365,21 @@ async function buildDownloads(versions) {
   }
   const addons = [];
   for (const a of ADDONS) {
-    const rel = await resolve(a.repo, a.vkey ? versions[a.vkey] : null);
+    let rel;
+    if (a.tagPrefix) {
+      let tag = null;
+      try {
+        const list = await api(`/repos/${ORG}/${a.repo}/releases?per_page=50`);
+        tag = (Array.isArray(list) ? list : []).find((r) => !r.draft && !r.prerelease && r.tag_name.startsWith(a.tagPrefix))?.tag_name || null;
+      } catch (e) {
+        warn(`${a.repo}: releases — ${e.message}`);
+      }
+      rel = tag ? await releaseFull(a.repo, tag) : null;
+      if (rel) rel.version = rel.tag.slice(a.tagPrefix.length);
+      else warn(`${a.repo}: no ${a.tagPrefix}* release`);
+    } else {
+      rel = await resolve(a.repo, a.vkey ? versions[a.vkey] : null);
+    }
     addons.push({
       id: a.id, repo: a.repo,
       repoUrl: `https://github.com/${ORG}/${a.repo}`,
