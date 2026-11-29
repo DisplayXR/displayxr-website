@@ -17,6 +17,22 @@
     "title": "v0.1.0",
     "date": "2026-11-29",
     "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.1.0",
+    "prerelease": true,
+    "featureLines": [
+      "The Ultraleap hands input provider moves out of the runtime and ships as an opt-in component of its own. With an Ultraleap / Leap Motion camera on the desk, your hands show up in DisplayXR apps as a pair of OpenXR controllers and as `XR_…",
+      "Palm pose → grip / aim, pinch → select, grab → menu (`khr/simple_controller`), plus the 26-joint hand set. Hands are placed relative to the display.",
+      "LeapC is bound at run time by absolute path from the Ultraleap install. Nothing of Ultraleap's is shipped. Non-default location: `displayxr-cli input set ultraleap LEAPC_PATH <folder>`.",
+      "Every knob is a setting: `displayxr-cli input options ultraleap`."
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-ultraleap@v0.1.1",
+    "repo": "displayxr-ultraleap",
+    "tag": "v0.1.1",
+    "title": "v0.1.1",
+    "date": "2026-11-29",
+    "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.1.1",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
