@@ -37,6 +37,23 @@
     "date": "2026-11-30",
     "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.4",
     "prerelease": false,
+    "featureLines": [
+      "Upgrading no longer fails while the provider is in use. The installer now closes the running conversion host through Windows Restart Manager (runtime spec §3.8 steps 2, 3 and 5), installs, and lets the service start a fresh host.",
+      "**Before:** v0.2.3 and earlier aborted with exit 2 whenever a host was running, silently under `/S`.",
+      "**Now:** conversion pauses for about 2 s (`WARMING(updating)`), with no service restart and no lost sessions.",
+      "The uninstaller does the same.",
+      "If the DisplayXR service itself maps the provider (an in-service hosting), the installer closes nothing and logs why."
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.70.13",
+    "repo": "displayxr-runtime",
+    "tag": "v2.70.13",
+    "title": "v2.70.13",
+    "date": "2026-11-30",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.13",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -407,19 +424,6 @@
     "prerelease": false,
     "featureLines": [
       "Same code as v2.70.10. Picks up the Leia SR plug-in v2.24.2 pin for the Android Leia runtime APK (v2.70.10 was tagged before that pin landed, so its Leia APK embeds plug-in 2.24.1). Windows, macOS and Linux are unchanged from v2.70.10."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.70.9",
-    "repo": "displayxr-runtime",
-    "tag": "v2.70.9",
-    "title": "DisplayXR Runtime v2.70.9",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.9",
-    "prerelease": false,
-    "featureLines": [
-      "The Leia Android runtime APK now ships with Leia plug-in v2.24.1. This release also fixes several things: `displayxr-cli status` now reports the 3D mode correctly, a Windows app no longer waits forever when it connects to the service, ca…"
     ],
     "looksMechanical": false
   },
