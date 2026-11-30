@@ -107,16 +107,17 @@ export function Navbar() {
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
+            {/* v3 lockup: mark + wordmark in one vector. The SVG carries 8px of
+                padding at this size, so -ml-2 keeps the mark on the old edge. */}
             <Image
-              src="/logos/displayxr-logo.png"
+              src="/logos/displayxr-lockup-dark.svg"
               alt="DisplayXR"
-              width={32}
-              height={32}
-              className="rounded transition-transform duration-200 group-hover:scale-105"
+              width={135}
+              height={48}
+              priority
+              unoptimized
+              className="-ml-2 h-12 w-auto transition-transform duration-200 group-hover:scale-105"
             />
-            <span className="text-lg font-semibold text-text-primary">
-              DisplayXR
-            </span>
           </Link>
 
           {/* Desktop nav. Seven tabs need about 870px beside the logo and the
