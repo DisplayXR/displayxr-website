@@ -47,15 +47,35 @@
     "looksMechanical": false
   },
   {
-    "id": "displayxr-runtime@v2.70.13",
-    "repo": "displayxr-runtime",
-    "tag": "v2.70.13",
-    "title": "v2.70.13",
+    "id": "displayxr-conversion-open@v0.2.5",
+    "repo": "displayxr-conversion-open",
+    "tag": "v0.2.5",
+    "title": "v0.2.5",
     "date": "2026-11-30",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.13",
+    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.5",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
+  },
+  {
+    "id": "displayxr-runtime@v2.70.13",
+    "repo": "displayxr-runtime",
+    "tag": "v2.70.13",
+    "title": "DisplayXR Runtime v2.70.13",
+    "date": "2026-11-30",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.13",
+    "prerelease": false,
+    "featureLines": [
+      "`displayxr-cli conv models fetch / cancel / remove / prune / license` now tell the running service (a conversion re-select poke), so a model built or fetched while the service runs — e.g. the SHARP model behind the DisplayXR Browser's Ex…",
+      "feat(stereo-camera): v8 — the calibration reports its source (FACTORY / MEASURED / UNKNOWN) (a639cedac)",
+      "feat(stereo-camera): a plug-in calibration that changes while the service runs is re-read and signalled (033730210)",
+      "feat(stereo-camera): v8 — rightFromLeft convention stated; vertical refinement for RAW consumers (86ff6dd5c)",
+      "feat(stereo-camera): v8 — lossy-still flag, unknown mode rates, per-eye times, pair focus default (79047d973)",
+      "feat(stereo-camera): v8 — one HORIZONTAL field of view per camera; controls hold lost when withheld (e7c36ee01)",
+      "feat(stereo-camera): v8 sim_display fake + `displayxr-cli camera modes / set / still` (e40113990)",
+      "feat(stereo-camera): v8 service, IPC and OpenXR entry points — modes, controls, stills (2dd5d3067)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-conversion-open@model-builder-v1.0.0",
@@ -259,17 +279,6 @@
     "title": "v0.5.8",
     "date": "2026-11-27",
     "url": "https://github.com/DisplayXR/displayxr-mcp/releases/tag/v0.5.8",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-conversion-open@v0.2.2",
-    "repo": "displayxr-conversion-open",
-    "tag": "v0.2.2",
-    "title": "v0.2.2",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.2",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
