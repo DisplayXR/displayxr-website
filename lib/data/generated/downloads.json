@@ -39,7 +39,12 @@
       "Windows": {
         "file": "DisplayXR-Browser-Setup-1.11.0.exe",
         "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.11.0/DisplayXR-Browser-Setup-1.11.0.exe",
-        "size": 222202360
+        "size": 222202368
+      },
+      "macOS": {
+        "file": "DisplayXR-Browser-1.11.0-mac-arm64.dmg",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.11.0/DisplayXR-Browser-1.11.0-mac-arm64.dmg",
+        "size": 221165636
       },
       "Linux": {
         "file": "displayxr-browser_1.11.0-1_amd64.deb",
@@ -104,18 +109,18 @@
     {
       "id": "conversion_open",
       "repo": "displayxr-conversion-open",
-      "version": "0.2.3",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.3",
+      "version": "0.2.4",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.4",
       "files": {
         "Windows": {
-          "file": "DisplayXROpenConversionSetup-0.2.3.exe",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.2.3/DisplayXROpenConversionSetup-0.2.3.exe",
-          "size": 50874805
+          "file": "DisplayXROpenConversionSetup-0.2.4.exe",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.2.4/DisplayXROpenConversionSetup-0.2.4.exe",
+          "size": 50876764
         },
         "Linux": {
-          "file": "displayxr-open-conversion_0.2.3_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.2.3/displayxr-open-conversion_0.2.3_amd64.deb",
-          "size": 36571572
+          "file": "displayxr-open-conversion_0.2.4_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.2.4/displayxr-open-conversion_0.2.4_amd64.deb",
+          "size": 36571404
         }
       }
     },

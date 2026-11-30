@@ -18,6 +18,25 @@
     "date": "2026-11-30",
     "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.3",
     "prerelease": false,
+    "featureLines": [
+      "The SHARP pack (`dxr-open-sharp`) now names the signed **DisplayXR Model Builder** as its local build tool, so `displayxr-cli conv models fetch dxr-open-sharp --model <name> --accept-license apple-amlr` (or the Dashboard's Build button) …",
+      "The pack's licence text (`dxr-open-sharp.apple-amlr.txt`) now ships next to it, so the licence can be shown and accepted offline.",
+      "Linux: a system-wide `.deb` alongside the per-user tarball.",
+      "SHARP pack: `local_build` recipe, variant, tool and source pins for the model builder (#14)",
+      "Linux `.deb` package (#16)",
+      "Installer and uninstaller are signed when built with `SIGN_CMD` (#13)",
+      "Requires runtime v2.70.12 or later for builder-backed fetches."
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-conversion-open@v0.2.4",
+    "repo": "displayxr-conversion-open",
+    "tag": "v0.2.4",
+    "title": "v0.2.4",
+    "date": "2026-11-30",
+    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.4",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -422,17 +441,6 @@
     "title": "DisplayXR Browser v1.10.8",
     "date": "2026-11-25",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.10.8",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-conversion-open@v0.2.1",
-    "repo": "displayxr-conversion-open",
-    "tag": "v0.2.1",
-    "title": "v0.2.1",
-    "date": "2026-11-25",
-    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.1",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
