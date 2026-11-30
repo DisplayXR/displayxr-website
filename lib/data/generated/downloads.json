@@ -33,28 +33,23 @@
   },
   "runtimeVersion": "2.70.12",
   "browser": {
-    "version": "1.10.8",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.10.8",
+    "version": "1.11.0",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.11.0",
     "files": {
       "Windows": {
-        "file": "DisplayXR-Browser-Setup-1.10.8.exe",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.10.8/DisplayXR-Browser-Setup-1.10.8.exe",
-        "size": 222037464
-      },
-      "macOS": {
-        "file": "DisplayXR-Browser-1.10.8-mac-arm64.dmg",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.10.8/DisplayXR-Browser-1.10.8-mac-arm64.dmg",
-        "size": 220987621
+        "file": "DisplayXR-Browser-Setup-1.11.0.exe",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.11.0/DisplayXR-Browser-Setup-1.11.0.exe",
+        "size": 222202360
       },
       "Linux": {
-        "file": "displayxr-browser_1.10.8-1_amd64.deb",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.10.8/displayxr-browser_1.10.8-1_amd64.deb",
-        "size": 137423772
+        "file": "displayxr-browser_1.11.0-1_amd64.deb",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.11.0/displayxr-browser_1.11.0-1_amd64.deb",
+        "size": 137501876
       },
       "Android": {
-        "file": "DisplayXR-Browser-1.10.8-android-arm64.apk",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.10.8/DisplayXR-Browser-1.10.8-android-arm64.apk",
-        "size": 353150733
+        "file": "DisplayXR-Browser-1.11.0-android-arm64.apk",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.11.0/DisplayXR-Browser-1.11.0-android-arm64.apk",
+        "size": 353298189
       }
     }
   },
@@ -97,7 +92,7 @@
         "Windows": {
           "file": "DisplayXRLeiaSRSetup-2.25.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.25.0/DisplayXRLeiaSRSetup-2.25.0.exe",
-          "size": 768749
+          "size": 875568
         },
         "Linux": {
           "file": "displayxr-leia-sr_2.25.0_amd64.deb",

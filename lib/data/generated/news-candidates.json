@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.11.0",
+    "repo": "displayxr-browser",
+    "tag": "v1.11.0",
+    "title": "DisplayXR Browser v1.11.0",
+    "date": "2026-11-30",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.11.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-conversion-open@model-builder-v1.0.0",
     "repo": "displayxr-conversion-open",
     "tag": "model-builder-v1.0.0",
@@ -18,8 +29,17 @@
     "date": "2026-11-29",
     "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.25.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Windows: a second selectable 3D mode, \"LeiaSR multi-viewer\"** — weaves for up to 4 simultaneously tracked viewers (#602).",
+      "**Per-view size now comes from SR's `srDisplayGetRecommendedViewScale`**, so render targets match what the SR runtime recommends; on older SR runtimes it falls back to the halved side-by-side texture size. SR SDK v2 pinned to 1.40.0.3810…",
+      "**Android stereo camera v8** — camera modes, controls and stills, a lens-phase lock, and 60 fps front-pair tracking-frame timing (#612).",
+      "Windows: \"LeiaSR multi-viewer\" 3D mode, weaving for up to 4 tracked viewers (#602)",
+      "SR: per-view size from `srDisplayGetRecommendedViewScale`, else the halved side-by-side texture size; SR SDK v2 pinned to 1.40.0.3810 (Windows) and 1.39.0.3803 (Linux) (#607)",
+      "Android stereo camera: spec v8 slots (modes, controls, stills) (#590), lossy-still flag and pair default focus",
+      "Android stereo camera: lens-phase lock (nearest-frame re-pairing, bounded restarts)",
+      "Android stereo camera: tracking-frame timing (60 fps front pair, physical stamp, capture timing, scan-out hand-over) (#612)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-ultraleap@v0.1.0",
@@ -597,19 +617,6 @@
     "featureLines": [
       "**Native log diagnostics for the editor Game-view mirror (#459, #480, #483).** The native log now says which mirror blit is used for the active graphics API and why one is not offered, why the blit did not draw on a given frame, which co…",
       "**Editor Game view: a D3D11 native mirror blit (#483).** The docked Game view on URP + D3D11 now shows the woven image through a native blit on D3D11, as it already did on D3D12. It draws no calibration marker, so the image position on D…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.10.5",
-    "repo": "displayxr-browser",
-    "tag": "v1.10.5",
-    "title": "DisplayXR Browser v1.10.5",
-    "date": "2026-11-19",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.10.5",
-    "prerelease": false,
-    "featureLines": [
-      "Auto-3D scripts updated to v0.7.6: support for PlayCanvas 2.24's CameraFrame and older PlayCanvas engines, with per-eye fog and scene depth (#365)"
     ],
     "looksMechanical": false
   },
