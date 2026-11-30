@@ -54,6 +54,20 @@
     "date": "2026-11-30",
     "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.5",
     "prerelease": false,
+    "featureLines": [
+      "**Installer fix (replaces v0.2.4's).** v0.2.4's Restart Manager step was unreliable: the holder count was never read back, so the installer sometimes crashed (`0xC0000005` in `System.dll`) or aborted with exit 2 while the conversion host…",
+      "**Explore after a local build.** When the store held no SHARP model, the splat capability fell back to int4 and moved to the CPU, and later warms re-picked the model only for that CPU backend. So the DirectML-only fp16 model built afterw…"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-installer@v2.9.48",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.48",
+    "title": "DisplayXR v2.9.48",
+    "date": "2026-11-30",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.48",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -373,17 +387,6 @@
       "Pins displayxr-common v2.37.0 (#196)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.45",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.45",
-    "title": "DisplayXR v2.9.45",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.45",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-leia-plugin@v2.24.1",
