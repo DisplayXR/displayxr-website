@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-browser@v1.11.1",
+    "repo": "displayxr-browser",
+    "tag": "v1.11.1",
+    "title": "DisplayXR Browser v1.11.1",
+    "date": "2026-11-30",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.11.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-conversion-open@v0.2.3",
     "repo": "displayxr-conversion-open",
     "tag": "v0.2.3",
@@ -570,17 +581,6 @@
     "looksMechanical": true
   },
   {
-    "id": "displayxr-browser@v1.10.6",
-    "repo": "displayxr-browser",
-    "tag": "v1.10.6",
-    "title": "DisplayXR Browser v1.10.6",
-    "date": "2026-11-23",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.10.6",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
     "id": "displayxr-leia-conversion@v0.1.0",
     "repo": "displayxr-leia-conversion",
     "tag": "v0.1.0",
@@ -904,7 +904,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.47",
+    "title": "Android tablet bundle (latest) — v2.9.48",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,

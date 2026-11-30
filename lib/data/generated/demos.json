@@ -42,7 +42,7 @@
     "description": "Interactive viewer for 3D Gaussian Splatting scenes (.spz / .ply). Drag-and-drop a scene or press L to load. Bundled with a butterfly demo scene.",
     "category": "demo",
     "type": "3d",
-    "icon": "/demos/displayxr-demo-gaussiansplat/icon.png",
+    "icon": "/demos/displayxr-demo-gaussiansplat/gaussian_splatting_icon.png",
     "repoUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat",
     "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.12",
     "tag": "v1.29.12"
