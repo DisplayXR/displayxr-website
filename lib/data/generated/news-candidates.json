@@ -39,6 +39,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-demo-gaussiansplat@v1.30.0",
+    "repo": "displayxr-demo-gaussiansplat",
+    "tag": "v1.30.0",
+    "title": "v1.30.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.30.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-conversion@v0.2.0",
     "repo": "displayxr-leia-conversion",
     "tag": "v0.2.0",
@@ -119,8 +130,11 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/tag/v2.5.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "New DisplayXR v3 app icon and installer artwork. The app is now named **DXR Shell** (it was DisplayXR Shell): installer, Apps & Features, Start menu and the workspace list.",
+      "The shell toggles with the service's hotkey, now **Ctrl+Shift+Space** by default (Control+Shift+Space on macOS)."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-tracking-open@v0.2.0",
@@ -445,24 +459,6 @@
     "prerelease": false,
     "featureLines": [
       "On macOS, a camera-rig scene now opens framed as the photograph wherever the window sits, including Retina and mixed-scale multi-monitor setups: the rest anchor is recomputed per frame instead of once at load."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-gaussiansplat@v1.29.9",
-    "repo": "displayxr-demo-gaussiansplat",
-    "tag": "v1.29.9",
-    "title": "v1.29.9",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.9",
-    "prerelease": false,
-    "featureLines": [
-      "On Windows, camera-rig scenes (a `.sog` carrying a `camera` block, such as a converted photo) now behave like the gallery's Spatial View:",
-      "The mouse wheel zooms about the focus, 1x to 2x, and eases back to rest once you stop scrolling.",
-      "A drag orbit relaxes back to the capture view when you release the button.",
-      "The window takes the photo's shape when the scene loads (same area, within the work area; plain windows only, never fullscreen, maximised or a launch-specified rect).",
-      "Camera-rig scenes zoom about the focus (1x-2x, relaxing to rest) and the window takes the photo's aspect on load (#167)",
-      "The camera rig's drag orbit relaxes to neutral on release (#167)"
     ],
     "looksMechanical": false
   },

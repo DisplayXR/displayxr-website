@@ -163,28 +163,18 @@
     {
       "id": "gauss_demo",
       "repo": "displayxr-demo-gaussiansplat",
-      "version": "1.29.12",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.12",
+      "version": "1.30.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.30.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRGaussianSplatSetup-1.29.12.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.12/DisplayXRGaussianSplatSetup-1.29.12.exe",
-          "size": 6466000
-        },
-        "macOS": {
-          "file": "DisplayXRGaussianSplat-1.29.12.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.12/DisplayXRGaussianSplat-1.29.12.pkg",
-          "size": 8214538
-        },
-        "Linux": {
-          "file": "displayxr-gaussiansplat_1.29.12_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.12/displayxr-gaussiansplat_1.29.12_amd64.deb",
-          "size": 5651522
+          "file": "DisplayXRGaussianSplatSetup-1.30.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/DisplayXRGaussianSplatSetup-1.30.0.exe",
+          "size": 6744555
         },
         "Android": {
-          "file": "DisplayXRGaussianSplat-1.29.12.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.12/DisplayXRGaussianSplat-1.29.12.apk",
-          "size": 7783777
+          "file": "DisplayXRGaussianSplat-1.30.0.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/DisplayXRGaussianSplat-1.30.0.apk",
+          "size": 7940631
         }
       }
     },
@@ -312,7 +302,7 @@
         "Windows": {
           "file": "DisplayXRShellSetup-2.5.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.0/DisplayXRShellSetup-2.5.0.exe",
-          "size": 21087465
+          "size": 19666552
         },
         "macOS": {
           "file": "DisplayXRShell-2.5.0.pkg",
