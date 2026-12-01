@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-leia-plugin@v2.26.0",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.26.0",
+    "title": "v2.26.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.26.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-runtime@v2.70.14",
     "repo": "displayxr-runtime",
     "tag": "v2.70.14",
@@ -29,12 +40,17 @@
     "id": "displayxr-runtime@v2.71.0",
     "repo": "displayxr-runtime",
     "tag": "v2.71.0",
-    "title": "v2.71.0",
+    "title": "DisplayXR Runtime v2.71.0",
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.71.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "\"DisplayXR\" is now the platform name, and the apps that run on it are named **DXR &lt;App&gt;**. The runtime keeps its name, **DisplayXR Runtime**. The dashboard is now **DXR Dashboard** (it was DisplayXR Dashboard): window title, tray i…",
+      "`setup-displayxr.bat --uninstall` now finds DisplayXR components by their fixed uninstall key or publisher, not by their display name. Installs of the Leia SR plug-in, the Leia conversion provider and the Ultraleap provider are still fou…",
+      "The component catalog and the provider registrations use the new names: DXR Leia SR Plug-in, DXR Browser, DXR Open Conversion, DXR Leia Conversion, DXR Ultraleap Hands, DXR Open Tracking, DXR Shell, DXR Model Builder, and DXR Sim Display…",
+      "Unchanged: install folders, registry keys, uninstall entries, binary and asset file names, and bundle ids. Existing installs upgrade in place."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.11.0",
@@ -561,21 +577,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.24.0",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.24.0",
-    "title": "v2.24.0",
-    "date": "2026-11-24",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.24.0",
-    "prerelease": false,
-    "featureLines": [
-      "**2D-to-3D conversion is now its own component.** The Leia SR plug-in no longer includes 2D-to-3D conversion. It now ships separately as the **Leia conversion** component. The DisplayXR bundle installs it for you; to install it on its ow…",
-      "**The Windows installer now needs DisplayXR runtime 2.70.5 or later.** Update the runtime first if you have an older one.",
-      "2D-to-3D conversion removed from the plug-in and moved to the separate Leia conversion component; the Windows installer requires DisplayXR runtime 2.70.5 or later (#555)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-unity@v2.38.2",
