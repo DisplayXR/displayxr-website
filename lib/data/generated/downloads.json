@@ -197,7 +197,7 @@
         "Windows": {
           "file": "DisplayXRModelViewerSetup-0.40.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.0/DisplayXRModelViewerSetup-0.40.0.exe",
-          "size": 10643241
+          "size": 10760088
         },
         "macOS": {
           "file": "DisplayXRModelViewer-0.40.0.pkg",
@@ -219,28 +219,18 @@
     {
       "id": "mediaplayer_demo",
       "repo": "displayxr-demo-mediaplayer",
-      "version": "1.24.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.24.0",
+      "version": "1.25.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.25.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRMediaPlayerSetup-1.24.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.24.0/DisplayXRMediaPlayerSetup-1.24.0.exe",
-          "size": 9511288
-        },
-        "macOS": {
-          "file": "DisplayXRMediaPlayer-1.24.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.24.0/DisplayXRMediaPlayer-1.24.0.pkg",
-          "size": 11530543
-        },
-        "Linux": {
-          "file": "displayxr-mediaplayer_1.24.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.24.0/displayxr-mediaplayer_1.24.0_amd64.deb",
-          "size": 9773262
+          "file": "DisplayXRMediaPlayerSetup-1.25.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.25.0/DisplayXRMediaPlayerSetup-1.25.0.exe",
+          "size": 8456799
         },
         "Android": {
-          "file": "DisplayXRMediaPlayer-1.24.0.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.24.0/DisplayXRMediaPlayer-1.24.0.apk",
-          "size": 6231638
+          "file": "DisplayXRMediaPlayer-1.25.0.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.25.0/DisplayXRMediaPlayer-1.25.0.apk",
+          "size": 5893678
         }
       }
     },

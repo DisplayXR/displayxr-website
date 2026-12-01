@@ -52,6 +52,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-demo-mediaplayer@v1.25.0",
+    "repo": "displayxr-demo-mediaplayer",
+    "tag": "v1.25.0",
+    "title": "v1.25.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.25.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.40.0",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.40.0",
@@ -59,8 +70,10 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.40.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "New DisplayXR v3 app icon and installer artwork. The app is now named **DXR Model Viewer** (it was DisplayXR Model Viewer Demo). The Windows installer also adds a desktop shortcut and removes the old \"3D Model Viewer\" shortcut."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-conversion@v0.2.0",
@@ -591,26 +604,6 @@
       "On Linux, the avatar now takes mouse and keyboard input while it runs inside the DisplayXR Shell workspace (#133).",
       "On Windows on ARM (Snapdragon / Adreno), the avatar no longer freezes as a flat 2D image when a D3D12 or OpenGL app runs beside it (#134).",
       "Linux: enable `XR_DXR_workspace_client_input` when the runtime advertises it, so the shell routes mouse and keyboard input to the app (#133)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-mediaplayer@pro-v0.11.0",
-    "repo": "displayxr-demo-mediaplayer",
-    "tag": "pro-v0.11.0",
-    "title": "Media Player Pro 0.11.0",
-    "date": "2026-11-25",
-    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/pro-v0.11.0",
-    "prerelease": false,
-    "featureLines": [
-      "The rig check measures more: a left/right zoom mismatch, colour per channel with a colour-difference overlay, and stills and top/bottom files as well as side-by-side video.",
-      "A live disparity readout, a cursor probe and a disparity heatmap.",
-      "A media browser you can turn on as the Open dialog on Windows.",
-      "Untagged files now open as 2D, and turning on conversion while a video is paused converts the frame on screen.",
-      "Rig check reads a left/right scale (zoom) mismatch (#277)",
-      "Rig check measures stills and top/bottom, and says why GPU frames are not measured (#274)",
-      "Rig check reads colour per channel, with a colour-difference overlay (#282)",
-      "Live disparity readout, cursor probe and heatmap (#279)"
     ],
     "looksMechanical": false
   },
