@@ -109,18 +109,18 @@
     {
       "id": "conversion_open",
       "repo": "displayxr-conversion-open",
-      "version": "0.2.5",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.5",
+      "version": "0.3.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.3.0",
       "files": {
         "Windows": {
-          "file": "DisplayXROpenConversionSetup-0.2.5.exe",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.2.5/DisplayXROpenConversionSetup-0.2.5.exe",
-          "size": 50951472
+          "file": "DisplayXROpenConversionSetup-0.3.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.0/DisplayXROpenConversionSetup-0.3.0.exe",
+          "size": 51124813
         },
         "Linux": {
-          "file": "displayxr-open-conversion_0.2.5_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.2.5/displayxr-open-conversion_0.2.5_amd64.deb",
-          "size": 36571574
+          "file": "displayxr-open-conversion_0.3.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.0/displayxr-open-conversion_0.3.0_amd64.deb",
+          "size": 36919418
         }
       }
     },
@@ -346,7 +346,13 @@
       "repoUrl": "https://github.com/DisplayXR/displayxr-ultraleap",
       "version": "0.2.0",
       "releaseUrl": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.0",
-      "files": {}
+      "files": {
+        "Windows": {
+          "file": "DisplayXRUltraleapSetup-0.2.0.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.2.0/DisplayXRUltraleapSetup-0.2.0.0.exe",
+          "size": 513464
+        }
+      }
     },
     {
       "id": "model_builder",

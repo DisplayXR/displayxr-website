@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-conversion-open@v0.3.0",
+    "repo": "displayxr-conversion-open",
+    "tag": "v0.3.0",
+    "title": "v0.3.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.3.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-earthview@sample-data-paris-1",
     "repo": "displayxr-demo-earthview",
     "tag": "sample-data-paris-1",
@@ -77,8 +88,11 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "New DisplayXR v3 app icon and installer artwork. The provider is now named **DXR Ultraleap Hands** (it was DisplayXR Ultraleap Hands), in Apps & Features, the installer, `displayxr-cli input list` and the DXR Dashboard.",
+      "Unchanged: install folder, registry keys, the uninstall entry and file names. An existing install upgrades in place. Built at DisplayXR Runtime v2.70.12; the verified runtime range is in `ultraleap-hands.catalog.json` (currently 2.70.12 …"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.11.0",
@@ -182,17 +196,6 @@
       "feat(stereo-camera): v8 service, IPC and OpenXR entry points — modes, controls, stills (2dd5d3067)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-conversion-open@model-builder-v1.0.0",
-    "repo": "displayxr-conversion-open",
-    "tag": "model-builder-v1.0.0",
-    "title": "DisplayXR Model Builder 1.0.0 (research preview)",
-    "date": "2026-11-29",
-    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.0.0",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-leia-plugin@v2.25.0",
