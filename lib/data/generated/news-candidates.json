@@ -74,8 +74,11 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-mcp/releases/tag/v0.6.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "New DisplayXR v3 app icon and installer artwork. The package is now named **DXR MCP Tools** (it was DisplayXR MCP Tools), in Apps & Features, the installer and the macOS package.",
+      "Unchanged: library, adapter and pipe names, the MCP server name, install folders and file names. An existing install upgrades in place."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.70.14",
@@ -107,6 +110,17 @@
       "Unchanged: install folders, registry keys, uninstall entries, binary and asset file names, and bundle ids. Existing installs upgrade in place."
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-shell-releases@v2.5.0",
+    "repo": "displayxr-shell-releases",
+    "tag": "v2.5.0",
+    "title": "DisplayXR Shell v2.5.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/tag/v2.5.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-tracking-open@v0.2.0",
@@ -964,17 +978,6 @@
       "The first public set of reference scenes for 3D displays, built on open standards: OpenUSD, MaterialX / OpenPBR and glTF. Load any of them in the [DisplayXR model viewer](https://github.com/DisplayXR/displayxr-demo-modelviewer) **v0.35.0…"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-shell-releases@v2.3.2",
-    "repo": "displayxr-shell-releases",
-    "tag": "v2.3.2",
-    "title": "DisplayXR Shell v2.3.2",
-    "date": "2026-10-03",
-    "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/tag/v2.3.2",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-unity-samples@v2.3.0",
