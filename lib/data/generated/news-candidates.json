@@ -18,8 +18,11 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.2.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "New DisplayXR v3 app icon and installer artwork. The provider is now named **DXR Leia Conversion** (it was DisplayXR Leia Conversion Provider), in Apps & Features, the installer, `displayxr-cli conv list` and the DXR Dashboard.",
+      "Unchanged: install folder, registry keys, the uninstall entry and file names. An existing install upgrades in place. Use DisplayXR Runtime v2.71.0 or later, whose `setup-displayxr --uninstall` still finds the renamed entry."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-plugin@v2.26.0",
@@ -65,6 +68,17 @@
       "Unchanged: install folders, registry keys, uninstall entries, binary and asset file names, and bundle ids. Existing installs upgrade in place."
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-ultraleap@v0.2.0",
+    "repo": "displayxr-ultraleap",
+    "tag": "v0.2.0",
+    "title": "v0.2.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-browser@v1.11.0",
