@@ -2,7 +2,7 @@
   {
     "id": "avatar",
     "repo": "displayxr-demo-avatar",
-    "name": "3D Avatar",
+    "name": "Avatar",
     "description": "A transparent, click-through 3D avatar that floats over your desktop. The character is weaved in 3D; a flat 2D speech bubble sits beside it; clicks pass through to whatever is behind. W/S dolly with clipping at the display plane.",
     "category": "demo",
     "type": "3d",
@@ -10,18 +10,6 @@
     "repoUrl": "https://github.com/DisplayXR/displayxr-demo-avatar",
     "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.14.7",
     "tag": "v0.14.7"
-  },
-  {
-    "id": "modelviewer",
-    "repo": "displayxr-demo-modelviewer",
-    "name": "3D Model Viewer",
-    "description": "Interactive PBR viewer for 3D models (.glb / .gltf). Drag-and-drop a model or press L to load. Bundled with a demo model.",
-    "category": "demo",
-    "type": "3d",
-    "icon": "/demos/displayxr-demo-modelviewer/model_viewer_icon.png",
-    "repoUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.39.2",
-    "tag": "v0.39.2"
   },
   {
     "id": "earthview",
@@ -36,18 +24,6 @@
     "tag": "v0.11.5"
   },
   {
-    "id": "gaussiansplat",
-    "repo": "displayxr-demo-gaussiansplat",
-    "name": "Gaussian Splat Viewer",
-    "description": "Interactive viewer for 3D Gaussian Splatting scenes (.spz / .ply). Drag-and-drop a scene or press L to load. Bundled with a butterfly demo scene.",
-    "category": "demo",
-    "type": "3d",
-    "icon": "/demos/displayxr-demo-gaussiansplat/gaussian_splatting_icon.png",
-    "repoUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.12",
-    "tag": "v1.29.12"
-  },
-  {
     "id": "mediaplayer",
     "repo": "displayxr-demo-mediaplayer",
     "name": "Media Player",
@@ -58,5 +34,29 @@
     "repoUrl": "https://github.com/DisplayXR/displayxr-demo-mediaplayer",
     "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.24.0",
     "tag": "v1.24.0"
+  },
+  {
+    "id": "modelviewer",
+    "repo": "displayxr-demo-modelviewer",
+    "name": "Model Viewer",
+    "description": "Interactive PBR viewer for 3D models (.glb / .gltf). Drag-and-drop a model or press L to load. Bundled with a demo model.",
+    "category": "demo",
+    "type": "3d",
+    "icon": "/demos/displayxr-demo-modelviewer/model_viewer_icon.png",
+    "repoUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.39.2",
+    "tag": "v0.39.2"
+  },
+  {
+    "id": "gaussiansplat",
+    "repo": "displayxr-demo-gaussiansplat",
+    "name": "Splat Viewer",
+    "description": "Interactive viewer for 3D Gaussian Splatting scenes (.spz / .ply). Drag-and-drop a scene or press L to load. Bundled with a butterfly demo scene.",
+    "category": "demo",
+    "type": "3d",
+    "icon": "/demos/displayxr-demo-gaussiansplat/gaussian_splatting_icon.png",
+    "repoUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.12",
+    "tag": "v1.29.12"
   }
 ]

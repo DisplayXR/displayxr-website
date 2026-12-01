@@ -1,11 +1,37 @@
 [
   {
+    "id": "displayxr-demo-earthview@sample-data-paris-1",
+    "repo": "displayxr-demo-earthview",
+    "tag": "sample-data-paris-1",
+    "title": "Paris sample data 1 (keyless EarthView sample)",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/sample-data-paris-1",
+    "prerelease": true,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-runtime@v2.70.14",
     "repo": "displayxr-runtime",
     "tag": "v2.70.14",
-    "title": "v2.70.14",
+    "title": "DisplayXR Runtime v2.70.14",
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.14",
+    "prerelease": false,
+    "featureLines": [
+      "**Linux: no more dark border around inline-3D canvases in the DisplayXR Browser.** The Linux service weave engine now gives a 2D tile's hole edge in the atlas the tile's own colour instead of black, removing the dark 1-2 px border that f…",
+      "Also in this release: conversion provider selection falls through correctly (idle capabilities follow their provider to FAILED / UNLICENSED, and `displayxr-cli conv warm --wait` re-targets when the warmed provider fails); Android `XR_DXR…",
+      "brand: v3 icons and installer artwork (#2904)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.71.0",
+    "repo": "displayxr-runtime",
+    "tag": "v2.71.0",
+    "title": "v2.71.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.71.0",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -433,19 +459,6 @@
     "looksMechanical": true
   },
   {
-    "id": "displayxr-runtime@v2.70.11",
-    "repo": "displayxr-runtime",
-    "tag": "v2.70.11",
-    "title": "DisplayXR Runtime v2.70.11",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.11",
-    "prerelease": false,
-    "featureLines": [
-      "Same code as v2.70.10. Picks up the Leia SR plug-in v2.24.2 pin for the Android Leia runtime APK (v2.70.10 was tagged before that pin landed, so its Leia APK embeds plug-in 2.24.1). Windows, macOS and Linux are unchanged from v2.70.10."
-    ],
-    "looksMechanical": false
-  },
-  {
     "id": "dolphin@v0.1.0",
     "repo": "dolphin",
     "tag": "v0.1.0",
@@ -857,23 +870,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-earthview@v0.11.2",
-    "repo": "displayxr-demo-earthview",
-    "tag": "v0.11.2",
-    "title": "v0.11.2",
-    "date": "2026-10-11",
-    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.11.2",
-    "prerelease": false,
-    "featureLines": [
-      "**Much smoother on Android.** The Vulkan tile renderer now submits once per frame with up to 3 frames in flight instead of draining the GPU queue after every eye — phone 30 → 59.6 fps, NP02J tablet 19.8 → 31.8 fps on runtime v2.35.0.",
-      "**Depth-aware cursor.** On a DisplayXR runtime with `XR_DXR_cursor_depth`, the pointer is drawn at the depth of the terrain/buildings under it when content pops out of the glass (macOS, Linux; Windows activates once the D3D compositors d…",
-      "Depth-aware cursor: per-tile BVH ray cast over the streamed 3D tiles feeds the runtime-drawn depth cursor (displayxr-common v2.29.0 `dxr::CursorDepth`) (#81)",
-      "Vulkan frame ring (`dxr::VkFrameRing`, displayxr-common v2.29.0): one submit per frame, 3 frames in flight; tile uploads record into the frame's command buffer and Vulkan objects retire through deferred destruction instead of `vkQueueWai…",
-      "Android: client AAR pinned to v2.34.0, which ships the `VK_LAYER_DXR_queue_lock` layer (60 Hz face refresh, displayxr-runtime#1905) (#79)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-shell-releases@v2.4.0",
