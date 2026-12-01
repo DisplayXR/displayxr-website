@@ -35,8 +35,10 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.15.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "New DisplayXR v3 app icon and installer artwork. The app is now named **DXR Avatar** (it was DisplayXR 3D Avatar Demo). The Windows installer removes the old \"3D Avatar\" shortcut."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-earthview@sample-data-paris-1",
@@ -46,6 +48,17 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/sample-data-paris-1",
     "prerelease": true,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-demo-earthview@v0.12.0",
+    "repo": "displayxr-demo-earthview",
+    "tag": "v0.12.0",
+    "title": "v0.12.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.0",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -893,19 +906,6 @@
       "**macOS: installed DisplayXR apps now appear in the shell launcher.** Apps installed from their `.pkg` into `/Applications` or `~/Applications` are discovered automatically and launched through the bundle's own executable, so the demos (…",
       "macOS launcher scans `/Applications` and `~/Applications` app bundles for `Contents/Resources/displayxr/*.displayxr.json` manifests and launches them via the bundle's `CFBundleExecutable` (falling back to `Contents/MacOS/<name>`); regist…",
       "Auto-published from displayxr-shell-pvt @ 2ee433e6ec661baa368818e930bc80ecbd2d41c9."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-earthview@v0.11.3",
-    "repo": "displayxr-demo-earthview",
-    "tag": "v0.11.3",
-    "title": "v0.11.3",
-    "date": "2026-10-15",
-    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.11.3",
-    "prerelease": false,
-    "featureLines": [
-      "**Linux: the demo now appears in the DisplayXR Shell launcher (Ctrl+L).** The `.deb` installs a registered shell manifest at `/usr/share/displayxr/apps/`, so the demo shows up in the launcher right after install, with no manual registrat…"
     ],
     "looksMechanical": false
   },
