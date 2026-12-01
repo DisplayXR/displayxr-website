@@ -314,11 +314,13 @@ const PARTS = [
   { id: "gauss_demo", vkey: "gauss_demo", repo: "displayxr-demo-gaussiansplat" },
   { id: "modelviewer_demo", vkey: "modelviewer_demo", repo: "displayxr-demo-modelviewer" },
   { id: "mediaplayer_demo", vkey: "mediaplayer_demo", repo: "displayxr-demo-mediaplayer" },
+];
+// Not in the bundle by default. A repo with no release yet is written with version null.
+const ADDONS = [
+  // Optional demos (David, 2026-11-30): unticked in the bundle, downloaded on
+  // Windows when ticked, left out of the Linux tarball (displayxr-installer).
   { id: "avatar_demo", vkey: "avatar_demo", repo: "displayxr-demo-avatar" },
   { id: "earthview_demo", vkey: "earthview_demo", repo: "displayxr-demo-earthview" },
-];
-// Not in the bundle. A repo with no release yet is written with version null.
-const ADDONS = [
   { id: "shell", vkey: "shell", repo: "displayxr-shell-releases" },
   { id: "tracking_open", vkey: null, repo: "displayxr-tracking-open" },
   { id: "ultraleap", vkey: "ultraleap", repo: "displayxr-ultraleap" },
