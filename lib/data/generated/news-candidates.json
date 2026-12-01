@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-runtime@v2.70.14",
+    "repo": "displayxr-runtime",
+    "tag": "v2.70.14",
+    "title": "v2.70.14",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.14",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.11.0",
     "repo": "displayxr-browser",
     "tag": "v1.11.0",
@@ -420,22 +431,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.70.10",
-    "repo": "displayxr-runtime",
-    "tag": "v2.70.10",
-    "title": "DisplayXR Runtime v2.70.10",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.10",
-    "prerelease": false,
-    "featureLines": [
-      "Convert to 3D / Explore in the DisplayXR Browser is faster and steadier: Convert to 3D now warms the splat model so Explore opens in about 3-5 s instead of about 20 s cold, a letterboxed picture is converted without its bars, an unchange…",
-      "feat(conv): Convert to 3D warms the splat model, so Explore finds it loaded (#2854)",
-      "feat(conv): the one-shot GAUSSIANS input is the picture without its letterbox bars; the camera block is un-cropped back to the full picture (#2850)",
-      "feat(dashboard): per-screen 3D mode picker on the Displays page (ADR-066 C1) (#2807)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.70.11",

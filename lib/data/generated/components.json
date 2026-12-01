@@ -2,30 +2,25 @@
   {
     "id": "runtime",
     "name": "DisplayXR Runtime",
-    "version": "v2.70.13",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.13",
-    "releaseDate": "2026-11-30",
-    "platforms": "Windows · macOS · Linux · Android",
+    "version": "v2.70.14",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.14",
+    "releaseDate": "2026-12-01",
+    "platforms": "Windows · Linux · Android",
     "downloads": [
       {
         "platform": "Windows",
-        "file": "DisplayXRSetup-2.70.13.exe",
-        "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.70.13/DisplayXRSetup-2.70.13.exe"
-      },
-      {
-        "platform": "macOS",
-        "file": "DisplayXR-Installer-2.70.13.pkg",
-        "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.70.13/DisplayXR-Installer-2.70.13.pkg"
+        "file": "DisplayXRSetup-2.70.14.exe",
+        "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.70.14/DisplayXRSetup-2.70.14.exe"
       },
       {
         "platform": "Linux",
-        "file": "displayxr-runtime_2.70.13_amd64.deb",
-        "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.70.13/displayxr-runtime_2.70.13_amd64.deb"
+        "file": "displayxr-runtime_2.70.14_amd64.deb",
+        "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.70.14/displayxr-runtime_2.70.14_amd64.deb"
       },
       {
         "platform": "Android",
-        "file": "DisplayXR-Runtime-2.70.13-android-arm64.apk",
-        "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.70.13/DisplayXR-Runtime-2.70.13-android-arm64.apk"
+        "file": "DisplayXR-Runtime-2.70.14-android-arm64.apk",
+        "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.70.14/DisplayXR-Runtime-2.70.14-android-arm64.apk"
       }
     ],
     "repoUrl": "https://github.com/DisplayXR/displayxr-runtime"
