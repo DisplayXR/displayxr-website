@@ -115,7 +115,7 @@
         "Windows": {
           "file": "DisplayXROpenConversionSetup-0.3.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.0/DisplayXROpenConversionSetup-0.3.0.exe",
-          "size": 51124813
+          "size": 51220544
         },
         "Linux": {
           "file": "displayxr-open-conversion_0.3.0_amd64.deb",
@@ -145,18 +145,18 @@
     {
       "id": "mcp_tools",
       "repo": "displayxr-mcp",
-      "version": "0.5.8",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-mcp/releases/tag/v0.5.8",
+      "version": "0.6.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-mcp/releases/tag/v0.6.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRMCPSetup-0.5.8.exe",
-          "url": "https://github.com/DisplayXR/displayxr-mcp/releases/download/v0.5.8/DisplayXRMCPSetup-0.5.8.exe",
-          "size": 403384
+          "file": "DisplayXRMCPSetup-0.6.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-mcp/releases/download/v0.6.0/DisplayXRMCPSetup-0.6.0.exe",
+          "size": 463326
         },
         "macOS": {
-          "file": "DisplayXRMCP-0.5.8.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-mcp/releases/download/v0.5.8/DisplayXRMCP-0.5.8.pkg",
-          "size": 33732
+          "file": "DisplayXRMCP-0.6.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-mcp/releases/download/v0.6.0/DisplayXRMCP-0.6.0.pkg",
+          "size": 88781
         }
       }
     },
@@ -330,13 +330,18 @@
       "id": "tracking_open",
       "repo": "displayxr-tracking-open",
       "repoUrl": "https://github.com/DisplayXR/displayxr-tracking-open",
-      "version": "0.1.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-tracking-open/releases/tag/v0.1.1",
+      "version": "0.2.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-tracking-open/releases/tag/v0.2.0",
       "files": {
+        "Windows": {
+          "file": "DisplayXROpenTrackingSetup-0.2.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-tracking-open/releases/download/v0.2.0/DisplayXROpenTrackingSetup-0.2.0.exe",
+          "size": 17346245
+        },
         "macOS": {
-          "file": "DisplayXR-OpenTracking-0.1.1.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-tracking-open/releases/download/v0.1.1/DisplayXR-OpenTracking-0.1.1.pkg",
-          "size": 15606906
+          "file": "DisplayXR-OpenTracking-0.2.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-tracking-open/releases/download/v0.2.0/DisplayXR-OpenTracking-0.2.0.pkg",
+          "size": 23178275
         }
       }
     },
@@ -358,13 +363,13 @@
       "id": "model_builder",
       "repo": "displayxr-conversion-open",
       "repoUrl": "https://github.com/DisplayXR/displayxr-conversion-open",
-      "version": "1.0.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.0.0",
+      "version": "1.1.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.1.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRModelBuilderSetup-1.0.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.0.0/DisplayXRModelBuilderSetup-1.0.0.exe",
-          "size": 245287240
+          "file": "DisplayXRModelBuilderSetup-1.1.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.1.0/DisplayXRModelBuilderSetup-1.1.0.exe",
+          "size": 245528824
         }
       }
     }
