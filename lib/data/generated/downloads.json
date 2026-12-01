@@ -97,7 +97,7 @@
         "Windows": {
           "file": "DisplayXRLeiaSRSetup-2.26.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.26.0/DisplayXRLeiaSRSetup-2.26.0.exe",
-          "size": 877202
+          "size": 1005264
         },
         "Linux": {
           "file": "displayxr-leia-sr_2.26.0_amd64.deb",
@@ -127,18 +127,18 @@
     {
       "id": "leia_conversion",
       "repo": "displayxr-leia-conversion",
-      "version": "0.1.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.1.1",
+      "version": "0.2.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.2.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaConversionSetup-0.1.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.1.1/DisplayXRLeiaConversionSetup-0.1.1.exe",
-          "size": 539592
+          "file": "DisplayXRLeiaConversionSetup-0.2.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.2.0/DisplayXRLeiaConversionSetup-0.2.0.exe",
+          "size": 548398
         },
         "Linux": {
-          "file": "displayxr-leia-conversion_0.1.1_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.1.1/displayxr-leia-conversion_0.1.1_amd64.deb",
-          "size": 69070
+          "file": "displayxr-leia-conversion_0.2.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.2.0/displayxr-leia-conversion_0.2.0_amd64.deb",
+          "size": 417576
         }
       }
     },

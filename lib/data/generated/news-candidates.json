@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-leia-conversion@v0.2.0",
+    "repo": "displayxr-leia-conversion",
+    "tag": "v0.2.0",
+    "title": "v0.2.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.2.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.26.0",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.26.0",
@@ -18,8 +29,11 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.26.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "New DisplayXR v3 app icon and installer artwork. The plug-in is now named **DXR Leia SR Plug-in** (it was DisplayXR Leia SR Plug-in), in Apps & Features, the installer, `displayxr-cli dp list` and the DXR Dashboard.",
+      "Unchanged: install folder, registry keys, the uninstall entry and file names. An existing install upgrades in place. Use DisplayXR Runtime v2.71.0 or later, whose `setup-displayxr --uninstall` still finds the renamed entry."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.70.14",
