@@ -169,7 +169,17 @@
         "Windows": {
           "file": "DisplayXRGaussianSplatSetup-1.30.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/DisplayXRGaussianSplatSetup-1.30.0.exe",
-          "size": 6744555
+          "size": 6854584
+        },
+        "macOS": {
+          "file": "DisplayXRGaussianSplat-1.30.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/DisplayXRGaussianSplat-1.30.0.pkg",
+          "size": 9586410
+        },
+        "Linux": {
+          "file": "displayxr-gaussiansplat_1.30.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/displayxr-gaussiansplat_1.30.0_amd64.deb",
+          "size": 6034342
         },
         "Android": {
           "file": "DisplayXRGaussianSplat-1.30.0.apk",
@@ -181,28 +191,28 @@
     {
       "id": "modelviewer_demo",
       "repo": "displayxr-demo-modelviewer",
-      "version": "0.39.2",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.39.2",
+      "version": "0.40.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.40.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRModelViewerSetup-0.39.2.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.39.2/DisplayXRModelViewerSetup-0.39.2.exe",
-          "size": 10946488
+          "file": "DisplayXRModelViewerSetup-0.40.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.0/DisplayXRModelViewerSetup-0.40.0.exe",
+          "size": 10643241
         },
         "macOS": {
-          "file": "DisplayXRModelViewer-0.39.2.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.39.2/DisplayXRModelViewer-0.39.2.pkg",
-          "size": 12272303
+          "file": "DisplayXRModelViewer-0.40.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.0/DisplayXRModelViewer-0.40.0.pkg",
+          "size": 13723403
         },
         "Linux": {
-          "file": "displayxr-modelviewer_0.39.2_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.39.2/displayxr-modelviewer_0.39.2_amd64.deb",
-          "size": 10213306
+          "file": "displayxr-modelviewer_0.40.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.0/displayxr-modelviewer_0.40.0_amd64.deb",
+          "size": 10449866
         },
         "Android": {
-          "file": "DisplayXRModelViewer-0.39.2.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.39.2/DisplayXRModelViewer-0.39.2.apk",
-          "size": 7129296
+          "file": "DisplayXRModelViewer-0.40.0.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.0/DisplayXRModelViewer-0.40.0.apk",
+          "size": 7220306
         }
       }
     },

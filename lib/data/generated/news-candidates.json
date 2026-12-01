@@ -46,6 +46,19 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.30.0",
     "prerelease": false,
+    "featureLines": [
+      "New DisplayXR v3 app icon and installer artwork. The app is now named **DXR Splat Viewer** (it was DisplayXR Gaussian Splat Demo). The Windows installer also adds a desktop shortcut."
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-demo-modelviewer@v0.40.0",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.40.0",
+    "title": "v0.40.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.40.0",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -617,23 +630,6 @@
       "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…",
       "Linux (.deb, x64): sudo apt install ./displayxr-browser_1.10.7-1_amd64.deb - needs displayxr-runtime (>= 2.62.0) from DisplayXR/displayxr-runtime releases. A newer .deb upgrades in place; there is no apt repository.",
       "macOS (.dmg, Apple silicon): open DisplayXR-Browser-1.10.7-mac-arm64.dmg and drag the browser to Applications. Developer ID signed and notarized. Glasses-free 3D needs the DisplayXR runtime 2.53.0 or newer (DisplayXR-Installer-*.pkg from…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.38.0",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.38.0",
-    "title": "v0.38.0",
-    "date": "2026-11-24",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.38.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Models are framed by what they actually look like, not by their bounding box.** On every platform (Windows, macOS, Linux, Android), a loaded model is now centred with an area-weighted robust estimate of its surface: the turntable pivot…",
-      "**Mouse and keyboard work under the DisplayXR workspace on Linux**, as they already did on Windows.",
-      "Robust centring is the default fit on every leg (#192, #193)",
-      "Linux: enable `XR_DXR_workspace_client_input`, so input reaches the app under the workspace; pin `displayxr-common` v2.36.0",
-      "Pin `displayxr-common` v2.35.0 and drop the vendored `robust_frame.h` (#194)"
     ],
     "looksMechanical": false
   },
