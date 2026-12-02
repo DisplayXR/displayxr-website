@@ -3,9 +3,29 @@
     "id": "displayxr-browser@v1.12.0",
     "repo": "displayxr-browser",
     "tag": "v1.12.0",
-    "title": "DisplayXR Browser v1.12.0",
+    "title": "DXR Browser 1.12.0",
     "date": "2026-12-02",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.12.0",
+    "prerelease": false,
+    "featureLines": [
+      "**New icon everywhere.** The browser, its Windows installer and uninstaller, the Android launcher and the Linux desktop entry all use the new DisplayXR v3 icon.",
+      "**The app is now called \"DXR Browser\".** That's the name in the Start menu, desktop shortcut, Apps & Features, window titles, the Android app label and the Linux app menu. Install folders, package names and file names are unchanged, so u…",
+      "**What websites see is unchanged.** The brand the browser reports to pages (User-Agent Client Hints) and the About page still say \"DisplayXR Browser\", so sites that detect it keep working.",
+      "**macOS:** this release has no macOS build; 1.11.1 stays the current macOS version. When the renamed macOS build ships, it installs as \"DXR Browser.app\" alongside the old app. You can then move the old \"DisplayXR Browser.app\" to the Trash.",
+      "Built from displayxr-browser-pvt @ debe02875f6ec9410fb0ca69bbd3f1e0035fe5ba. The installer was published from main @ b941ab1 after a fix to the installer build.",
+      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
+      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…",
+      "Linux (.deb, x64): sudo apt install ./displayxr-browser_1.12.0-1_amd64.deb - needs displayxr-runtime (>= 2.62.0) from DisplayXR/displayxr-runtime releases. A newer .deb upgrades in place; there is no apt repository."
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-browser@v1.13.0",
+    "repo": "displayxr-browser",
+    "tag": "v1.13.0",
+    "title": "DisplayXR Browser v1.13.0",
+    "date": "2026-12-02",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.0",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -620,17 +640,6 @@
     "title": "v0.1.0",
     "date": "2026-11-26",
     "url": "https://github.com/DisplayXR/dolphin/releases/tag/v0.1.0",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-browser@v1.10.8",
-    "repo": "displayxr-browser",
-    "tag": "v1.10.8",
-    "title": "DisplayXR Browser v1.10.8",
-    "date": "2026-11-25",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.10.8",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
