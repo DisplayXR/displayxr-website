@@ -55,8 +55,15 @@
     "date": "2026-12-02",
     "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.26.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "Photos and clips from DisplayXR Camera open at the convergence they were captured with, and on Android you can send them straight to the player with \"Open in Player\".",
+      "DeoVR compatibility: open DeoVR JSON libraries (local or over http) and DeoVR-named files, including VR180/360 and fisheye lens layouts, and play remote video.",
+      "On the tablet, the file browser can show file names on its tiles (View options > \"Show file names\").",
+      "Open DisplayXR Camera stills (MPF stereo .jpg) and side-by-side clips at their own convergence; Android \"Open in Player\" (#292, #293)",
+      "DeoVR JSON libraries, DeoVR filename lens tokens (`_180`, `_360`, `_fisheye190`, `_mkx200`, `_rf52`, ...) and remote video (#296)",
+      "\"Show file names\" on the tablet browser's tiles, remembered between launches (#300)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.71.1",

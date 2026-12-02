@@ -225,7 +225,17 @@
         "Windows": {
           "file": "DisplayXRMediaPlayerSetup-1.26.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.26.0/DisplayXRMediaPlayerSetup-1.26.0.exe",
-          "size": 8528992
+          "size": 8652304
+        },
+        "macOS": {
+          "file": "DisplayXRMediaPlayer-1.26.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.26.0/DisplayXRMediaPlayer-1.26.0.pkg",
+          "size": 12583476
+        },
+        "Linux": {
+          "file": "displayxr-mediaplayer_1.26.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.26.0/displayxr-mediaplayer_1.26.0_amd64.deb",
+          "size": 9435808
         },
         "Android": {
           "file": "DisplayXRMediaPlayer-1.26.0.apk",
