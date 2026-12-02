@@ -31,7 +31,7 @@
     },
     "checksumsUrl": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.48/SHA256SUMS"
   },
-  "runtimeVersion": "2.71.1",
+  "runtimeVersion": "2.72.0",
   "browser": {
     "version": "1.13.1",
     "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.1",
@@ -44,7 +44,7 @@
       "macOS": {
         "file": "DisplayXR-Browser-1.13.1-mac-arm64.dmg",
         "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.1/DisplayXR-Browser-1.13.1-mac-arm64.dmg",
-        "size": 227626253
+        "size": 227594449
       },
       "Linux": {
         "file": "displayxr-browser_1.13.1-1_amd64.deb",
@@ -63,28 +63,28 @@
     {
       "id": "runtime",
       "repo": "displayxr-runtime",
-      "version": "2.71.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.71.1",
+      "version": "2.72.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.72.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRSetup-2.71.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.71.1/DisplayXRSetup-2.71.1.exe",
-          "size": 50721344
+          "file": "DisplayXRSetup-2.72.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.72.0/DisplayXRSetup-2.72.0.exe",
+          "size": 50455170
         },
         "macOS": {
-          "file": "DisplayXR-Installer-2.71.1.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.71.1/DisplayXR-Installer-2.71.1.pkg",
-          "size": 50309533
+          "file": "DisplayXR-Installer-2.72.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.72.0/DisplayXR-Installer-2.72.0.pkg",
+          "size": 50310298
         },
         "Linux": {
-          "file": "displayxr-runtime_2.71.1_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.71.1/displayxr-runtime_2.71.1_amd64.deb",
-          "size": 43947484
+          "file": "displayxr-runtime_2.72.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.72.0/displayxr-runtime_2.72.0_amd64.deb",
+          "size": 43953644
         },
         "Android": {
-          "file": "DisplayXR-Runtime-Leia-2.71.1-android-arm64.apk",
-          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.71.1/DisplayXR-Runtime-Leia-2.71.1-android-arm64.apk",
-          "size": 44523007
+          "file": "DisplayXR-Runtime-Leia-2.72.0-android-arm64.apk",
+          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.72.0/DisplayXR-Runtime-Leia-2.72.0-android-arm64.apk",
+          "size": 44629259
         }
       }
     },
@@ -281,12 +281,17 @@
         "Windows": {
           "file": "DisplayXREarthViewSetup-0.12.2.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.2/DisplayXREarthViewSetup-0.12.2.exe",
-          "size": 31826218
+          "size": 31938912
         },
         "macOS": {
           "file": "DisplayXREarthView-0.12.2.pkg",
           "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.2/DisplayXREarthView-0.12.2.pkg",
           "size": 39234287
+        },
+        "Linux": {
+          "file": "displayxr-earthview_0.12.2_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.2/displayxr-earthview_0.12.2_amd64.deb",
+          "size": 35853950
         },
         "Android": {
           "file": "DisplayXREarthView-0.12.2-android.apk",
