@@ -59,8 +59,10 @@
     "date": "2026-12-01",
     "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "New DisplayXR v3 app icon and installer artwork. The app is now named **DXR EarthView** (it was DisplayXR EarthView Demo). The Windows installer removes the old \"EarthView\" shortcut."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-gaussiansplat@v1.30.0",

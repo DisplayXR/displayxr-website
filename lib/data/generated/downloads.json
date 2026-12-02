@@ -281,12 +281,17 @@
         "Windows": {
           "file": "DisplayXREarthViewSetup-0.12.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.0/DisplayXREarthViewSetup-0.12.0.exe",
-          "size": 4259609
+          "size": 4371936
         },
         "macOS": {
           "file": "DisplayXREarthView-0.12.0.pkg",
           "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.0/DisplayXREarthView-0.12.0.pkg",
           "size": 11660023
+        },
+        "Linux": {
+          "file": "displayxr-earthview_0.12.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.0/displayxr-earthview_0.12.0_amd64.deb",
+          "size": 8473026
         },
         "Android": {
           "file": "DisplayXREarthView-0.12.0-android.apk",
