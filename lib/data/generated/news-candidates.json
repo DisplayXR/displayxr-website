@@ -48,15 +48,31 @@
     "looksMechanical": false
   },
   {
-    "id": "displayxr-runtime@v2.71.1",
-    "repo": "displayxr-runtime",
-    "tag": "v2.71.1",
-    "title": "v2.71.1",
+    "id": "displayxr-demo-mediaplayer@v1.26.0",
+    "repo": "displayxr-demo-mediaplayer",
+    "tag": "v1.26.0",
+    "title": "v1.26.0",
     "date": "2026-12-02",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.71.1",
+    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.26.0",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
+  },
+  {
+    "id": "displayxr-runtime@v2.71.1",
+    "repo": "displayxr-runtime",
+    "tag": "v2.71.1",
+    "title": "DisplayXR Runtime v2.71.1",
+    "date": "2026-12-02",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.71.1",
+    "prerelease": false,
+    "featureLines": [
+      "On Leia displays, Leia's 2D-to-3D conversion now installs together with **DXR Leia Conversion** from the Dashboard's Components page — no separate download step (#2912). A conversion provider no longer stays switched off after a single o…",
+      "feat(catalog): Leia conversion prerequisite installs with DXR Leia Conversion from its public release (#2912) (590f34257)",
+      "feat(catalog): list the five demo apps as schema-2 `app` items (243d4ba95)",
+      "feat(android): Avatar and EarthView are opt-in in install-android-bundle.sh (1cd9bde54)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-conversion-open@model-builder-v1.1.0",
@@ -542,21 +558,6 @@
     "prerelease": false,
     "featureLines": [
       "On macOS, a camera-rig scene now opens framed as the photograph wherever the window sits, including Retina and mixed-scale multi-monitor setups: the rest anchor is recomputed per frame instead of once at load."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-mediaplayer@pro-v0.12.0",
-    "repo": "displayxr-demo-mediaplayer",
-    "tag": "pro-v0.12.0",
-    "title": "Media Player Pro 0.12.0",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/pro-v0.12.0",
-    "prerelease": false,
-    "featureLines": [
-      "The player follows a change to the display's 3D mode while it runs, and a 3D mode that shows the same picture as 2D still counts as the 3D mode (needs runtime v2.70.7 or later for the live part).",
-      "Clip-vs-clip compare: clip B now follows clip A's clock, and the two loop together, instead of B drifting and being re-seeked.",
-      "Follow a live rendering-mode table change; size the atlas from the runtime's worst case (#290)"
     ],
     "looksMechanical": false
   },
