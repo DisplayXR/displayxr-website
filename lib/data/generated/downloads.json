@@ -275,28 +275,23 @@
     {
       "id": "earthview_demo",
       "repo": "displayxr-demo-earthview",
-      "version": "0.12.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.1",
+      "version": "0.12.2",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.2",
       "files": {
         "Windows": {
-          "file": "DisplayXREarthViewSetup-0.12.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.1/DisplayXREarthViewSetup-0.12.1.exe",
-          "size": 31936224
+          "file": "DisplayXREarthViewSetup-0.12.2.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.2/DisplayXREarthViewSetup-0.12.2.exe",
+          "size": 31826218
         },
         "macOS": {
-          "file": "DisplayXREarthView-0.12.1.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.1/DisplayXREarthView-0.12.1.pkg",
-          "size": 39230884
-        },
-        "Linux": {
-          "file": "displayxr-earthview_0.12.1_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.1/displayxr-earthview_0.12.1_amd64.deb",
-          "size": 35850268
+          "file": "DisplayXREarthView-0.12.2.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.2/DisplayXREarthView-0.12.2.pkg",
+          "size": 39234287
         },
         "Android": {
-          "file": "DisplayXREarthView-0.12.1-android.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.1/DisplayXREarthView-0.12.1-android.apk",
-          "size": 40053867
+          "file": "DisplayXREarthView-0.12.2-android.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.2/DisplayXREarthView-0.12.2-android.apk",
+          "size": 40057503
         }
       }
     }

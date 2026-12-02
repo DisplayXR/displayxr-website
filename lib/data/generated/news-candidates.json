@@ -59,6 +59,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-demo-earthview@v0.12.2",
+    "repo": "displayxr-demo-earthview",
+    "tag": "v0.12.2",
+    "title": "v0.12.2",
+    "date": "2026-12-02",
+    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-mediaplayer@v1.26.0",
     "repo": "displayxr-demo-mediaplayer",
     "tag": "v1.26.0",
@@ -107,6 +118,17 @@
       "feat(android): Avatar and EarthView are opt-in in install-android-bundle.sh (1cd9bde54)"
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.72.0",
+    "repo": "displayxr-runtime",
+    "tag": "v2.72.0",
+    "title": "v2.72.0",
+    "date": "2026-12-02",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.72.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-conversion-open@model-builder-v1.1.0",
@@ -387,26 +409,6 @@
     "looksMechanical": true
   },
   {
-    "id": "displayxr-runtime@v2.70.13",
-    "repo": "displayxr-runtime",
-    "tag": "v2.70.13",
-    "title": "DisplayXR Runtime v2.70.13",
-    "date": "2026-11-30",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.13",
-    "prerelease": false,
-    "featureLines": [
-      "`displayxr-cli conv models fetch / cancel / remove / prune / license` now tell the running service (a conversion re-select poke), so a model built or fetched while the service runs — e.g. the SHARP model behind the DisplayXR Browser's Ex…",
-      "feat(stereo-camera): v8 — the calibration reports its source (FACTORY / MEASURED / UNKNOWN) (a639cedac)",
-      "feat(stereo-camera): a plug-in calibration that changes while the service runs is re-read and signalled (033730210)",
-      "feat(stereo-camera): v8 — rightFromLeft convention stated; vertical refinement for RAW consumers (86ff6dd5c)",
-      "feat(stereo-camera): v8 — lossy-still flag, unknown mode rates, per-eye times, pair focus default (79047d973)",
-      "feat(stereo-camera): v8 — one HORIZONTAL field of view per camera; controls hold lost when withheld (e7c36ee01)",
-      "feat(stereo-camera): v8 sim_display fake + `displayxr-cli camera modes / set / still` (e40113990)",
-      "feat(stereo-camera): v8 service, IPC and OpenXR entry points — modes, controls, stills (2dd5d3067)"
-    ],
-    "looksMechanical": false
-  },
-  {
     "id": "displayxr-leia-plugin@v2.25.0",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.25.0",
@@ -471,19 +473,6 @@
     "title": "v0.14.7",
     "date": "2026-11-28",
     "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.14.7",
-    "prerelease": false,
-    "featureLines": [
-      "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-earthview@v0.11.5",
-    "repo": "displayxr-demo-earthview",
-    "tag": "v0.11.5",
-    "title": "v0.11.5",
-    "date": "2026-11-28",
-    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.11.5",
     "prerelease": false,
     "featureLines": [
       "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
