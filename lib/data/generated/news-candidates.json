@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-earthview@v0.12.1",
+    "repo": "displayxr-demo-earthview",
+    "tag": "v0.12.1",
+    "title": "v0.12.1",
+    "date": "2026-12-02",
+    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-conversion-open@model-builder-v1.1.0",
     "repo": "displayxr-conversion-open",
     "tag": "model-builder-v1.1.0",
@@ -376,19 +387,6 @@
     "prerelease": false,
     "featureLines": [
       "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-earthview@v0.11.4",
-    "repo": "displayxr-demo-earthview",
-    "tag": "v0.11.4",
-    "title": "v0.11.4",
-    "date": "2026-11-28",
-    "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.11.4",
-    "prerelease": false,
-    "featureLines": [
-      "Linux: enable `XR_DXR_workspace_client_input`, so EarthView receives mouse and keyboard input while running under a workspace controller (#92)"
     ],
     "looksMechanical": false
   },
