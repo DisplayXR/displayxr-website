@@ -45,7 +45,7 @@ export const DOLPHIN_ASKS_CAMERA = true;
 // with the author's consent (given on the author's merged PRs, 2026-12-03). Rules:
 // credit the author; it is the author's project, not ours; no console-maker marks; no
 // games, BIOS or firmware shipped or linked; no performance numbers; no
-// "verified" / "conformant"; no limits line beyond what he publishes.
+// "verified" / "conformant"; no limits line beyond what the author publishes.
 export interface CommunityApp {
   id: string;
   name: string;
