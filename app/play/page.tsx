@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { AnimateIn } from "@/components/ui/AnimateIn";
 import { WovenEyePair } from "@/components/play/WovenEyePair";
 import {
+  COMMUNITY_APPS,
   CONTROLS,
   DISPLAY_MAKERS,
   FAQ_GROUPS,
@@ -218,6 +219,44 @@ export default function PlayPage() {
                 </article>
               );
             })}
+          </div>
+          <div id="community" className="mt-14 scroll-mt-24">
+            <h3 className="mb-2 text-xl font-semibold text-text-primary">From other authors</h3>
+            <p className="mb-6 max-w-2xl text-sm leading-relaxed text-text-secondary">
+              Emulators by AndrewGDX with a DisplayXR output, on Android. They are his projects: support,
+              updates and issues go to his repositories. Bring your own software: no games, BIOS or
+              firmware are shipped or linked.
+            </p>
+            <div className="grid gap-5 md:grid-cols-2">
+              {COMMUNITY_APPS.map((a) => (
+                <article key={a.id} className="flex flex-col gap-3 rounded-2xl border border-border bg-surface p-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-text-primary">{a.name}</h4>
+                    <p className="text-xs text-text-secondary">
+                      by{" "}
+                      <a href={a.author.href} className="text-accent hover:text-accent-hover">
+                        {a.author.name}
+                      </a>{" "}
+                      · release {a.release.label}
+                    </p>
+                  </div>
+                  <p className="text-sm text-text-secondary">{a.text}</p>
+                  <ul className="flex list-disc flex-col gap-1 pl-5 text-sm text-text-primary/90">
+                    {a.facts.map((f) => (
+                      <li key={f}>{f}</li>
+                    ))}
+                  </ul>
+                  <div className="mt-auto flex flex-wrap gap-2.5 pt-2">
+                    <Button href={a.download} variant="secondary">
+                      Download APK (zip)
+                    </Button>
+                    <Button href={a.repo} variant="secondary">
+                      Source
+                    </Button>
+                  </div>
+                </article>
+              ))}
+            </div>
           </div>
         </AnimateIn>
       </Band>
