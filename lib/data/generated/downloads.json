@@ -1,35 +1,35 @@
 {
   "installer": {
-    "version": "2.9.48",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.48",
+    "version": "2.9.49",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.49",
     "files": {
       "Windows": {
-        "file": "DisplayXRBundle-2.9.48.exe",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.48/DisplayXRBundle-2.9.48.exe",
-        "size": 162756856
+        "file": "DisplayXRBundle-2.9.49.exe",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.49/DisplayXRBundle-2.9.49.exe",
+        "size": 149836167
       },
       "macOS": {
-        "file": "DisplayXRBundle-2.9.48.pkg",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.48/DisplayXRBundle-2.9.48.pkg",
-        "size": 99371745
+        "file": "DisplayXRBundle-2.9.49.pkg",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.49/DisplayXRBundle-2.9.49.pkg",
+        "size": 134049656
       },
       "Linux": {
-        "file": "DisplayXRBundle-2.9.48-linux-amd64.tar.gz",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.48/DisplayXRBundle-2.9.48-linux-amd64.tar.gz",
-        "size": 86738281
+        "file": "DisplayXRBundle-2.9.49-linux-amd64.tar.gz",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.49/DisplayXRBundle-2.9.49-linux-amd64.tar.gz",
+        "size": 70937311
       },
       "Android": {
-        "file": "DisplayXRBundle-2.9.48-android-arm64.zip",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.48/DisplayXRBundle-2.9.48-android-arm64.zip",
-        "size": 244495752
+        "file": "DisplayXRBundle-2.9.49-android-arm64.zip",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.49/DisplayXRBundle-2.9.49-android-arm64.zip",
+        "size": 273826548
       }
     },
     "androidApp": {
       "file": "DisplayXR-Installer-0.4.2.apk",
-      "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.48/DisplayXR-Installer-0.4.2.apk",
-      "size": 6369755
+      "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.49/DisplayXR-Installer-0.4.2.apk",
+      "size": 6920028
     },
-    "checksumsUrl": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.48/SHA256SUMS"
+    "checksumsUrl": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.49/SHA256SUMS"
   },
   "runtimeVersion": "2.72.0",
   "browser": {
@@ -253,7 +253,7 @@
         "Windows": {
           "file": "DisplayXRAvatarSetup-0.15.1.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.1/DisplayXRAvatarSetup-0.15.1.exe",
-          "size": 8741226
+          "size": 8856024
         },
         "macOS": {
           "file": "DisplayXRAvatar-0.15.1.pkg",
@@ -278,10 +278,20 @@
       "version": "0.12.3",
       "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.3",
       "files": {
+        "Windows": {
+          "file": "DisplayXREarthViewSetup-0.12.3.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.3/DisplayXREarthViewSetup-0.12.3.exe",
+          "size": 31938368
+        },
         "macOS": {
           "file": "DisplayXREarthView-0.12.3.pkg",
           "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.3/DisplayXREarthView-0.12.3.pkg",
           "size": 39234352
+        },
+        "Linux": {
+          "file": "displayxr-earthview_0.12.3_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.3/displayxr-earthview_0.12.3_amd64.deb",
+          "size": 35854148
         },
         "Android": {
           "file": "DisplayXREarthView-0.12.3-android.apk",

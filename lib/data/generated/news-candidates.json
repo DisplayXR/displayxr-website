@@ -73,6 +73,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-installer@v2.9.49",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.49",
+    "title": "DisplayXR v2.9.49",
+    "date": "2026-12-03",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.49",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.12.0",
     "repo": "displayxr-browser",
     "tag": "v1.12.0",
@@ -581,17 +592,6 @@
       "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.46",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.46",
-    "title": "DisplayXR v2.9.46",
-    "date": "2026-11-28",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.46",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-installer@v2.9.47",
