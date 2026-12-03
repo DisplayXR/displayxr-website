@@ -223,8 +223,8 @@ export default function PlayPage() {
           <div id="community" className="mt-14 scroll-mt-24">
             <h3 className="mb-2 text-xl font-semibold text-text-primary">From other authors</h3>
             <p className="mb-6 max-w-2xl text-sm leading-relaxed text-text-secondary">
-              Emulators by AndrewGDX with a DisplayXR output, on Android. They are his projects: support,
-              updates and issues go to his repositories. Bring your own software: no games, BIOS or
+              Emulators by AndrewGDX with a DisplayXR output, on Android. They are AndrewGDX&apos;s projects: support,
+              updates and issues go to the author&apos;s repositories. Bring your own software: no games, BIOS or
               firmware are shipped or linked.
             </p>
             <div className="grid gap-5 md:grid-cols-2">

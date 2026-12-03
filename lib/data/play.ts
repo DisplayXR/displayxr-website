@@ -42,8 +42,8 @@ export const DOLPHIN_MIN_RUNTIME = "2.68.2";
 export const DOLPHIN_ASKS_CAMERA = true;
 
 // Emulators by other authors that carry a DisplayXR output (Android). Listed
-// with the author's consent (given on his merged PRs, 2026-12-03). Rules:
-// credit the author; it is his project, not ours; no console-maker marks; no
+// with the author's consent (given on the author's merged PRs, 2026-12-03). Rules:
+// credit the author; it is the author's project, not ours; no console-maker marks; no
 // games, BIOS or firmware shipped or linked; no performance numbers; no
 // "verified" / "conformant"; no limits line beyond what he publishes.
 export interface CommunityApp {
