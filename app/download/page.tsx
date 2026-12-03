@@ -53,7 +53,10 @@ export default function DownloadPage() {
                   </tr>
                 </thead>
                 <tbody>
-                  {downloads.parts.map((p) => (
+                  {/* Only the parts the bundle chains (PART_NAMES): a part that moved to the
+                      add-on cards drops out here at once, before the next sync rewrites
+                      downloads.json without it. */}
+                  {downloads.parts.filter((p) => p.id in PART_NAMES).map((p) => (
                     <tr key={p.id} className="border-t border-border">
                       <th scope="row" className="px-4 py-2.5 text-left font-semibold text-text-primary">
                         <a href={p.releaseUrl} className="hover:text-accent-hover">{PART_NAMES[p.id] ?? p.id}</a>

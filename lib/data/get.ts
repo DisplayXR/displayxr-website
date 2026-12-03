@@ -10,6 +10,13 @@
 // bundle chains (scripts/build-bundle.sh, build-bundle-linux.sh,
 // build-bundle.bat, the Android bundle workflow).
 //
+// 2026-11-30 (displayxr-installer PR "Avatar + EarthView optional"): Avatar and
+// EarthView are no longer part of the default install on any OS. Windows
+// downloads them when ticked, macOS embeds them unticked, the Linux tarball
+// leaves them out, the Android installer app has a box for each (the adb
+// tablet zip still carries them). They are add-on cards below. Publish this
+// only once a bundle built from that change is released.
+//
 // Rules for this page: no performance numbers; never the word for Leia's
 // conversion runtime ("Leia conversion" is the name); SHARP never gets a
 // download button and always carries its research badge; nothing about a
@@ -38,26 +45,28 @@ export type Included = { name: string; gloss: string; on: Platform[] };
 export const INCLUDED: Included[] = [
   { name: "DisplayXR", gloss: "the core that shows 3D apps on your spatial display", on: ["Windows", "macOS", "Linux", "Android"] },
   { name: "Display services update", gloss: "brings the tablet's own display and head-tracking services up to date", on: ["Android"] },
-  { name: "Dashboard", gloss: "see your display, change settings, add and update parts", on: ["Windows", "Linux"] },
-  // macOS Dashboard (runtime 2.70.12, bundle 2.9.46) cannot install parts yet:
-  // its Components page sends you to this page. No MCP on macOS until installer #110.
-  { name: "Dashboard", gloss: "see your display and change settings", on: ["macOS"] },
+  { name: "Dashboard", gloss: "see your display, change settings, add and update parts", on: ["Windows"] },
+  // The macOS and Linux Dashboards cannot install parts: catalog installs are
+  // Windows only (`displayxr-cli catalog` exits 60 on macOS and Linux), so their
+  // Components page sends you to this page. No MCP on macOS until installer #110.
+  { name: "Dashboard", gloss: "see your display and change settings", on: ["macOS", "Linux"] },
   { name: "2D-to-3D conversion", gloss: "turns ordinary photos, video and windows into 3D", on: ["Windows"] },
   { name: "Leia SR plug-in and Leia conversion", gloss: "for Leia SR displays: 3D output and Leia's own 2D-to-3D conversion", on: ["Linux"] },
-  { name: "Five demo apps", gloss: "splats, 3D models, 3D photos and video, an avatar, Earth", on: ["Windows", "macOS", "Linux", "Android"] },
+  { name: "Three demo apps", gloss: "splats, 3D models, 3D photos and video; two more are optional, below", on: ["Windows", "macOS", "Linux", "Android"] },
   { name: "AI assistant tools", gloss: "optional; lets AI assistants drive 3D apps", on: ["Windows"] },
   { name: "DisplayXR Browser", gloss: "optional: tick it in the installer; a web browser that shows 3D web pages in 3D", on: ["Android"] },
 ];
 
 /** Under "What it installs". The Windows and macOS installers let you untick
  * everything but DisplayXR itself (NSIS sections; the .pkg's Customize step,
- * six visible choices, the runtime's disabled); Linux's install.sh takes no
- * selection; the Android script installs the whole set. */
+ * the runtime's choice disabled), and offer Avatar and EarthView unticked;
+ * Linux's install.sh takes no selection and the tarball leaves those two out;
+ * the Android installer app has a box for each optional app. */
 export const RERUN_NOTE: Record<Platform, string> = {
-  Windows: "You can untick anything but DisplayXR itself during install. Running the installer again later updates what you have and keeps your settings.",
-  macOS: "Choose Customize during install to leave out any demo. Running the installer again later updates what you have and keeps your settings.",
-  Linux: "Running ./install.sh again later updates what you have and keeps your settings.",
-  Android: "Open DisplayXR Installer again later and tap Install / Update: it updates what you have and keeps your settings.",
+  Windows: "You can untick anything but DisplayXR itself during install. Avatar and EarthView start unticked: tick them to download them during install. Running the installer again later updates what you have and keeps your settings.",
+  macOS: "Choose Customize during install to leave out any demo, or to add Avatar and EarthView, which start unticked. Running the installer again later updates what you have and keeps your settings.",
+  Linux: "Avatar and EarthView are separate downloads, below. Running ./install.sh again later updates what you have and keeps your settings.",
+  Android: "Tick Avatar or EarthView in DisplayXR Installer to add them. Open it again later and tap Install / Update: it updates what you have and keeps your settings.",
 };
 
 export type Step = { title: string; body: string };
@@ -99,7 +108,7 @@ export type AddonWay = {
 export type Addon = {
   id: string; // anchor: #addon-<id>
   /** downloads.json addon id that supplies version and files, if any. */
-  gen?: "shell" | "tracking_open" | "ultraleap" | "model_builder";
+  gen?: "shell" | "tracking_open" | "ultraleap" | "model_builder" | "avatar_demo" | "earthview_demo";
   /** Label for the generated version row, when it is not the add-on's own. */
   versionLabel?: string;
   name: string;
@@ -131,6 +140,48 @@ export const ADDONS: Addon[] = [
       Windows: { dash: "Add-ons › Spatial desktop", download: true },
       macOS: { download: true },
       Linux: { download: true },
+    },
+  },
+  // Optional demos (David, 2026-11-30): available, not installed by default.
+  // Windows: the installer downloads them when ticked, or the Dashboard's Apps
+  // group / `displayxr-cli catalog install` adds them later (catalog items
+  // `avatar`, `earthview`). Elsewhere: their own release files.
+  {
+    id: "avatar",
+    gen: "avatar_demo",
+    name: "Avatar",
+    badge: { label: "Optional demo", tone: "who" },
+    desc: "A see-through 3D avatar over your live screen.",
+    descOn: {
+      Windows: "A see-through 3D avatar over your live screen. Tick it in the DisplayXR installer to download it during install, or add it later.",
+      macOS: "A see-through 3D avatar over your live screen. In the DisplayXR installer, choose Customize and tick it, or download it here.",
+      Android: "A see-through 3D avatar over your live screen. Tick it in DisplayXR Installer, or download it here.",
+    },
+    facts: [{ k: "Needs", v: "DisplayXR, from the installer above." }],
+    ways: {
+      Windows: { dash: "Apps › DXR Avatar", download: true, cli: "displayxr-cli catalog install avatar" },
+      macOS: { download: true },
+      Linux: { download: true },
+      Android: { download: true },
+    },
+  },
+  {
+    id: "earthview",
+    gen: "earthview_demo",
+    name: "EarthView",
+    badge: { label: "Optional demo", tone: "who" },
+    desc: "Fly over 3D cities streamed from Google Photorealistic 3D Tiles.",
+    descOn: {
+      Windows: "Fly over 3D cities streamed from Google Photorealistic 3D Tiles. Tick it in the DisplayXR installer to download it during install, or add it later.",
+      macOS: "Fly over 3D cities streamed from Google Photorealistic 3D Tiles. In the DisplayXR installer, choose Customize and tick it, or download it here.",
+      Android: "Fly over 3D cities streamed from Google Photorealistic 3D Tiles. Tick it in DisplayXR Installer, or download it here.",
+    },
+    facts: [{ k: "Needs", v: "DisplayXR, from the installer above, and your own Google Map Tiles API key." }],
+    ways: {
+      Windows: { dash: "Apps › DXR EarthView", download: true, cli: "displayxr-cli catalog install earthview" },
+      macOS: { download: true },
+      Linux: { download: true },
+      Android: { download: true },
     },
   },
   {
@@ -225,8 +276,6 @@ export const PART_NAMES: Record<string, string> = {
   gauss_demo: "Gaussian Splat viewer",
   modelviewer_demo: "Model viewer",
   mediaplayer_demo: "Media player",
-  avatar_demo: "Avatar",
-  earthview_demo: "Earth view",
 };
 
 export const TROUBLESHOOTING_URL =
