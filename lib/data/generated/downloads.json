@@ -109,18 +109,18 @@
     {
       "id": "conversion_open",
       "repo": "displayxr-conversion-open",
-      "version": "0.3.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.3.0",
+      "version": "0.3.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.3.1",
       "files": {
         "Windows": {
-          "file": "DisplayXROpenConversionSetup-0.3.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.0/DisplayXROpenConversionSetup-0.3.0.exe",
-          "size": 51220544
+          "file": "DisplayXROpenConversionSetup-0.3.1.exe",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.1/DisplayXROpenConversionSetup-0.3.1.exe",
+          "size": 51125007
         },
         "Linux": {
-          "file": "displayxr-open-conversion_0.3.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.0/displayxr-open-conversion_0.3.0_amd64.deb",
-          "size": 36919418
+          "file": "displayxr-open-conversion_0.3.1_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.1/displayxr-open-conversion_0.3.1_amd64.deb",
+          "size": 36919374
         }
       }
     },

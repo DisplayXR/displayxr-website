@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-conversion-open@v0.3.1",
+    "repo": "displayxr-conversion-open",
+    "tag": "v0.3.1",
+    "title": "v0.3.1",
+    "date": "2026-12-03",
+    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.3.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.40.1",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.40.1",
@@ -390,23 +401,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-conversion-open@v0.2.4",
-    "repo": "displayxr-conversion-open",
-    "tag": "v0.2.4",
-    "title": "v0.2.4",
-    "date": "2026-11-30",
-    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.2.4",
-    "prerelease": false,
-    "featureLines": [
-      "Upgrading no longer fails while the provider is in use. The installer now closes the running conversion host through Windows Restart Manager (runtime spec §3.8 steps 2, 3 and 5), installs, and lets the service start a fresh host.",
-      "**Before:** v0.2.3 and earlier aborted with exit 2 whenever a host was running, silently under `/S`.",
-      "**Now:** conversion pauses for about 2 s (`WARMING(updating)`), with no service restart and no lost sessions.",
-      "The uninstaller does the same.",
-      "If the DisplayXR service itself maps the provider (an in-service hosting), the installer closes nothing and logs why."
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-conversion-open@v0.2.5",
