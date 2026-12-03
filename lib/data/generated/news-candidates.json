@@ -127,12 +127,18 @@
     "id": "displayxr-runtime@v2.72.0",
     "repo": "displayxr-runtime",
     "tag": "v2.72.0",
-    "title": "v2.72.0",
+    "title": "DisplayXR Runtime v2.72.0",
     "date": "2026-12-02",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.72.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Android: the DisplayXR Browser's 3D Camera works on portrait-natural phones and opens much faster.** The Android runtime APK now bundles a display plug-in that reports the stereo camera frame's orientation, so the 3D Camera shows both …",
+      "**Conversion:** SOG v3 files carry their camera block in `extras.displayxr.camera`, and the runtime now reads it from there.",
+      "**Linux:** the service places the panel from Mutter even when it has no `DISPLAY`, and says so in the log.",
+      "feat(android): weave stage timing trace for the browser weave route (#2915). Off by default; enable with `debug.xrt.DXR_ANDROID_WEAVE_STAGE_TRACE=1`.",
+      "feat(conversion): read the SOG v3 camera block from `extras.displayxr.camera` (#2918)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-conversion-open@model-builder-v1.1.0",
