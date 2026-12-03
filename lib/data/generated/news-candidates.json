@@ -11,12 +11,37 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-demo-avatar@v0.15.1",
+    "repo": "displayxr-demo-avatar",
+    "tag": "v0.15.1",
+    "title": "v0.15.1",
+    "date": "2026-12-03",
+    "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.15.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-gaussiansplat@v1.31.0",
     "repo": "displayxr-demo-gaussiansplat",
     "tag": "v1.31.0",
     "title": "v1.31.0",
     "date": "2026-12-03",
     "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.31.0",
+    "prerelease": false,
+    "featureLines": [
+      "Opens SOG version 3 splat bundles (written by splat-transform 3.11+), including the camera block the DisplayXR Gallery stores under `extras.displayxr`. Before this, a v3 bundle was refused.",
+      "Loader: read SOG version 3 bundles (exponential-map quaternions, the new opacity curve and 24-bit `shN` labels); the camera is looked up at `extras.displayxr.camera` first, then at the v2 top-level `camera` (#175)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-demo-mediaplayer@v1.26.1",
+    "repo": "displayxr-demo-mediaplayer",
+    "tag": "v1.26.1",
+    "title": "v1.26.1",
+    "date": "2026-12-03",
+    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.26.1",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -591,19 +616,6 @@
     "looksMechanical": true
   },
   {
-    "id": "displayxr-demo-mediaplayer@v1.23.1",
-    "repo": "displayxr-demo-mediaplayer",
-    "tag": "v1.23.1",
-    "title": "v1.23.1",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.23.1",
-    "prerelease": false,
-    "featureLines": [
-      "**Untagged media now opens as 2D.** A file with no filename tag, no stereo metadata and no detector verdict opens flat instead of being assumed side-by-side from its aspect. The 2D/3D switch then converts it with **Convert to 3D**, rathe…"
-    ],
-    "looksMechanical": false
-  },
-  {
     "id": "displayxr-demo-mediaplayer@v1.24.0",
     "repo": "displayxr-demo-mediaplayer",
     "tag": "v1.24.0",
@@ -639,21 +651,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-avatar@v0.14.5",
-    "repo": "displayxr-demo-avatar",
-    "tag": "v0.14.5",
-    "title": "v0.14.5",
-    "date": "2026-11-25",
-    "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.14.5",
-    "prerelease": false,
-    "featureLines": [
-      "On Linux, the avatar now takes mouse and keyboard input while it runs inside the DisplayXR Shell workspace (#133).",
-      "On Windows on ARM (Snapdragon / Adreno), the avatar no longer freezes as a flat 2D image when a D3D12 or OpenGL app runs beside it (#134).",
-      "Linux: enable `XR_DXR_workspace_client_input` when the runtime advertises it, so the shell routes mouse and keyboard input to the app (#133)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-conversion@v0.1.1",
