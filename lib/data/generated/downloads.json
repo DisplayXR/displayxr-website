@@ -365,13 +365,13 @@
       "id": "model_builder",
       "repo": "displayxr-conversion-open",
       "repoUrl": "https://github.com/DisplayXR/displayxr-conversion-open",
-      "version": "1.1.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.1.0",
+      "version": "1.1.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.1.1",
       "files": {
         "Windows": {
-          "file": "DisplayXRModelBuilderSetup-1.1.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.1.0/DisplayXRModelBuilderSetup-1.1.0.exe",
-          "size": 245528824
+          "file": "DisplayXRModelBuilderSetup-1.1.1.exe",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.1.1/DisplayXRModelBuilderSetup-1.1.1.exe",
+          "size": 245529016
         }
       }
     }
