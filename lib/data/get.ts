@@ -51,7 +51,7 @@ export const INCLUDED: Included[] = [
   // Components page sends you to this page. No MCP on macOS until installer #110.
   { name: "Dashboard", gloss: "see your display and change settings", on: ["macOS", "Linux"] },
   { name: "2D-to-3D conversion", gloss: "turns ordinary photos, video and windows into 3D", on: ["Windows"] },
-  { name: "Leia SR plug-in and Leia conversion", gloss: "for Leia SR displays: 3D output and Leia's own 2D-to-3D conversion", on: ["Linux"] },
+  { name: "Leia SR plug-in and Leia conversion", gloss: "for Leia SR displays: 3D output and Leia's own 2D-to-3D conversion", on: ["Windows", "Linux"] },
   { name: "Three demo apps", gloss: "splats, 3D models, 3D photos and video; two more are optional, below", on: ["Windows", "macOS", "Linux", "Android"] },
   { name: "AI assistant tools", gloss: "optional; lets AI assistants drive 3D apps", on: ["Windows"] },
   { name: "DisplayXR Browser", gloss: "optional: tick it in the installer; a web browser that shows 3D web pages in 3D", on: ["Android"] },
