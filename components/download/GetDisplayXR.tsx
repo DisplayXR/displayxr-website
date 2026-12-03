@@ -210,13 +210,13 @@ export function GetDisplayXR({ data }: { data: DownloadsData }) {
             <h2 id="have-h" className="text-xs font-semibold uppercase tracking-wider text-text-secondary">Already have DisplayXR?</h2>
             {os === "Android" ? (
               <p className="text-sm leading-relaxed text-text-primary">
-                Open <strong>DisplayXR Installer</strong> on the tablet and tap <strong>Install / Update</strong>. It updates what
+                Open <strong>DXR Installer</strong> on the tablet and tap <strong>Install / Update</strong>. It updates what
                 you have and keeps your settings.
               </p>
             ) : os === "Windows" ? (
               <>
                 <p className="text-sm leading-relaxed text-text-primary">
-                  Open the <strong>DisplayXR Dashboard</strong> from the Start menu. Its <strong>Components</strong> page shows what you have and installs,
+                  Open the <strong>DXR Dashboard</strong> from the Start menu. Its <strong>Components</strong> page shows what you have and installs,
                   updates and removes everything on this page, add-ons included.
                 </p>
                 <p className="text-xs text-text-secondary">This page is for a first install, other computers and offline copies.</p>

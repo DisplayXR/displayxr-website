@@ -194,7 +194,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "If two plug-ins are installed, which one wins?",
-        a: "The highest-priority plug-in whose hardware is present, with the simulated display always last. Users can override the choice, per screen if they want, from the command line or the DisplayXR Dashboard.",
+        a: "The highest-priority plug-in whose hardware is present, with the simulated display always last. Users can override the choice, per screen if they want, from the command line or the DXR Dashboard.",
       },
       {
         q: "Is there a certification?",

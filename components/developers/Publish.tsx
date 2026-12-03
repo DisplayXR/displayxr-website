@@ -45,7 +45,7 @@ export function Publish() {
         <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-accent">Open for publishers</p>
         <h2 className="mb-3 text-2xl font-semibold tracking-tight text-text-primary">Build one component. Reach every spatial display.</h2>
         <p className="mb-6 max-w-3xl text-text-secondary">
-          You host the files and keep your customers. Once listed, the DisplayXR Dashboard and the download page send
+          You host the files and keep your customers. Once listed, the DXR Dashboard and the download page send
           people to your release. Listing costs nothing.
         </p>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
