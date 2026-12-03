@@ -91,6 +91,21 @@
     "date": "2026-12-03",
     "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.28.0",
     "prerelease": false,
+    "featureLines": [
+      "**Portrait Android phones no longer flicker between 3D and 2D.** The eye fallback now learns the quarter turn between the viewer's head roll and the display, so a phone held in portrait keeps its 3D steady (#633).",
+      "**3D follows the viewer leaving on Android.** A face that has left the camera is dropped about 0.3 s after its last detection instead of about 27 s, so tracking state and 3D follow the viewer away promptly (#635).",
+      "Android builds now use CNSDK v0.10.104 (was v0.10.98). The motion sensors keep running after an app returns from the background, and the release carries the gyro-assisted weave predictor and panel timing taken from the display's own refr…"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.73.0",
+    "repo": "displayxr-runtime",
+    "tag": "v2.73.0",
+    "title": "v2.73.0",
+    "date": "2026-12-03",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.73.0",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -367,21 +382,6 @@
     "featureLines": [
       "New DisplayXR v3 app icon and installer artwork. The package is now named **DXR MCP Tools** (it was DisplayXR MCP Tools), in Apps & Features, the installer and the macOS package.",
       "Unchanged: library, adapter and pipe names, the MCP server name, install folders and file names. An existing install upgrades in place."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.70.14",
-    "repo": "displayxr-runtime",
-    "tag": "v2.70.14",
-    "title": "DisplayXR Runtime v2.70.14",
-    "date": "2026-12-01",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.70.14",
-    "prerelease": false,
-    "featureLines": [
-      "**Linux: no more dark border around inline-3D canvases in the DisplayXR Browser.** The Linux service weave engine now gives a 2D tile's hole edge in the atlas the tile's own colour instead of black, removing the dark 1-2 px border that f…",
-      "Also in this release: conversion provider selection falls through correctly (idle capabilities follow their provider to FAILED / UNLICENSED, and `displayxr-cli conv warm --wait` re-targets when the warmed provider fails); Android `XR_DXR…",
-      "brand: v3 icons and installer artwork (#2904)"
     ],
     "looksMechanical": false
   },
