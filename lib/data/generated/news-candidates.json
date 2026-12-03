@@ -3,7 +3,7 @@
     "id": "displayxr-conversion-open@model-builder-v1.1.1",
     "repo": "displayxr-conversion-open",
     "tag": "model-builder-v1.1.1",
-    "title": "DisplayXR Model Builder 1.1.1 (research preview)",
+    "title": "DXR Model Builder 1.1.1 (research preview)",
     "date": "2026-12-03",
     "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.1.1",
     "prerelease": false,
@@ -90,6 +90,17 @@
     "title": "DisplayXR v2.9.49",
     "date": "2026-12-03",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.49",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-installer@v2.9.50",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.50",
+    "title": "DisplayXR v2.9.50",
+    "date": "2026-12-03",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.50",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -605,17 +616,6 @@
       "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.47",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.47",
-    "title": "DisplayXR v2.9.47",
-    "date": "2026-11-28",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.47",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-mcp@v0.5.8",
