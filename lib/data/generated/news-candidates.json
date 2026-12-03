@@ -102,12 +102,17 @@
     "id": "displayxr-runtime@v2.73.0",
     "repo": "displayxr-runtime",
     "tag": "v2.73.0",
-    "title": "v2.73.0",
+    "title": "DisplayXR Runtime v2.73.0",
     "date": "2026-12-03",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.73.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Android: 3D stays on.** An Android app that restarts its session (after the camera permission prompt, or after going to the background and back) no longer comes back stuck in 2D (#2922).",
+      "**Android: steadier tracking from an updated vendor SDK.** The Android runtime APK now bundles the Leia display plug-in v2.28.0 and the vendor SDK it was built against (#2927). On a phone held in portrait, the display no longer flickers …",
+      "**Stereo camera:** a consumer that asks for 30 fps from a 60 fps camera no longer costs 60 rectifications a second — frames are rectified only when a stream will take them (#2919).",
+      "feat(dxr-get,catalog): replace a present prerequisite of a known edition with the catalog's build (#2921) — installing or updating DXR Leia Conversion upgrades an internal or research build of its model runtime to the catalog's public bu…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.12.0",
