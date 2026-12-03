@@ -163,28 +163,18 @@
     {
       "id": "gauss_demo",
       "repo": "displayxr-demo-gaussiansplat",
-      "version": "1.30.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.30.0",
+      "version": "1.31.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.31.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRGaussianSplatSetup-1.30.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/DisplayXRGaussianSplatSetup-1.30.0.exe",
-          "size": 6854584
-        },
-        "macOS": {
-          "file": "DisplayXRGaussianSplat-1.30.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/DisplayXRGaussianSplat-1.30.0.pkg",
-          "size": 9586410
-        },
-        "Linux": {
-          "file": "displayxr-gaussiansplat_1.30.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/displayxr-gaussiansplat_1.30.0_amd64.deb",
-          "size": 6034342
+          "file": "DisplayXRGaussianSplatSetup-1.31.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.0/DisplayXRGaussianSplatSetup-1.31.0.exe",
+          "size": 6744666
         },
         "Android": {
-          "file": "DisplayXRGaussianSplat-1.30.0.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/DisplayXRGaussianSplat-1.30.0.apk",
-          "size": 7940631
+          "file": "DisplayXRGaussianSplat-1.31.0.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.0/DisplayXRGaussianSplat-1.31.0.apk",
+          "size": 7941351
         }
       }
     },

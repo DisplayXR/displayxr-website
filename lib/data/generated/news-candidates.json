@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-demo-gaussiansplat@v1.31.0",
+    "repo": "displayxr-demo-gaussiansplat",
+    "tag": "v1.31.0",
+    "title": "v1.31.0",
+    "date": "2026-12-03",
+    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.31.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.40.1",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.40.1",
@@ -578,19 +589,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-gaussiansplat@v1.29.10",
-    "repo": "displayxr-demo-gaussiansplat",
-    "tag": "v1.29.10",
-    "title": "v1.29.10",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.10",
-    "prerelease": false,
-    "featureLines": [
-      "On macOS, a camera-rig scene now opens framed as the photograph wherever the window sits, including Retina and mixed-scale multi-monitor setups: the rest anchor is recomputed per frame instead of once at load."
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-mediaplayer@v1.23.1",

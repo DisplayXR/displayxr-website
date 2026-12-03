@@ -56,7 +56,7 @@
     "type": "3d",
     "icon": "/demos/displayxr-demo-gaussiansplat/gaussian_splatting_icon.png",
     "repoUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.30.0",
-    "tag": "v1.30.0"
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.31.0",
+    "tag": "v1.31.0"
   }
 ]
