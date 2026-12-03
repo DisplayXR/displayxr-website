@@ -215,7 +215,7 @@ export const ADDONS: Addon[] = [
       { k: "Licence", v: "The publisher's research-only licence: no commercial use. You read and accept it before anything downloads." },
       // From model-builder-v1.0.0 (2026-11-28). The builder is a separate,
       // optional install; no download button for it until its catalog row lands.
-      // Not yet: Linux (.deb unreleased), macOS (later), `--model auto`.
+      // Not yet: Linux (.deb unreleased), macOS (later). `--model auto` shipped in runtime v2.70.13 (#2892).
       { k: "Needs", v: "Windows, with its 2D-to-3D conversion, plus the model builder: a separate, optional install, from the Dashboard or the link below. About 12 GB of free memory and 12 GB of free disk space during the one-time build on your computer, and an internet connection for the one-time model download." },
     ],
     ways: {
@@ -223,7 +223,7 @@ export const ADDONS: Addon[] = [
         dash: "Research preview › SHARP",
         download: true,
         downloadLabel: "Or get the model builder for Windows",
-        cli: "displayxr-cli conv models fetch dxr-open-sharp --model sharp-int4-1536 --accept-license apple-amlr",
+        cli: "displayxr-cli conv models fetch dxr-open-sharp --model auto --accept-license apple-amlr",
       },
     },
     unavailable: "Available on Windows.",
