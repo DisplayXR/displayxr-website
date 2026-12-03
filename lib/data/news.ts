@@ -107,6 +107,26 @@ export const NEWS_KIND_LABELS: Record<NewsKind, string> = {
  */
 export const NEWS: NewsItem[] = [
   {
+    id: "play-armsx2-stereoscopic",
+    date: "2026-12-03",
+    kind: "product",
+    tier: "list",
+    headline: "ARMSX2 stereoscopic by AndrewGDX gains a DisplayXR output",
+    blurb:
+      "AndrewGDX's stereoscopic fork of the ARMSX2 emulator for Android now hands both eyes to the DisplayXR runtime for the spatial display; pick DisplayXR in its stereo settings. An AndrewGDX project, with DisplayXR builds released December 3. Bring your own software.",
+    href: "/play#community",
+  },
+  {
+    id: "play-ppsspp-stereoscopic",
+    date: "2026-12-03",
+    kind: "product",
+    tier: "list",
+    headline: "PPSSPP stereoscopic by AndrewGDX gains a DisplayXR output",
+    blurb:
+      "AndrewGDX's stereoscopic fork of the PPSSPP emulator for Android hands both eyes to the DisplayXR runtime for the spatial display, on Vulkan. An AndrewGDX project, with DisplayXR builds released December 3. Bring your own software.",
+    href: "/play#community",
+  },
+  {
     id: "play-dolphin-3d",
     date: "2026-11-28",
     kind: "product",

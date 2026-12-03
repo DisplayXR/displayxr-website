@@ -41,6 +41,45 @@ export const DOLPHIN_MIN_RUNTIME = "2.68.2";
 /** Whether the app asks for camera access when 3D is turned on (v0.1.0 does; a device test may drop it). */
 export const DOLPHIN_ASKS_CAMERA = true;
 
+// Emulators by other authors that carry a DisplayXR output (Android). Listed
+// with the author's consent (given on the author's merged PRs, 2026-12-03). Rules:
+// credit the author; it is the author's project, not ours; no console-maker marks; no
+// games, BIOS or firmware shipped or linked; no performance numbers; no
+// "verified" / "conformant"; no limits line beyond what the author publishes.
+export interface CommunityApp {
+  id: string;
+  name: string;
+  author: { name: string; href: string };
+  text: string;
+  facts: string[];
+  release: { label: string; href: string };
+  download: string;
+  repo: string;
+}
+
+export const COMMUNITY_APPS: CommunityApp[] = [
+  {
+    id: "ppsspp-stereoscopic",
+    name: "PPSSPP stereoscopic",
+    author: { name: "AndrewGDX", href: "https://github.com/AndrewGDX" },
+    text: "A fork of the PPSSPP emulator that renders both eyes and hands them to the DisplayXR runtime for the spatial display.",
+    facts: ["Android, Vulkan only", "Tested on DisplayXR runtime 2.70.6", "May ask for camera access (for head tracking)"],
+    release: { label: "1.20.4-5245", href: "https://github.com/AndrewGDX/ppsspp-stereoscopic/releases/tag/1.20.4-5245" },
+    download: "https://github.com/AndrewGDX/ppsspp-stereoscopic/releases/download/1.20.4-5245/PPSSPP-android-displayxr-apk.zip",
+    repo: "https://github.com/AndrewGDX/ppsspp-stereoscopic",
+  },
+  {
+    id: "armsx2-stereoscopic",
+    name: "ARMSX2 stereoscopic",
+    author: { name: "AndrewGDX", href: "https://github.com/AndrewGDX" },
+    text: "A fork of the ARMSX2 emulator with the same DisplayXR output. Pick DisplayXR in the app's stereo settings (it starts as Half SBS).",
+    facts: ["Android, Vulkan", "May ask for camera access (for head tracking)"],
+    release: { label: "v2.8.2-stereoscopic", href: "https://github.com/AndrewGDX/pcsx2-stereoscopic/releases/tag/v2.8.2-stereoscopic" },
+    download: "https://github.com/AndrewGDX/pcsx2-stereoscopic/releases/download/v2.8.2-stereoscopic/armsx2-android-arm64-displayxr.zip",
+    repo: "https://github.com/AndrewGDX/pcsx2-stereoscopic",
+  },
+];
+
 export const SYSTEMS: PlaySystem[] = [
   {
     id: "steam",
@@ -86,7 +125,7 @@ export const SYSTEMS: PlaySystem[] = [
     primary: { label: "Get the companion app", href: PLAY_ANDROID_RELEASES },
     secondary: { label: "Install guide", href: PLAY_ANDROID_REPO },
     note: "First game: Minecraft Bedrock.",
-    more: { text: "Also on Android: Dolphin 3D, based on the Dolphin emulator.", label: "Dolphin 3D", href: DOLPHIN_PAGE },
+    more: { text: "Also on Android: Dolphin 3D, based on the Dolphin emulator, and two emulators by AndrewGDX.", label: "Dolphin 3D", href: DOLPHIN_PAGE },
   },
 ];
 
