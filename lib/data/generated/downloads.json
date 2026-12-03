@@ -6,7 +6,7 @@
       "Windows": {
         "file": "DisplayXRBundle-2.9.49.exe",
         "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.49/DisplayXRBundle-2.9.49.exe",
-        "size": 149836167
+        "size": 149846744
       },
       "macOS": {
         "file": "DisplayXRBundle-2.9.49.pkg",
@@ -91,18 +91,18 @@
     {
       "id": "leia_plugin",
       "repo": "displayxr-leia-plugin",
-      "version": "2.27.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.27.0",
+      "version": "2.28.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.28.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaSRSetup-2.27.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.27.0/DisplayXRLeiaSRSetup-2.27.0.exe",
-          "size": 1005256
+          "file": "DisplayXRLeiaSRSetup-2.28.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.28.0/DisplayXRLeiaSRSetup-2.28.0.exe",
+          "size": 877234
         },
         "Linux": {
-          "file": "displayxr-leia-sr_2.27.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.27.0/displayxr-leia-sr_2.27.0_amd64.deb",
-          "size": 559766
+          "file": "displayxr-leia-sr_2.28.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.28.0/displayxr-leia-sr_2.28.0_amd64.deb",
+          "size": 559774
         }
       }
     },
@@ -243,10 +243,13 @@
           "size": 6005290
         }
       }
-    },
+    }
+  ],
+  "addons": [
     {
       "id": "avatar_demo",
       "repo": "displayxr-demo-avatar",
+      "repoUrl": "https://github.com/DisplayXR/displayxr-demo-avatar",
       "version": "0.15.1",
       "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.15.1",
       "files": {
@@ -275,6 +278,7 @@
     {
       "id": "earthview_demo",
       "repo": "displayxr-demo-earthview",
+      "repoUrl": "https://github.com/DisplayXR/displayxr-demo-earthview",
       "version": "0.12.3",
       "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.3",
       "files": {
@@ -299,9 +303,7 @@
           "size": 40057503
         }
       }
-    }
-  ],
-  "addons": [
+    },
     {
       "id": "shell",
       "repo": "displayxr-shell-releases",
