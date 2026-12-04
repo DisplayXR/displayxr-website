@@ -20,8 +20,14 @@
     "date": "2026-12-04",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.73.1",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Android: camera starts are clean again.** The hosted surface ignores status-bar insets, so opening or switching a camera no longer squeezes the woven picture for a second. (#2935)",
+      "**Android: no more freeze on pause/resume of a 3D client.** The IPC main loop no longer waits on a weave mutex that teardown destroys. (#2933)",
+      "**Lume Pad 2 front 3D camera eye order fixed**: this APK bundles Leia plug-in **v2.28.1** (#640 there). Plug-in and runtime APK are both built against CNSDK 0.10.104, matching the vendor services the bundle installs.",
+      "Android: read-only runtime status provider and an \"Open DXR Dashboard\" entry; per-session status (3D on / sees you) reports the panel's real 3D state. (#2932, #2937, #2942)",
+      "Catalog: a generic upgrade-if-older rule for external prerequisites (off for LeiaSR for now); LeiaSR is detected by its SR Service and its 32-bit Add/Remove Programs entry. (#2936, #2931, #2934)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-conversion-open@model-builder-v1.1.1",
@@ -126,10 +132,8 @@
     "date": "2026-12-03",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.50",
     "prerelease": false,
-    "featureLines": [
-      "Windows: if a Leia display is connected and the Leia SR runtime is missing, the Leia plug-in is installed through dxr-get, which fetches the Leia SR runtime."
-    ],
-    "looksMechanical": false
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-leia-plugin@v2.28.0",
