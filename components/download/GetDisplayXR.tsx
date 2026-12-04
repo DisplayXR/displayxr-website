@@ -209,8 +209,8 @@ export function GetDisplayXR({ data }: { data: DownloadsData }) {
             </ul>
             {os === "Windows" && (
               <p className="rounded-lg bg-accent/10 p-3 text-sm leading-relaxed text-text-secondary">
-                <strong className="font-semibold text-text-primary">On a Leia SR display</strong> it also adds the Leia SR plug-in and Leia&apos;s own
-                2D-to-3D conversion, and downloads the Leia software they need. On any other screen it leaves them out.
+                <strong className="font-semibold text-text-primary">The Leia components</strong> are installed on every PC and stay inactive on
+                other screens. You can untick them on the installer&apos;s Components page.
               </p>
             )}
             <p className="text-xs leading-relaxed text-text-secondary">
