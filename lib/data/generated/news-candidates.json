@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-conversion-open@model-builder-v1.2.0",
+    "repo": "displayxr-conversion-open",
+    "tag": "model-builder-v1.2.0",
+    "title": "DisplayXR Model Builder 1.2.0 (research preview)",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.2.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.28.1",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.28.1",
@@ -304,20 +315,6 @@
       "**Linux:** the service places the panel from Mutter even when it has no `DISPLAY`, and says so in the log.",
       "feat(android): weave stage timing trace for the browser weave route (#2915). Off by default; enable with `debug.xrt.DXR_ANDROID_WEAVE_STAGE_TRACE=1`.",
       "feat(conversion): read the SOG v3 camera block from `extras.displayxr.camera` (#2918)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-conversion-open@model-builder-v1.1.0",
-    "repo": "displayxr-conversion-open",
-    "tag": "model-builder-v1.1.0",
-    "title": "DisplayXR Model Builder 1.1.0 (research preview)",
-    "date": "2026-12-01",
-    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.1.0",
-    "prerelease": false,
-    "featureLines": [
-      "New DisplayXR v3 app icon and installer artwork. The app is now named **DXR Model Builder (research preview)** (it was DisplayXR Model Builder (research preview)), in Apps & Features, the installer and the DXR Dashboard / Catalog.",
-      "The builder's recipes and outputs are unchanged from 1.0.0: it builds the same models, byte for byte. Install folder, registry keys, the uninstall entry and file names are unchanged, so an existing install upgrades in place."
     ],
     "looksMechanical": false
   },

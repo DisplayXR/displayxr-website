@@ -6,7 +6,7 @@
       "Windows": {
         "file": "DisplayXRBundle-2.9.50.exe",
         "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.50/DisplayXRBundle-2.9.50.exe",
-        "size": 149842393
+        "size": 149852976
       },
       "macOS": {
         "file": "DisplayXRBundle-2.9.50.pkg",
@@ -365,13 +365,18 @@
       "id": "model_builder",
       "repo": "displayxr-conversion-open",
       "repoUrl": "https://github.com/DisplayXR/displayxr-conversion-open",
-      "version": "1.1.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.1.1",
+      "version": "1.2.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/model-builder-v1.2.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRModelBuilderSetup-1.1.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.1.1/DisplayXRModelBuilderSetup-1.1.1.exe",
-          "size": 245529016
+          "file": "DisplayXRModelBuilderSetup-1.2.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.2.0/DisplayXRModelBuilderSetup-1.2.0.exe",
+          "size": 245528656
+        },
+        "Linux": {
+          "file": "displayxr-model-builder_1.2.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.2.0/displayxr-model-builder_1.2.0_amd64.deb",
+          "size": 257514500
         }
       }
     }
