@@ -11,6 +11,20 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-demo-mediaplayer@v1.26.2",
+    "repo": "displayxr-demo-mediaplayer",
+    "tag": "v1.26.2",
+    "title": "v1.26.2",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.26.2",
+    "prerelease": false,
+    "featureLines": [
+      "Reconverged pictures no longer show one-eye black strips at their left and right edges. When you shift a picture's convergence, the player now enlarges it slightly (by up to 15%) and crops to the region both eyes share, the same rule the…",
+      "View: a reconverged picture is shown through the common window of both eyes, replacing the mirror-filled edge (#302)"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-installer@v2.9.51",
     "repo": "displayxr-installer",
     "tag": "v2.9.51",
@@ -99,6 +113,17 @@
       "android: report a per-session focused flag in the status provider (#2947)"
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.74.1",
+    "repo": "displayxr-runtime",
+    "tag": "v2.74.1",
+    "title": "v2.74.1",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-ultraleap@v0.2.1",
@@ -337,23 +362,6 @@
       "Open DisplayXR Camera stills (MPF stereo .jpg) and side-by-side clips at their own convergence; Android \"Open in Player\" (#292, #293)",
       "DeoVR JSON libraries, DeoVR filename lens tokens (`_180`, `_360`, `_fisheye190`, `_mkx200`, `_rf52`, ...) and remote video (#296)",
       "\"Show file names\" on the tablet browser's tiles, remembered between launches (#300)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.72.0",
-    "repo": "displayxr-runtime",
-    "tag": "v2.72.0",
-    "title": "DisplayXR Runtime v2.72.0",
-    "date": "2026-12-02",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.72.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Android: the DisplayXR Browser's 3D Camera works on portrait-natural phones and opens much faster.** The Android runtime APK now bundles a display plug-in that reports the stereo camera frame's orientation, so the 3D Camera shows both …",
-      "**Conversion:** SOG v3 files carry their camera block in `extras.displayxr.camera`, and the runtime now reads it from there.",
-      "**Linux:** the service places the panel from Mutter even when it has no `DISPLAY`, and says so in the log.",
-      "feat(android): weave stage timing trace for the browser weave route (#2915). Off by default; enable with `debug.xrt.DXR_ANDROID_WEAVE_STAGE_TRACE=1`.",
-      "feat(conversion): read the SOG v3 camera block from `extras.displayxr.camera` (#2918)"
     ],
     "looksMechanical": false
   },
@@ -632,21 +640,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-mediaplayer@v1.24.0",
-    "repo": "displayxr-demo-mediaplayer",
-    "tag": "v1.24.0",
-    "title": "v1.24.0",
-    "date": "2026-11-26",
-    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.24.0",
-    "prerelease": false,
-    "featureLines": [
-      "**The player follows a live change of the runtime's rendering-mode table.** When the display's set of rendering modes changes while the player is running, it re-reads the table, adopts the new active mode and names it in the mode toast. …",
-      "Follows a live rendering-mode table change (`XR_DXR_display_info` v27) and sizes the atlas from the v28 worst case, on desktop and Android (#290).",
-      "A one-view \"Same as 2D\" 3D slot is still treated as the 3D mode, so the 2D/3D toggle stays available when that look is chosen for 3D (#290)."
-    ],
-    "looksMechanical": false
   },
   {
     "id": "dolphin@v0.1.0",
