@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-installer@v2.9.51",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.51",
+    "title": "DisplayXR v2.9.51",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.51",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.28.1",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.28.1",
@@ -505,17 +516,6 @@
     "title": "DisplayXR Browser v1.11.1",
     "date": "2026-11-30",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.11.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-installer@v2.9.48",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.48",
-    "title": "DisplayXR v2.9.48",
-    "date": "2026-11-30",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.48",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
