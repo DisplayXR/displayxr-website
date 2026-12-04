@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-leia-plugin@v2.28.1",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.28.1",
+    "title": "v2.28.1",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.28.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-conversion-open@model-builder-v1.1.1",
     "repo": "displayxr-conversion-open",
     "tag": "model-builder-v1.1.1",
@@ -102,8 +113,10 @@
     "date": "2026-12-03",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.50",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "Windows: if a Leia display is connected and the Leia SR runtime is missing, the Leia plug-in is installed through dxr-get, which fetches the Leia SR runtime."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-plugin@v2.28.0",
@@ -497,26 +510,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.25.0",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.25.0",
-    "title": "v2.25.0",
-    "date": "2026-11-29",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.25.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Windows: a second selectable 3D mode, \"LeiaSR multi-viewer\"** — weaves for up to 4 simultaneously tracked viewers (#602).",
-      "**Per-view size now comes from SR's `srDisplayGetRecommendedViewScale`**, so render targets match what the SR runtime recommends; on older SR runtimes it falls back to the halved side-by-side texture size. SR SDK v2 pinned to 1.40.0.3810…",
-      "**Android stereo camera v8** — camera modes, controls and stills, a lens-phase lock, and 60 fps front-pair tracking-frame timing (#612).",
-      "Windows: \"LeiaSR multi-viewer\" 3D mode, weaving for up to 4 tracked viewers (#602)",
-      "SR: per-view size from `srDisplayGetRecommendedViewScale`, else the halved side-by-side texture size; SR SDK v2 pinned to 1.40.0.3810 (Windows) and 1.39.0.3803 (Linux) (#607)",
-      "Android stereo camera: spec v8 slots (modes, controls, stills) (#590), lossy-still flag and pair default focus",
-      "Android stereo camera: lens-phase lock (nearest-frame re-pairing, bounded restarts)",
-      "Android stereo camera: tracking-frame timing (60 fps front pair, physical stamp, capture timing, scan-out hand-over) (#612)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-ultraleap@v0.1.0",
@@ -946,7 +939,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.49",
+    "title": "Android tablet bundle (latest) — v2.9.50",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,
