@@ -11,6 +11,25 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-demo-mediaplayer@pro-v0.13.0",
+    "repo": "displayxr-demo-mediaplayer",
+    "tag": "pro-v0.13.0",
+    "title": "Media Player Pro 0.13.0",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/pro-v0.13.0",
+    "prerelease": false,
+    "featureLines": [
+      "New name and look: the app is now **DXR Media Player Pro**, with the new DXR app icon and installer artwork.",
+      "A plain 2D file opens in flat 2D until the operator picks a mode; after that choice, the chosen mode holds for every file.",
+      "DisplayXR Camera files open at their own convergence, and the file's value wins over auto-convergence (press A to re-measure).",
+      "New DXR app icons and installer artwork (#297, #301)",
+      "App renamed to \"DXR Media Player Pro\" on every surface (#298)",
+      "Open DisplayXR Camera files (MPF stills, SBS images and clips) at the camera's suggested convergence (#293)",
+      "DeoVR compatibility: DeoVR JSON libraries, filename lens tokens and remote http(s) video (#296)"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-demo-mediaplayer@v1.26.2",
     "repo": "displayxr-demo-mediaplayer",
     "tag": "v1.26.2",
@@ -118,7 +137,7 @@
     "id": "displayxr-runtime@v2.74.1",
     "repo": "displayxr-runtime",
     "tag": "v2.74.1",
-    "title": "v2.74.1",
+    "title": "DisplayXR Runtime v2.74.1",
     "date": "2026-12-04",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.1",
     "prerelease": false,
@@ -132,6 +151,17 @@
     "title": "v0.2.1",
     "date": "2026-12-04",
     "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-ultraleap@v0.2.2",
+    "repo": "displayxr-ultraleap",
+    "tag": "v0.2.2",
+    "title": "v0.2.2",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.2",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -419,19 +449,6 @@
     "looksMechanical": false
   },
   {
-    "id": "displayxr-demo-mediaplayer@v1.25.0",
-    "repo": "displayxr-demo-mediaplayer",
-    "tag": "v1.25.0",
-    "title": "v1.25.0",
-    "date": "2026-12-01",
-    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.25.0",
-    "prerelease": false,
-    "featureLines": [
-      "New DisplayXR v3 app icon and installer artwork. The app is now named **DXR Media Player** (it was DisplayXR Stereo Media Player Demo). The Windows installer also adds a desktop shortcut."
-    ],
-    "looksMechanical": false
-  },
-  {
     "id": "displayxr-demo-modelviewer@v0.40.0",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.40.0",
@@ -530,22 +547,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-ultraleap@v0.1.0",
-    "repo": "displayxr-ultraleap",
-    "tag": "v0.1.0",
-    "title": "v0.1.0",
-    "date": "2026-11-29",
-    "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.1.0",
-    "prerelease": true,
-    "featureLines": [
-      "The Ultraleap hands input provider moves out of the runtime and ships as an opt-in component of its own. With an Ultraleap / Leap Motion camera on the desk, your hands show up in DisplayXR apps as a pair of OpenXR controllers and as `XR_…",
-      "Palm pose → grip / aim, pinch → select, grab → menu (`khr/simple_controller`), plus the 26-joint hand set. Hands are placed relative to the display.",
-      "LeapC is bound at run time by absolute path from the Ultraleap install. Nothing of Ultraleap's is shipped. Non-default location: `displayxr-cli input set ultraleap LEAPC_PATH <folder>`.",
-      "Every knob is a setting: `displayxr-cli input options ultraleap`."
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-ultraleap@v0.1.1",

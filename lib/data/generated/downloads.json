@@ -69,7 +69,12 @@
         "Windows": {
           "file": "DisplayXRSetup-2.74.1.exe",
           "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.74.1/DisplayXRSetup-2.74.1.exe",
-          "size": 50486187
+          "size": 50754008
+        },
+        "macOS": {
+          "file": "DisplayXR-Installer-2.74.1.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.74.1/DisplayXR-Installer-2.74.1.pkg",
+          "size": 50438424
         },
         "Linux": {
           "file": "displayxr-runtime_2.74.1_amd64.deb",
@@ -346,15 +351,9 @@
       "id": "ultraleap",
       "repo": "displayxr-ultraleap",
       "repoUrl": "https://github.com/DisplayXR/displayxr-ultraleap",
-      "version": "0.2.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.1",
-      "files": {
-        "Windows": {
-          "file": "DisplayXRUltraleapSetup-0.2.1.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.2.1/DisplayXRUltraleapSetup-0.2.1.0.exe",
-          "size": 513480
-        }
-      }
+      "version": "0.2.2",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.2",
+      "files": {}
     },
     {
       "id": "model_builder",
