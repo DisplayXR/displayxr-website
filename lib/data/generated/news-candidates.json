@@ -46,9 +46,9 @@
     "prerelease": false,
     "featureLines": [
       "Android stereo camera batch: the rear camera pair now streams from the sensors' binned whole-field mode at a lower default rate that leaves headroom for head tracking, the viewfinder starts showing pairs immediately instead of waiting fo…",
-      "Android: the rear stereo pair streams from the sensors' binned whole-field mode; JPEG stills are still read from the full sensor array. The previous behaviour stays available through a debug property.",
-      "Android: the rear pair's default stream rate is chosen for the whole device, so it no longer starves the head-tracking camera; a debug property still forces any rate.",
-      "Android: a stereo camera start publishes its pairs to the app right away while the lens-phase lock measures and restarts behind them (kill switch: `debug.dxr.leia.scam_early_preview=0`)."
+      "Android: the rear stereo pair streams from the sensors' binned whole-field mode; JPEG stills are still read from the full sensor array. The previous behaviour stays available through a debug property. (#613)",
+      "Android: the rear pair's default stream rate is chosen for the whole device, so it no longer starves the head-tracking camera; a debug property still forces any rate. (#613)",
+      "Android: a stereo camera start publishes its pairs to the app right away while the lens-phase lock measures and restarts behind them (kill switch: `debug.dxr.leia.scam_early_preview=0`). (#618)"
     ],
     "looksMechanical": false
   },
@@ -66,6 +66,24 @@
       "**Lume Pad 2 front 3D camera eye order fixed**: this APK bundles Leia plug-in **v2.28.1** (#640 there). Plug-in and runtime APK are both built against CNSDK 0.10.104, matching the vendor services the bundle installs.",
       "Android: read-only runtime status provider and an \"Open DXR Dashboard\" entry; per-session status (3D on / sees you) reports the panel's real 3D state. (#2932, #2937, #2942)",
       "Catalog: a generic upgrade-if-older rule for external prerequisites (off for LeiaSR for now); LeiaSR is detected by its SR Service and its 32-bit Add/Remove Programs entry. (#2936, #2931, #2934)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.74.0",
+    "repo": "displayxr-runtime",
+    "tag": "v2.74.0",
+    "title": "DisplayXR Runtime v2.74.0",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.0",
+    "prerelease": false,
+    "featureLines": [
+      "**Android stereo camera.** The Android runtime now bundles display plug-in v2.29.0: the rear camera pair streams at a lower default rate so its delivery stays stable alongside head tracking, re-paired stereo frames keep their own per-eye…",
+      "**`XR_DXR_stereo_camera` spec version 9** adds optional GPU-buffer frame delivery. This release ships stage 1 (the runtime side), **off by default behind a kill switch**; it takes effect only with a display plug-in that implements it.",
+      "stereo_camera: v9 GPU-buffer frame delivery, stage 1, behind a kill switch (c3120ad83)",
+      "plugin iface: stereo camera v9 GPU-frame slots (header only) (3f9e3f034)",
+      "spec(stereo_camera): GPU-buffer frame delivery design (#2943)",
+      "android: report a per-session focused flag in the status provider (#2947)"
     ],
     "looksMechanical": false
   },
@@ -322,22 +340,6 @@
       "**The stereo camera opens promptly on Android.** When the runtime has not yet granted camera access, the plug-in now waits for it instead of retrying, so the first picture arrives in under a second rather than after several seconds of re…",
       "Release builds now carry the newer stereo camera code: camera modes, controls, still capture, calibration source/generation reporting, physical sensor timestamps for the tracking feed, and lens phase lock on by default. The phase lock ca…",
       "Android builds are pinned to runtime v2.71.1 (#630)."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.71.1",
-    "repo": "displayxr-runtime",
-    "tag": "v2.71.1",
-    "title": "DisplayXR Runtime v2.71.1",
-    "date": "2026-12-02",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.71.1",
-    "prerelease": false,
-    "featureLines": [
-      "On Leia displays, Leia's 2D-to-3D conversion now installs together with **DXR Leia Conversion** from the Dashboard's Components page — no separate download step (#2912). A conversion provider no longer stays switched off after a single o…",
-      "feat(catalog): Leia conversion prerequisite installs with DXR Leia Conversion from its public release (#2912) (590f34257)",
-      "feat(catalog): list the five demo apps as schema-2 `app` items (243d4ba95)",
-      "feat(android): Avatar and EarthView are opt-in in install-android-bundle.sh (1cd9bde54)"
     ],
     "looksMechanical": false
   },
