@@ -21,6 +21,12 @@ function DlLink({ f, label, primary = true, className = "" }: { f: ReleaseFile; 
   );
 }
 
+/** Brand v3 app tile (public/icons/<name>.png, 128 px). Decorative: the card's heading names it. */
+function AppIcon({ name, size = 48 }: { name: string; size?: number }) {
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src={`/icons/${name}.png`} alt="" width={size} height={size} className="flex-none rounded-xl" />;
+}
+
 const toneClass = {
   who: "bg-accent/15 text-accent-hover border-accent/30",
   research: "bg-games/15 text-games-hover border-games/30",
@@ -35,7 +41,10 @@ function AddonCard({ a, os, data }: { a: Addon; os: Platform; data: DownloadsDat
   const elsewhere = Object.keys(a.ways).length > 0;
   return (
     <article id={`addon-${a.id}`} className="scroll-mt-28 flex flex-col gap-4 rounded-xl border border-border bg-surface p-6">
-      <span className={`self-start rounded-full border px-2.5 py-1 text-xs font-medium ${toneClass[a.badge.tone]}`}>{a.badge.label}</span>
+      <div className="flex items-start justify-between gap-3">
+        <span className={`self-start rounded-full border px-2.5 py-1 text-xs font-medium ${toneClass[a.badge.tone]}`}>{a.badge.label}</span>
+        {a.icon && <AppIcon name={a.icon} />}
+      </div>
       <div>
         <h3 className="mb-2 text-xl font-semibold text-text-primary">{a.name}</h3>
         <p className="text-sm leading-relaxed text-text-secondary">{a.descOn?.[os] ?? a.desc}</p>
@@ -149,8 +158,13 @@ export function GetDisplayXR({ data }: { data: DownloadsData }) {
         {/* The installer */}
         <section aria-labelledby="bundle-h" className="flex min-w-0 flex-[999_1_560px] flex-col gap-5 rounded-2xl border border-accent/40 bg-surface p-6 md:p-8">
           <div>
-            <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-accent-hover">New to DisplayXR · start here</p>
-            <h2 id="bundle-h" className="text-2xl font-semibold text-text-primary md:text-3xl">The DisplayXR installer</h2>
+            <div className="flex items-center gap-4">
+              <AppIcon name="installer" size={56} />
+              <div>
+                <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-accent-hover">New to DisplayXR · start here</p>
+                <h2 id="bundle-h" className="text-2xl font-semibold text-text-primary md:text-3xl">The DisplayXR installer</h2>
+              </div>
+            </div>
           </div>
           {bundle && data.installer ? (
             <div className="flex flex-col gap-2">
@@ -232,8 +246,13 @@ export function GetDisplayXR({ data }: { data: DownloadsData }) {
           </section>
           {os !== "Android" && data.browser && (
             <section aria-labelledby="browser-h" className="flex flex-col gap-3 rounded-2xl border border-border bg-surface p-6">
-              <p className="text-xs font-semibold uppercase tracking-wider text-text-secondary">Separate download</p>
-              <h2 id="browser-h" className="text-xl font-semibold text-text-primary">DisplayXR Browser</h2>
+              <div className="flex items-center gap-3">
+                <AppIcon name="browser" size={40} />
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-text-secondary">Separate download</p>
+                  <h2 id="browser-h" className="text-xl font-semibold text-text-primary">DisplayXR Browser</h2>
+                </div>
+              </div>
               <p className="text-sm leading-relaxed text-text-secondary">
                 A web browser that shows 3D web pages in 3D. Not in the installer; install DisplayXR first.
                 {os === "macOS" ? " For Apple silicon Macs." : ""}

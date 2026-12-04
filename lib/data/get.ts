@@ -126,12 +126,16 @@ export type Addon = {
   follow?: string;
   /** Upcoming card: nothing on any OS yet. */
   upcoming?: boolean;
+  /** Brand v3 app icon under public/icons/ (128 px tiles from the brand
+   * masters, design/v3/masters/icons/sizes/<name>_128.png). */
+  icon?: string;
 };
 
 export const ADDONS: Addon[] = [
   {
     id: "shell",
     gen: "shell",
+    icon: "shell",
     name: "Spatial desktop (Shell)",
     badge: { label: "Showcase · for developers", tone: "who" },
     desc: "Several 3D apps side by side in one 3D workspace, opened with Ctrl+Shift+Space. A demonstration of what apps can do together on a spatial display.",
@@ -149,6 +153,7 @@ export const ADDONS: Addon[] = [
   {
     id: "avatar",
     gen: "avatar_demo",
+    icon: "avatar",
     name: "Avatar",
     badge: { label: "Optional demo", tone: "who" },
     desc: "A see-through 3D avatar over your live screen.",
@@ -168,6 +173,7 @@ export const ADDONS: Addon[] = [
   {
     id: "earthview",
     gen: "earthview_demo",
+    icon: "earthview",
     name: "EarthView",
     badge: { label: "Optional demo", tone: "who" },
     desc: "Fly over 3D cities streamed from Google Photorealistic 3D Tiles.",
@@ -187,6 +193,7 @@ export const ADDONS: Addon[] = [
   {
     id: "head-tracking",
     gen: "tracking_open",
+    icon: "plugin-viewer",
     name: "Camera head tracking",
     badge: { label: "For displays without their own tracker", tone: "who" },
     desc: "Uses your webcam to follow your head, so 3D scenes shift as you move. A display that tracks you itself, such as Leia SR, does this already and takes over.",
@@ -203,6 +210,7 @@ export const ADDONS: Addon[] = [
     // The download is OUR model builder, never the model: SHARP itself has no
     // download button. The builder link stays secondary to the Dashboard route.
     gen: "model_builder",
+    icon: "modelbuilder",
     versionLabel: "Model builder",
     name: "SHARP photo-to-3D",
     badge: { label: "Research preview · non-commercial", tone: "research" },
@@ -228,28 +236,42 @@ export const ADDONS: Addon[] = [
     },
     unavailable: "Available on Windows.",
   },
+  // Released v0.2.0 (Windows). Download only (David, 2026-12-04): it is built
+  // at one exact runtime (ADR-063) and its catalog row lists only runtime
+  // 2.70.12, so the Dashboard will not install it on a current runtime. Add a
+  // Dashboard route once a build at the current runtime is in the catalog.
   {
     id: "ultraleap",
     gen: "ultraleap",
+    icon: "plugin-hands",
     name: "Ultraleap hand tracking",
-    badge: { label: "Coming soon", tone: "soon" },
+    badge: { label: "Download · Windows", tone: "who" },
     desc: "Use your hands in 3D apps with an Ultraleap hand-tracking camera.",
-    facts: [{ k: "Needs", v: "An Ultraleap camera and Ultraleap's hand-tracking software (free, from ultraleap.com)." }],
-    ways: {},
-    later: "Not released yet.",
+    facts: [
+      { k: "Needs", v: "An Ultraleap camera and Ultraleap's hand-tracking software (free, from ultraleap.com)." },
+      { k: "Built for", v: "DisplayXR 2.70.12. Not in the Dashboard yet: download it here." },
+    ],
+    ways: { Windows: { download: true } },
+    later: "Windows only for now.",
     follow: "displayxr-ultraleap",
-    upcoming: true,
   },
+  // macOS preview (David, 2026-12-04): Open Tracking v0.2.0's hands role,
+  // tested with a live camera on macOS. Its Windows installer exists but has
+  // not run on a camera, so no Windows route until it has.
   {
     id: "webcam-hands",
+    gen: "tracking_open",
+    icon: "plugin-hands",
     name: "Webcam hand tracking",
-    badge: { label: "Coming soon", tone: "soon" },
-    desc: "Hands and pinch from an ordinary webcam, with open models. No extra hardware.",
-    facts: [{ k: "Needs", v: "A webcam." }],
-    ways: {},
-    later: "Not released yet.",
+    badge: { label: "Preview · macOS", tone: "research" },
+    desc: "Hands and pinch from an ordinary webcam, with open models. No extra hardware. Comes in the same download as camera head tracking.",
+    facts: [
+      { k: "Needs", v: "A webcam." },
+      { k: "Privacy", v: "Camera images never leave your computer." },
+    ],
+    ways: { macOS: { download: true } },
+    later: "Coming to Windows and Linux.",
     follow: "displayxr-tracking-open",
-    upcoming: true,
   },
   // No shipping stylus provider (David, 2026-11-28): only the pen interaction
   // profile and the sim-stylus reference exist. No version, no download, and
