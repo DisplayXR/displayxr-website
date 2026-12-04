@@ -109,11 +109,24 @@ export default function PrivacyPage() {
         <P>
           Page files are written to a temporary folder on the checker machine, served only to that
           machine&apos;s headless browser, and deleted when the check ends. Downloaded model files are
-          deleted after the check. No pages, files, URLs, screenshots or reports are stored. The
+          deleted after the check. No pages, files, URLs or screenshots are stored. The
           checker loads the page in a headless browser, so the page&apos;s own requests, such as
           scripts from a CDN, come from our servers. It refuses private, loopback and cloud-metadata
           addresses.
         </P>
+        <P>
+          How long we keep each kind of data:
+        </P>
+        <ul className="mb-4 list-disc pl-6 space-y-1 text-text-secondary leading-relaxed">
+          <li>Page files and model files: deleted when the check ends.</li>
+          <li>
+            Check reports: kept for 30 minutes after the check finishes, so the assistant can collect
+            the result, then deleted automatically.
+          </li>
+          <li>Your IP address: kept only as a salted hash in a rate-limit counter that expires within a day.</li>
+          <li>Request logs: deleted after at most seven days.</li>
+          <li>Usage totals (checker time per day and per month): kept, but they contain no personal data.</li>
+        </ul>
         <P>
           Your IP address is used only to limit how often the checker can be called. It is stored as
           a salted hash in a counter that expires within a day. Request logs are kept for at most
