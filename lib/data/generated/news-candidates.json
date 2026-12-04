@@ -60,8 +60,10 @@
     "date": "2026-12-04",
     "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.30.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "Android: optional GPU-buffer frame delivery for the rear stereo camera pair, the plug-in side of `XR_DXR_stereo_camera` spec version 9 (stage 1). Frames can be handed to the runtime as GPU buffers instead of CPU copies. **Off by default*…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.73.1",
