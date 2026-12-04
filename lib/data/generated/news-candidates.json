@@ -18,8 +18,10 @@
     "date": "2026-12-04",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.51",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**DXR Dashboard 0.5.2 on Android** (`DisplayXR-Installer-0.5.2.apk`): Home now follows the app in front when the runtime reports which session is focused, and the Components list shows clearer states (an up-to-date browser is no longer s…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-plugin@v2.28.1",
@@ -31,6 +33,22 @@
     "prerelease": false,
     "featureLines": [
       "**Lume Pad 2 front 3D camera: left and right eyes are no longer swapped** (depth looked inverted). The lens poses now decide the eye order only when they actually measure the pair. NP02J and Lume phone eye order is unchanged and pinned b…"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-leia-plugin@v2.29.0",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.29.0",
+    "title": "v2.29.0",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.29.0",
+    "prerelease": false,
+    "featureLines": [
+      "Android stereo camera batch: the rear camera pair now streams from the sensors' binned whole-field mode at a lower default rate that leaves headroom for head tracking, the viewfinder starts showing pairs immediately instead of waiting fo…",
+      "Android: the rear stereo pair streams from the sensors' binned whole-field mode; JPEG stills are still read from the full sensor array. The previous behaviour stays available through a debug property.",
+      "Android: the rear pair's default stream rate is chosen for the whole device, so it no longer starves the head-tracking camera; a debug property still forces any rate.",
+      "Android: a stereo camera start publishes its pairs to the app right away while the lens-phase lock measures and restarts behind them (kill switch: `debug.dxr.leia.scam_early_preview=0`)."
     ],
     "looksMechanical": false
   },
@@ -429,20 +447,6 @@
     "prerelease": false,
     "featureLines": [
       "New DisplayXR v3 app icon and installer artwork. The provider is now named **DXR Leia Conversion** (it was DisplayXR Leia Conversion Provider), in Apps & Features, the installer, `displayxr-cli conv list` and the DXR Dashboard.",
-      "Unchanged: install folder, registry keys, the uninstall entry and file names. An existing install upgrades in place. Use DisplayXR Runtime v2.71.0 or later, whose `setup-displayxr --uninstall` still finds the renamed entry."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.26.0",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.26.0",
-    "title": "v2.26.0",
-    "date": "2026-12-01",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.26.0",
-    "prerelease": false,
-    "featureLines": [
-      "New DisplayXR v3 app icon and installer artwork. The plug-in is now named **DXR Leia SR Plug-in** (it was DisplayXR Leia SR Plug-in), in Apps & Features, the installer, `displayxr-cli dp list` and the DXR Dashboard.",
       "Unchanged: install folder, registry keys, the uninstall entry and file names. An existing install upgrades in place. Use DisplayXR Runtime v2.71.0 or later, whose `setup-displayxr --uninstall` still finds the renamed entry."
     ],
     "looksMechanical": false
@@ -948,7 +952,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.50",
+    "title": "Android tablet bundle (latest) — v2.9.51",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,
