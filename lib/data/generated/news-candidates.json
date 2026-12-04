@@ -53,6 +53,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-leia-plugin@v2.30.0",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.30.0",
+    "title": "v2.30.0",
+    "date": "2026-12-04",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.30.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-runtime@v2.73.1",
     "repo": "displayxr-runtime",
     "tag": "v2.73.1",
@@ -324,22 +335,6 @@
       "Open DisplayXR Camera stills (MPF stereo .jpg) and side-by-side clips at their own convergence; Android \"Open in Player\" (#292, #293)",
       "DeoVR JSON libraries, DeoVR filename lens tokens (`_180`, `_360`, `_fisheye190`, `_mkx200`, `_rf52`, ...) and remote video (#296)",
       "\"Show file names\" on the tablet browser's tiles, remembered between launches (#300)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.27.0",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.27.0",
-    "title": "v2.27.0",
-    "date": "2026-12-02",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.27.0",
-    "prerelease": false,
-    "featureLines": [
-      "**The browser's 3D Camera works on portrait-natural Android phones.** Release builds now report the stereo camera's frame orientation, so the camera delivers a proper side-by-side stereo pair with real depth instead of a single rotated e…",
-      "**The stereo camera opens promptly on Android.** When the runtime has not yet granted camera access, the plug-in now waits for it instead of retrying, so the first picture arrives in under a second rather than after several seconds of re…",
-      "Release builds now carry the newer stereo camera code: camera modes, controls, still capture, calibration source/generation reporting, physical sensor timestamps for the tracking feed, and lens phase lock on by default. The phase lock ca…",
-      "Android builds are pinned to runtime v2.71.1 (#630)."
     ],
     "looksMechanical": false
   },
