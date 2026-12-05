@@ -34,12 +34,12 @@ export const FLAGSHIPS: Flagship[] = [
     pendingNote: "Media: use only cleared feed content in captures.",
   },
   {
-    id: "ride",
-    name: "DisplayXR Ride",
-    url: "https://displayxr-ride.vercel.app",
-    story: "An in-car screen: an immersive scene in depth with a route card, and photoreal 3D maps with fly-to-destination in its 2D mode.",
-    uses: ["addSplat", "2D / 3D toggle", "3D maps (2D mode)"],
-    image: "/art/browser/flagship-ride.webp",
+    id: "conquer",
+    name: "DisplayXR Conquer",
+    url: "https://displayxr-conquer.vercel.app",
+    story: "A real-time strategy game you play against friends by sharing a link. The battlefield sits in depth on a spatial display, and plays in 2D in any browser.",
+    uses: ["addScene", "multiplayer", "invite by link"],
+    image: "/art/browser/flagship-conquer.jpg",
     status: "cleared",
   },
 ];
