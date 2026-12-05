@@ -337,7 +337,19 @@ export default function BrowserPage() {
                 <tr key={r.feature} className="border-b border-border last:border-0">
                   <td className="px-4 py-3 text-text-secondary">
                     {r.feature}
-                    {r.note && <span className="block text-xs opacity-80">{r.note}</span>}
+                    {r.note && (
+                      <span className="block text-xs opacity-80">
+                        {r.note}
+                        {r.noteLink && (
+                          <>
+                            {" "}
+                            <a href={r.noteLink.href} target="_blank" rel="noopener noreferrer" className="text-accent hover:text-accent-hover underline underline-offset-2">
+                              {r.noteLink.label}
+                            </a>
+                          </>
+                        )}
+                      </span>
+                    )}
                   </td>
                   {r.cells.map((c, i) => (
                     <td key={i} className="px-4 py-3 text-center">
