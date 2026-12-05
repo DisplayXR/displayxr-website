@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Check, Download } from "lucide-react";
 import { useVisitorOS } from "@/lib/visitor-os";
 import type { DownloadsData, Platform, ReleaseFile } from "@/lib/data/generated";
-import { ADDONS, INCLUDED, OSES, RERUN_NOTE, SHOW_UPCOMING, STEPS, formatSize, type Addon } from "@/lib/data/get";
+import { ADDONS, INCLUDED, INCLUDED_SUMMARY, OSES, RERUN_NOTE, SHOW_UPCOMING, STEPS, formatSize, type Addon } from "@/lib/data/get";
 
 // White on #2563eb is 5.2:1 (the site's #3b82f6 accent is 3.7:1, too low for a 15px label).
 const primaryBtn =
@@ -195,7 +195,15 @@ export function GetDisplayXR({ data }: { data: DownloadsData }) {
             </a>
           )}
           <div className="flex flex-col gap-3">
-            <h3 className="text-sm font-semibold text-text-primary">What it installs</h3>
+            <p className="text-sm leading-relaxed text-text-primary">
+              <strong className="font-semibold">Installs</strong> <span className="text-text-secondary">{INCLUDED_SUMMARY[os]}</span>
+            </p>
+            <details className="group text-sm">
+              <summary className="flex min-h-[44px] cursor-pointer list-none items-center gap-1.5 font-semibold text-accent-hover hover:text-text-primary [&::-webkit-details-marker]:hidden">
+                What&apos;s included
+                <span aria-hidden className="transition-transform group-open:rotate-90">▸</span>
+              </summary>
+              <div className="mt-2 flex flex-col gap-3">
             <ul className="grid gap-x-5 gap-y-2.5 sm:grid-cols-2">
               {included.map((i) => (
                 <li key={i.name} className="flex items-start gap-2.5 text-sm leading-snug">
@@ -213,6 +221,8 @@ export function GetDisplayXR({ data }: { data: DownloadsData }) {
                 other screens. You can untick them on the installer&apos;s Components page.
               </p>
             )}
+              </div>
+            </details>
             <p className="text-xs leading-relaxed text-text-secondary">
               {RERUN_NOTE[os]}
             </p>

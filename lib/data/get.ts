@@ -62,6 +62,16 @@ export const INCLUDED: Included[] = [
   { name: "DisplayXR Browser", gloss: "optional: tick it in the installer; a web browser that shows 3D web pages in 3D", on: ["Android"] },
 ];
 
+/** One line on the installer card; the full INCLUDED list sits behind a
+ * "What's included" disclosure (David, 2026-12-04). Keep it in step with
+ * INCLUDED: name only what every install gets by default. */
+export const INCLUDED_SUMMARY: Record<Platform, string> = {
+  Windows: "DisplayXR, the Dashboard, 2D-to-3D conversion and three demo apps.",
+  macOS: "DisplayXR, the Dashboard and three demo apps.",
+  Linux: "DisplayXR, the Dashboard and three demo apps.",
+  Android: "DisplayXR, an update to the tablet's display services, and three demo apps.",
+};
+
 /** Under "What it installs". The Windows and macOS installers let you untick
  * everything but DisplayXR itself (NSIS sections; the .pkg's Customize step,
  * the runtime's choice disabled), and offer Avatar and EarthView unticked;
