@@ -7,7 +7,7 @@ import { GALLERY_URL, INLINE3D_VERSION, WEB_SAMPLES_URL } from "@/lib/constants"
 export type Flagship = {
   // Shop is off the site pending a licensing decision (David, 2026-11-10);
   // the full app list lives in lib/data/apps.ts (/apps).
-  id: "gallery" | "ride";
+  id: "gallery" | "conquer";
   name: string;
   url: string;
   story: string;
