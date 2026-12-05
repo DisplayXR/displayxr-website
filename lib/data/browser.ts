@@ -75,7 +75,7 @@ export const PILLARS: Pillar[] = [
     title: "Turn photos and videos into 3D, on the fly",
     body: "Right-click an image or a video and choose Convert to 3D. It is converted right in the page.",
     icon: "/art/browser/icon-convert.webp",
-    platforms: "Windows",
+    platforms: "Windows · Linux",
     footnote: "Live video conversion needs a display with a 2D-to-3D conversion module.",
   },
   {
@@ -183,7 +183,8 @@ export const MATRIX: { feature: string; cells: [Cell, Cell, Cell, Cell]; note?: 
   { feature: "2D page chrome correctly over 3D", cells: ["yes", "yes", "yes", "soon"] },
   { feature: "Display follows the tab (3D page in front → 3D)", cells: ["yes", "no", "yes", "soon"] },
   { feature: "Existing three.js / PlayCanvas / Spark pages in 3D", cells: ["yes", "no", "yes", "soon"] },
-  { feature: "Right-click Convert to 3D", cells: ["yes", "no", "no", "soon"], note: "Live video conversion needs a display with a 2D-to-3D conversion module." },
+  { feature: "Right-click Convert to 3D", cells: ["yes", "no", "yes", "soon"], note: "Live video conversion needs a display with a 2D-to-3D conversion module." },
+  { feature: "Explore a converted photo or video in 3D, save it as a .sog splat", cells: ["yes", "no", "no", "no"], note: "Uses Apple's SHARP model, built on your PC by the DXR Model Builder: a research preview (non-commercial) you install from the DisplayXR catalog." },
   { feature: "3D video calls (stereo-camera callers)", cells: ["yes", "no", "yes", "soon"] },
   { feature: "MP4 3D movies", cells: ["yes", "yes", "no", "soon"] },
   { feature: "Chrome-stable security updates", cells: ["yes", "yes", "yes", "soon"] },
@@ -201,7 +202,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Can I watch Netflix in 3D?",
-    a: "No. The browser does not include DRM, so commercial streaming services won't play. Self-hosted 3D video plays in 3D, and on Windows you can convert ordinary video with a right-click.",
+    a: "No. The browser does not include DRM, so commercial streaming services won't play. Self-hosted 3D video plays in 3D, and on Windows and Linux you can convert ordinary video with a right-click.",
   },
   {
     q: "What hardware do I need?",
