@@ -9,7 +9,7 @@
 import { FLAGSHIPS } from "@/lib/data/browser";
 import releaseCandidates from "@/lib/data/generated/news-candidates.json";
 
-const flagship = (id: "gallery" | "ride") => {
+const flagship = (id: "gallery" | "conquer") => {
   const f = FLAGSHIPS.find((x) => x.id === id);
   if (!f) throw new Error(`apps.ts: no FLAGSHIPS entry "${id}" in lib/data/browser.ts`);
   return f;
@@ -115,13 +115,23 @@ export const APPS: AppCard[] = [
   },
   {
     id: "ride",
-    name: flagship("ride").name,
-    tagline: flagship("ride").story,
+    name: "DisplayXR Ride",
+    tagline: "An in-car screen: an immersive scene in depth with a route card, and photoreal 3D maps with fly-to-destination in its 2D mode.",
     builtOn: "Web SDK · any browser, 3D in the DisplayXR Browser",
     status: { kind: "live" },
-    url: flagship("ride").url,
+    url: "https://displayxr-ride.vercel.app",
     urlLabel: "Open live",
-    image: flagship("ride").image,
+    image: "/art/browser/flagship-ride.webp",
+  },
+  {
+    id: "conquer",
+    name: flagship("conquer").name,
+    tagline: flagship("conquer").story,
+    builtOn: "Web SDK · any browser, 3D in the DisplayXR Browser",
+    status: { kind: "live" },
+    url: flagship("conquer").url,
+    urlLabel: "Open live",
+    image: flagship("conquer").image,
   },
   {
     id: "physics",

@@ -7,7 +7,7 @@ import { GALLERY_URL, INLINE3D_VERSION, WEB_SAMPLES_URL } from "@/lib/constants"
 export type Flagship = {
   // Shop is off the site pending a licensing decision (David, 2026-11-10);
   // the full app list lives in lib/data/apps.ts (/apps).
-  id: "gallery" | "ride";
+  id: "gallery" | "conquer";
   name: string;
   url: string;
   story: string;
@@ -34,12 +34,12 @@ export const FLAGSHIPS: Flagship[] = [
     pendingNote: "Media: use only cleared feed content in captures.",
   },
   {
-    id: "ride",
-    name: "DisplayXR Ride",
-    url: "https://displayxr-ride.vercel.app",
-    story: "An in-car screen: an immersive scene in depth with a route card, and photoreal 3D maps with fly-to-destination in its 2D mode.",
-    uses: ["addSplat", "2D / 3D toggle", "3D maps (2D mode)"],
-    image: "/art/browser/flagship-ride.webp",
+    id: "conquer",
+    name: "DisplayXR Conquer",
+    url: "https://displayxr-conquer.vercel.app",
+    story: "A real-time strategy game you play against friends by sharing a link. The battlefield sits in depth on a spatial display, and plays in 2D in any browser.",
+    uses: ["addScene", "multiplayer", "invite by link"],
+    image: "/art/browser/flagship-conquer.jpg",
     status: "cleared",
   },
 ];
@@ -75,7 +75,7 @@ export const PILLARS: Pillar[] = [
     title: "Turn photos and videos into 3D, on the fly",
     body: "Right-click an image or a video and choose Convert to 3D. It is converted right in the page.",
     icon: "/art/browser/icon-convert.webp",
-    platforms: "Windows",
+    platforms: "Windows · Linux",
     footnote: "Live video conversion needs a display with a 2D-to-3D conversion module.",
   },
   {
@@ -183,7 +183,8 @@ export const MATRIX: { feature: string; cells: [Cell, Cell, Cell, Cell]; note?: 
   { feature: "2D page chrome correctly over 3D", cells: ["yes", "yes", "yes", "soon"] },
   { feature: "Display follows the tab (3D page in front → 3D)", cells: ["yes", "no", "yes", "soon"] },
   { feature: "Existing three.js / PlayCanvas / Spark pages in 3D", cells: ["yes", "no", "yes", "soon"] },
-  { feature: "Right-click Convert to 3D", cells: ["yes", "no", "no", "soon"], note: "Live video conversion needs a display with a 2D-to-3D conversion module." },
+  { feature: "Right-click Convert to 3D", cells: ["yes", "no", "yes", "soon"], note: "Live video conversion needs a display with a 2D-to-3D conversion module." },
+  { feature: "Explore a converted photo or video in 3D, save it as a .sog splat", cells: ["yes", "no", "no", "no"], note: "Uses Apple's SHARP model, built on your PC by the DXR Model Builder: a research preview (non-commercial) you install from the DisplayXR catalog." },
   { feature: "3D video calls (stereo-camera callers)", cells: ["yes", "no", "yes", "soon"] },
   { feature: "MP4 3D movies", cells: ["yes", "yes", "no", "soon"] },
   { feature: "Chrome-stable security updates", cells: ["yes", "yes", "yes", "soon"] },
@@ -201,7 +202,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Can I watch Netflix in 3D?",
-    a: "No. The browser does not include DRM, so commercial streaming services won't play. Self-hosted 3D video plays in 3D, and on Windows you can convert ordinary video with a right-click.",
+    a: "No. The browser does not include DRM, so commercial streaming services won't play. Self-hosted 3D video plays in 3D, and on Windows and Linux you can convert ordinary video with a right-click.",
   },
   {
     q: "What hardware do I need?",

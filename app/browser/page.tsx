@@ -168,7 +168,7 @@ export default function BrowserPage() {
           ))}
         </div>
         <div className="mt-8">
-          <Button variant="secondary" href="/apps">See all apps built on DisplayXR →</Button>
+          <Button variant="secondary" href={WEB_SAMPLES_URL}>Try the live samples →</Button>
         </div>
       </Band>
 
