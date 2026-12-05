@@ -107,14 +107,34 @@ export default function BrowserPage() {
             place, next to the text, the price and the buttons. You scroll,
             click and read around it like any other content.
           </p>
-          <div className="overflow-hidden rounded-2xl border border-border">
+          <div className="relative overflow-hidden rounded-2xl border border-border">
             <Image
               src="/art/browser/contrast.webp"
-              alt="Illustration. Left: a web page replaced by an 'Enter VR' button. Right: the same page with a shoe coming out of its product card in 3D, the page still readable around it."
+              alt="Illustration. Left, crossed out: the web today, a page replaced by an 'Enter VR' button. Right: the DisplayXR Browser, the same page with a shoe coming out of its product card in 3D, the page still readable around it."
               width={1200}
               height={800}
               className="h-auto w-full"
             />
+            {/* The left laptop is the behaviour we do NOT want: cross it out and
+                label both sides. Coordinates are in the image's own 1200x800
+                space, so the overlay scales with it. */}
+            <svg
+              aria-hidden
+              viewBox="0 0 1200 800"
+              preserveAspectRatio="none"
+              className="pointer-events-none absolute inset-0 h-full w-full"
+            >
+              <g strokeLinecap="round" fill="none">
+                <path d="M100 185 L535 462 M535 185 L100 462" stroke="#000" strokeOpacity="0.35" strokeWidth="22" />
+                <path d="M100 185 L535 462 M535 185 L100 462" stroke="#ef4444" strokeWidth="13" />
+              </g>
+              <g fontFamily="inherit" fontSize="24" fontWeight="600" textAnchor="middle">
+                <rect x="198" y="92" width="240" height="44" rx="22" fill="#0b0c10" fillOpacity="0.82" stroke="#ef4444" strokeWidth="2" />
+                <text x="318" y="122" fill="#fca5a5">✕ The web today</text>
+                <rect x="722" y="92" width="290" height="44" rx="22" fill="#0b0c10" fillOpacity="0.82" stroke="#3b82f6" strokeWidth="2" />
+                <text x="867" y="122" fill="#93c5fd">✓ DisplayXR Browser</text>
+              </g>
+            </svg>
           </div>
         </AnimateIn>
       </Band>
