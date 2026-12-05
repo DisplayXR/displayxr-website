@@ -191,28 +191,23 @@
     {
       "id": "modelviewer_demo",
       "repo": "displayxr-demo-modelviewer",
-      "version": "0.40.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.40.1",
+      "version": "0.40.2",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.40.2",
       "files": {
         "Windows": {
-          "file": "DisplayXRModelViewerSetup-0.40.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.1/DisplayXRModelViewerSetup-0.40.1.exe",
-          "size": 10854592
+          "file": "DisplayXRModelViewerSetup-0.40.2.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.2/DisplayXRModelViewerSetup-0.40.2.exe",
+          "size": 10737245
         },
         "macOS": {
-          "file": "DisplayXRModelViewer-0.40.1.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.1/DisplayXRModelViewer-0.40.1.pkg",
-          "size": 13893207
-        },
-        "Linux": {
-          "file": "displayxr-modelviewer_0.40.1_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.1/displayxr-modelviewer_0.40.1_amd64.deb",
-          "size": 10565570
+          "file": "DisplayXRModelViewer-0.40.2.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.2/DisplayXRModelViewer-0.40.2.pkg",
+          "size": 13892984
         },
         "Android": {
-          "file": "DisplayXRModelViewer-0.40.1.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.1/DisplayXRModelViewer-0.40.1.apk",
-          "size": 7239398
+          "file": "DisplayXRModelViewer-0.40.2.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.2/DisplayXRModelViewer-0.40.2.apk",
+          "size": 7239478
         }
       }
     },
@@ -353,7 +348,13 @@
       "repoUrl": "https://github.com/DisplayXR/displayxr-ultraleap",
       "version": "0.2.2",
       "releaseUrl": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.2",
-      "files": {}
+      "files": {
+        "Windows": {
+          "file": "DisplayXRUltraleapSetup-0.2.2.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.2.2/DisplayXRUltraleapSetup-0.2.2.0.exe",
+          "size": 513480
+        }
+      }
     },
     {
       "id": "model_builder",

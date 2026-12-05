@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-modelviewer@v0.40.2",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.40.2",
+    "title": "v0.40.2",
+    "date": "2026-12-05",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.40.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-conversion-open@model-builder-v1.2.0",
     "repo": "displayxr-conversion-open",
     "tag": "model-builder-v1.2.0",
@@ -606,17 +617,6 @@
       "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.39.1",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.39.1",
-    "title": "v0.39.1",
-    "date": "2026-11-28",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.39.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-demo-modelviewer@v0.39.2",
