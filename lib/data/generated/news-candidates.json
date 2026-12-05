@@ -1,5 +1,23 @@
 [
   {
+    "id": "displayxr-demo-mediaplayer@pro-v0.14.0",
+    "repo": "displayxr-demo-mediaplayer",
+    "tag": "pro-v0.14.0",
+    "title": "Media Player Pro 0.14.0",
+    "date": "2026-12-05",
+    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/pro-v0.14.0",
+    "prerelease": false,
+    "featureLines": [
+      "**2D/3D is now Ctrl+Shift+3.** Ctrl+Shift+3 toggles the display's 2D/3D mode, and Ctrl+Shift+2 / Ctrl+Shift+1 go straight to 2D / 3D; a chip names the mode you are in. The digits are the physical number keys and the modifier is Control o…",
+      "The bare 1-9 inspection views are unchanged.",
+      "For this release a bare **V** only shows the hint \"2D/3D is now Ctrl+Shift+3\"; it no longer switches modes.",
+      "2D/3D keys: Ctrl+Shift+3 toggles the display mode, Ctrl+Shift+2 / Ctrl+Shift+1 request 2D / 3D as the operator's choice; bare V shows a hint for one release (#305)",
+      "The Windows installer is signed and includes OpenColorIO (ACES), statically linked.",
+      "**Full Changelog**: https://github.com/DisplayXR/displayxr-demo-mediaplayer/compare/pro-v0.13.0...pro-v0.14.0"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-demo-mediaplayer@v1.27.0",
     "repo": "displayxr-demo-mediaplayer",
     "tag": "v1.27.0",
@@ -7,8 +25,13 @@
     "date": "2026-12-05",
     "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.27.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**2D/3D is now Ctrl+Shift+3.** Ctrl+Shift+3 switches between 2D and 3D, and Ctrl+Shift+2 / Ctrl+Shift+1 go straight to 2D / 3D. The digits are the physical number keys, and the modifier is Control on every platform, including macOS (neve…",
+      "For this release a bare **V** only shows the hint \"2D/3D is now Ctrl+Shift+3\"; it no longer switches modes. Bare 0 (reset convergence) is unchanged.",
+      "DisplayXR Camera files keep their own convergence: a file's convergence now wins over auto-convergence on load and during playback, and pressing A re-measures it on demand.",
+      "2D/3D keys: Ctrl+Shift+3 toggles, Ctrl+Shift+2 / Ctrl+Shift+1 go to 2D / 3D; bare V shows a hint for one release (#305)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-modelviewer@v0.40.2",
@@ -17,6 +40,17 @@
     "title": "v0.40.2",
     "date": "2026-12-05",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.40.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-leia-plugin@v2.31.0",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.31.0",
+    "title": "v2.31.0",
+    "date": "2026-12-05",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.0",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -247,17 +281,6 @@
     "looksMechanical": false
   },
   {
-    "id": "displayxr-demo-mediaplayer@v1.26.1",
-    "repo": "displayxr-demo-mediaplayer",
-    "tag": "v1.26.1",
-    "title": "v1.26.1",
-    "date": "2026-12-03",
-    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.26.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
     "id": "displayxr-demo-modelviewer@v0.40.1",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.40.1",
@@ -293,21 +316,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.28.0",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.28.0",
-    "title": "v2.28.0",
-    "date": "2026-12-03",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.28.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Portrait Android phones no longer flicker between 3D and 2D.** The eye fallback now learns the quarter turn between the viewer's head roll and the display, so a phone held in portrait keeps its 3D steady (#633).",
-      "**3D follows the viewer leaving on Android.** A face that has left the camera is dropped about 0.3 s after its last detection instead of about 27 s, so tracking state and 3D follow the viewer away promptly (#635).",
-      "Android builds now use CNSDK v0.10.104 (was v0.10.98). The motion sensors keep running after an app returns from the background, and the release carries the gyro-assisted weave predictor and panel timing taken from the display's own refr…"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.73.0",

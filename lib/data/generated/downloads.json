@@ -91,18 +91,18 @@
     {
       "id": "leia_plugin",
       "repo": "displayxr-leia-plugin",
-      "version": "2.30.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.30.0",
+      "version": "2.31.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaSRSetup-2.30.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.30.0/DisplayXRLeiaSRSetup-2.30.0.exe",
-          "size": 1005248
+          "file": "DisplayXRLeiaSRSetup-2.31.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.0/DisplayXRLeiaSRSetup-2.31.0.exe",
+          "size": 877230
         },
         "Linux": {
-          "file": "displayxr-leia-sr_2.30.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.30.0/displayxr-leia-sr_2.30.0_amd64.deb",
-          "size": 559796
+          "file": "displayxr-leia-sr_2.31.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.0/displayxr-leia-sr_2.31.0_amd64.deb",
+          "size": 559770
         }
       }
     },
@@ -225,7 +225,17 @@
         "Windows": {
           "file": "DisplayXRMediaPlayerSetup-1.27.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.0/DisplayXRMediaPlayerSetup-1.27.0.exe",
-          "size": 8530626
+          "size": 8653768
+        },
+        "macOS": {
+          "file": "DisplayXRMediaPlayer-1.27.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.0/DisplayXRMediaPlayer-1.27.0.pkg",
+          "size": 12586673
+        },
+        "Linux": {
+          "file": "displayxr-mediaplayer_1.27.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.0/displayxr-mediaplayer_1.27.0_amd64.deb",
+          "size": 9438642
         },
         "Android": {
           "file": "DisplayXRMediaPlayer-1.27.0.apk",
