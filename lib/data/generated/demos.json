@@ -32,8 +32,8 @@
     "type": "3d",
     "icon": "/demos/displayxr-demo-mediaplayer/icon.png",
     "repoUrl": "https://github.com/DisplayXR/displayxr-demo-mediaplayer",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.26.2",
-    "tag": "v1.26.2"
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.27.0",
+    "tag": "v1.27.0"
   },
   {
     "id": "modelviewer",

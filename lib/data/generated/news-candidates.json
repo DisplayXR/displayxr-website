@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-mediaplayer@v1.27.0",
+    "repo": "displayxr-demo-mediaplayer",
+    "tag": "v1.27.0",
+    "title": "v1.27.0",
+    "date": "2026-12-05",
+    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.27.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.40.2",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.40.2",
@@ -385,24 +396,6 @@
       "EarthView now always has something to show. The bundled keyless Paris sample works fully offline, and if a Google key is configured but Google's servers can't be reached (no network, firewall, timeout), EarthView falls back to the Paris …",
       "Keyless Paris sample is offline by construction: it never touches the network, and a Google session that cannot fetch its tileset falls back to the bundled sample automatically (#101)",
       "The keyless sample is now described as a coarse preview in the app, the installers and the docs, with a pointer to adding a Google key for full detail (#102)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-mediaplayer@v1.26.0",
-    "repo": "displayxr-demo-mediaplayer",
-    "tag": "v1.26.0",
-    "title": "v1.26.0",
-    "date": "2026-12-02",
-    "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.26.0",
-    "prerelease": false,
-    "featureLines": [
-      "Photos and clips from DisplayXR Camera open at the convergence they were captured with, and on Android you can send them straight to the player with \"Open in Player\".",
-      "DeoVR compatibility: open DeoVR JSON libraries (local or over http) and DeoVR-named files, including VR180/360 and fisheye lens layouts, and play remote video.",
-      "On the tablet, the file browser can show file names on its tiles (View options > \"Show file names\").",
-      "Open DisplayXR Camera stills (MPF stereo .jpg) and side-by-side clips at their own convergence; Android \"Open in Player\" (#292, #293)",
-      "DeoVR JSON libraries, DeoVR filename lens tokens (`_180`, `_360`, `_fisheye190`, `_mkx200`, `_rf52`, ...) and remote video (#296)",
-      "\"Show file names\" on the tablet browser's tiles, remembered between launches (#300)"
     ],
     "looksMechanical": false
   },
