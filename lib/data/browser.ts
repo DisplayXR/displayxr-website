@@ -184,7 +184,7 @@ export const MATRIX: { feature: string; cells: [Cell, Cell, Cell, Cell]; note?: 
   { feature: "Display follows the tab (3D page in front → 3D)", cells: ["yes", "no", "yes", "soon"] },
   { feature: "Existing three.js / PlayCanvas / Spark pages in 3D", cells: ["yes", "no", "yes", "soon"] },
   { feature: "Right-click Convert to 3D", cells: ["yes", "no", "yes", "soon"], note: "Live video conversion needs a display with a 2D-to-3D conversion module." },
-  { feature: "Explore a converted photo or video in 3D, save it as a .sog splat", cells: ["yes", "no", "yes", "no"], note: "Uses Apple's SHARP model, built on your PC by the DXR Model Builder, a research preview (non-commercial). Windows: install it from the DisplayXR catalog. Linux: install its .deb from the release page.", noteLink: { label: "Model Builder releases", href: "https://github.com/DisplayXR/displayxr-conversion-open/releases" } },
+  { feature: "Explore a converted photo or video in 3D, save it as a .sog splat", cells: ["yes", "no", "yes", "no"], note: "Uses Apple's SHARP model, built on your PC by the DXR Model Builder, a research preview (non-commercial). Windows: install it from the DisplayXR catalog. Linux: install its .deb from the release page.", noteLink: { label: "Model Builder releases", href: "https://github.com/DisplayXR/displayxr-conversion-open/releases?q=model-builder" } },
   { feature: "3D video calls (stereo-camera callers)", cells: ["yes", "no", "yes", "soon"] },
   { feature: "MP4 3D movies", cells: ["yes", "yes", "no", "soon"] },
   { feature: "Chrome-stable security updates", cells: ["yes", "yes", "yes", "soon"] },
@@ -202,7 +202,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Can I watch Netflix in 3D?",
-    a: "No. The browser does not include DRM, so commercial streaming services won't play. Self-hosted 3D video plays in 3D, and on Windows and Linux you can convert ordinary video with a right-click.",
+    a: "No. The browser does not include DRM, so commercial streaming services won't play. Self-hosted 3D video plays in 3D, and you can convert ordinary video with a right-click: on Windows, and on Linux for videos in open formats such as WebM.",
   },
   {
     q: "What hardware do I need?",
