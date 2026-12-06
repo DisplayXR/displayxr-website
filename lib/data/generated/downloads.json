@@ -227,6 +227,11 @@
           "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.1/DisplayXRMediaPlayerSetup-1.27.1.exe",
           "size": 8530617
         },
+        "macOS": {
+          "file": "DisplayXRMediaPlayer-1.27.1.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.1/DisplayXRMediaPlayer-1.27.1.pkg",
+          "size": 12586654
+        },
         "Linux": {
           "file": "displayxr-mediaplayer_1.27.1_amd64.deb",
           "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.1/displayxr-mediaplayer_1.27.1_amd64.deb",
@@ -245,28 +250,18 @@
       "id": "avatar_demo",
       "repo": "displayxr-demo-avatar",
       "repoUrl": "https://github.com/DisplayXR/displayxr-demo-avatar",
-      "version": "0.15.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.15.1",
+      "version": "0.15.2",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.15.2",
       "files": {
         "Windows": {
-          "file": "DisplayXRAvatarSetup-0.15.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.1/DisplayXRAvatarSetup-0.15.1.exe",
-          "size": 8856024
-        },
-        "macOS": {
-          "file": "DisplayXRAvatar-0.15.1.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.1/DisplayXRAvatar-0.15.1.pkg",
-          "size": 12833468
-        },
-        "Linux": {
-          "file": "displayxr-avatar_0.15.1_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.1/displayxr-avatar_0.15.1_amd64.deb",
-          "size": 8542174
+          "file": "DisplayXRAvatarSetup-0.15.2.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.2/DisplayXRAvatarSetup-0.15.2.exe",
+          "size": 8741226
         },
         "Android": {
-          "file": "DisplayXRAvatar-0.15.1.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.1/DisplayXRAvatar-0.15.1.apk",
-          "size": 6936760
+          "file": "DisplayXRAvatar-0.15.2.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.2/DisplayXRAvatar-0.15.2.apk",
+          "size": 6937384
         }
       }
     },
@@ -277,6 +272,11 @@
       "version": "0.12.4",
       "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.4",
       "files": {
+        "Windows": {
+          "file": "DisplayXREarthViewSetup-0.12.4.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.4/DisplayXREarthViewSetup-0.12.4.exe",
+          "size": 31825642
+        },
         "macOS": {
           "file": "DisplayXREarthView-0.12.4.pkg",
           "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.4/DisplayXREarthView-0.12.4.pkg",
