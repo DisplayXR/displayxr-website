@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-runtime@v2.74.3",
+    "repo": "displayxr-runtime",
+    "tag": "v2.74.3",
+    "title": "v2.74.3",
+    "date": "2026-12-06",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.3",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.13.2",
     "repo": "displayxr-browser",
     "tag": "v1.13.2",
@@ -7,8 +18,17 @@
     "date": "2026-12-05",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.2",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Automatic 3D (v0.9.5)** — fixes from the first tester pass:",
+      "Turning 3D back on for a site no longer reloads the tab when the 3D content sits in an embedded frame (example galleries, embedded viewers).",
+      "The background no longer snaps into depth at the end of the 2D-to-3D transition; it moves back together with the subject.",
+      "In chase-view scenes (driving games), depth is no longer exaggerated: the focus is held near the subject instead of drifting to the far scenery.",
+      "After a graphics device loss, a 3D tile no longer stays black until the browser is force-stopped.",
+      "Windows installer: it closes only the DisplayXR Browser (asking first), not other Chromium-based browsers, and refreshes the icon cache.",
+      "Chromium 158.0.8127.18.",
+      "Auto-published from displayxr-browser-pvt @ 0c2e9ed8cc9aa9af83d87b2a4490a2f644d0d051."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-mediaplayer@pro-v0.14.0",
@@ -70,7 +90,7 @@
     "id": "displayxr-runtime@v2.74.2",
     "repo": "displayxr-runtime",
     "tag": "v2.74.2",
-    "title": "v2.74.2",
+    "title": "DisplayXR Runtime v2.74.2",
     "date": "2026-12-05",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.2",
     "prerelease": false,
@@ -173,23 +193,6 @@
     "prerelease": false,
     "featureLines": [
       "Android: optional GPU-buffer frame delivery for the rear stereo camera pair, the plug-in side of `XR_DXR_stereo_camera` spec version 9 (stage 1). Frames can be handed to the runtime as GPU buffers instead of CPU copies. **Off by default*…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.73.1",
-    "repo": "displayxr-runtime",
-    "tag": "v2.73.1",
-    "title": "v2.73.1",
-    "date": "2026-12-04",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.73.1",
-    "prerelease": false,
-    "featureLines": [
-      "**Android: camera starts are clean again.** The hosted surface ignores status-bar insets, so opening or switching a camera no longer squeezes the woven picture for a second. (#2935)",
-      "**Android: no more freeze on pause/resume of a 3D client.** The IPC main loop no longer waits on a weave mutex that teardown destroys. (#2933)",
-      "**Lume Pad 2 front 3D camera eye order fixed**: this APK bundles Leia plug-in **v2.28.1** (#640 there). Plug-in and runtime APK are both built against CNSDK 0.10.104, matching the vendor services the bundle installs.",
-      "Android: read-only runtime status provider and an \"Open DXR Dashboard\" entry; per-session status (3D on / sees you) reports the panel's real 3D state. (#2932, #2937, #2942)",
-      "Catalog: a generic upgrade-if-older rule for external prerequisites (off for LeiaSR for now); LeiaSR is detected by its SR Service and its 32-bit Add/Remove Programs entry. (#2936, #2931, #2934)"
     ],
     "looksMechanical": false
   },
