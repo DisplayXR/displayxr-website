@@ -169,7 +169,7 @@
         "Windows": {
           "file": "DisplayXRGaussianSplatSetup-1.31.1.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.1/DisplayXRGaussianSplatSetup-1.31.1.exe",
-          "size": 6744743
+          "size": 6854736
         },
         "macOS": {
           "file": "DisplayXRGaussianSplat-1.31.1.pkg",
@@ -191,28 +191,23 @@
     {
       "id": "modelviewer_demo",
       "repo": "displayxr-demo-modelviewer",
-      "version": "0.41.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.41.0",
+      "version": "0.41.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.41.1",
       "files": {
         "Windows": {
-          "file": "DisplayXRModelViewerSetup-0.41.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.0/DisplayXRModelViewerSetup-0.41.0.exe",
-          "size": 10866480
+          "file": "DisplayXRModelViewerSetup-0.41.1.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.1/DisplayXRModelViewerSetup-0.41.1.exe",
+          "size": 10748657
         },
         "macOS": {
-          "file": "DisplayXRModelViewer-0.41.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.0/DisplayXRModelViewer-0.41.0.pkg",
-          "size": 13900925
-        },
-        "Linux": {
-          "file": "displayxr-modelviewer_0.41.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.0/displayxr-modelviewer_0.41.0_amd64.deb",
-          "size": 10571616
+          "file": "DisplayXRModelViewer-0.41.1.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.1/DisplayXRModelViewer-0.41.1.pkg",
+          "size": 13900908
         },
         "Android": {
-          "file": "DisplayXRModelViewer-0.41.0.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.0/DisplayXRModelViewer-0.41.0.apk",
-          "size": 7244722
+          "file": "DisplayXRModelViewer-0.41.1.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.1/DisplayXRModelViewer-0.41.1.apk",
+          "size": 7245342
         }
       }
     },
@@ -225,7 +220,7 @@
         "Windows": {
           "file": "DisplayXRMediaPlayerSetup-1.27.1.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.1/DisplayXRMediaPlayerSetup-1.27.1.exe",
-          "size": 8530617
+          "size": 8653768
         },
         "macOS": {
           "file": "DisplayXRMediaPlayer-1.27.1.pkg",
@@ -257,6 +252,16 @@
           "file": "DisplayXRAvatarSetup-0.15.2.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.2/DisplayXRAvatarSetup-0.15.2.exe",
           "size": 8741226
+        },
+        "macOS": {
+          "file": "DisplayXRAvatar-0.15.2.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.2/DisplayXRAvatar-0.15.2.pkg",
+          "size": 12833466
+        },
+        "Linux": {
+          "file": "displayxr-avatar_0.15.2_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.2/displayxr-avatar_0.15.2_amd64.deb",
+          "size": 8542174
         },
         "Android": {
           "file": "DisplayXRAvatar-0.15.2.apk",

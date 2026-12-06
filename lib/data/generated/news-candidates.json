@@ -42,8 +42,10 @@
     "date": "2026-12-06",
     "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.27.1",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Android: the demo connects to the runtime right after a reboot.** On the NP02J and the Lume Phone, the OEM blocks a cold start of the DisplayXR runtime, so a demo launched soon after a reboot could not reach the runtime's OpenXR broker…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-modelviewer@v0.41.0",
@@ -73,8 +75,10 @@
     "date": "2026-12-06",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.41.1",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Android: the demo connects to the runtime right after a reboot.** On the NP02J and the Lume Phone, the OEM blocks a cold start of the DisplayXR runtime, so a demo launched soon after a reboot could not reach the runtime's OpenXR broker…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.74.3",
