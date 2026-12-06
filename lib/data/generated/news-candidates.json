@@ -1,14 +1,36 @@
 [
   {
+    "id": "displayxr-demo-modelviewer@v0.41.0",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.41.0",
+    "title": "v0.41.0",
+    "date": "2026-12-06",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.41.0",
+    "prerelease": false,
+    "featureLines": [
+      "**Flick to spin.** Release an orbit drag while it is still moving and the model keeps coasting, then slows to a stop. Mouse, touch and hand pinch all behave the same way; a drag that slows or stops before release stops dead.",
+      "**Smooth reset.** Space, the MCP `reset_view` tool and the Android double tap now glide the view home instead of jumping, taking the short way round. With hand tracking, a quick double pinch resets the view too.",
+      "**Trackball orbit on Windows.** The model turns the way your hand moves, about any axis and with no pole, so a vertical flick tumbles it over continuously. macOS, Linux and Android drop the pitch clamp, so the model can tumble through th…",
+      "**Idle reset.** After 20 seconds without input the view glides back to its starting pose once, on every platform; a running auto-orbit keeps turning.",
+      "Fling inertia, smooth spring reset and hand double-pinch reset, shared across all platforms (#205)",
+      "Trackball orbit on Windows (#205)",
+      "Idle reset on every platform: `DXR_MODELVIEWER_IDLE_RESET_S` (0 = off), Android `debug.dxr.mv.idle_reset_s` (#205)",
+      "Free pitch on macOS, Linux and Android: the model tumbles through the poles, and the drag direction follows the pose at the start of each drag (#205)"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-runtime@v2.74.3",
     "repo": "displayxr-runtime",
     "tag": "v2.74.3",
-    "title": "v2.74.3",
+    "title": "DisplayXR Runtime v2.74.3",
     "date": "2026-12-06",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.3",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "The Android client wake library (`DisplayXrRuntime.wake`) now also wakes the runtime when its OpenXR broker provider is unreachable after a reboot, not only when the runtime is stopped. On devices where the OEM blocks a cold provider sta…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.13.2",
@@ -611,19 +633,6 @@
     "title": "v1.29.12",
     "date": "2026-11-28",
     "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.29.12",
-    "prerelease": false,
-    "featureLines": [
-      "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.39.2",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.39.2",
-    "title": "v0.39.2",
-    "date": "2026-11-28",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.39.2",
     "prerelease": false,
     "featureLines": [
       "The macOS installer is now Developer ID signed, notarized by Apple and stapled, so it installs without a Gatekeeper warning."
