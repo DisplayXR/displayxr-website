@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-camera@v0.1.0",
+    "repo": "displayxr-camera",
+    "tag": "v0.1.0",
+    "title": "DXR Camera v0.1.0",
+    "date": "2026-12-06",
+    "url": "https://github.com/DisplayXR/displayxr-camera/releases/tag/v0.1.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-avatar@v0.15.2",
     "repo": "displayxr-demo-avatar",
     "tag": "v0.15.2",
@@ -92,6 +103,21 @@
     "date": "2026-12-06",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.42.0",
     "prerelease": false,
+    "featureLines": [
+      "In opaque mode the model now sits in front of a soft backdrop wall about one display height behind the glass, instead of the sky at infinity. The wall is tinted from the model's own average colour and stays fixed to the display while the…",
+      "On Android, a swipe or a fling now turns the model in screen space, the same way as on the desktop. A model tilted to be seen from the top no longer rolls when you swipe sideways, and the sky, reflections and lights stay put while the mo…",
+      "Backdrop wall behind the model in opaque mode, on every platform. A loaded HDRI and Scene lighting keep the sky, and transparent mode draws no background. Details in `docs/backdrop.md`. (#208)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-demo-modelviewer@v0.42.1",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.42.1",
+    "title": "v0.42.1",
+    "date": "2026-12-06",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.42.1",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -161,17 +187,6 @@
       "2D/3D keys: Ctrl+Shift+3 toggles, Ctrl+Shift+2 / Ctrl+Shift+1 go to 2D / 3D; bare V shows a hint for one release (#305)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.40.2",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.40.2",
-    "title": "v0.40.2",
-    "date": "2026-12-05",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.40.2",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-leia-plugin@v2.31.0",

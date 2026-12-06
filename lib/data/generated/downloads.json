@@ -191,28 +191,23 @@
     {
       "id": "modelviewer_demo",
       "repo": "displayxr-demo-modelviewer",
-      "version": "0.42.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.42.0",
+      "version": "0.42.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.42.1",
       "files": {
         "Windows": {
-          "file": "DisplayXRModelViewerSetup-0.42.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.0/DisplayXRModelViewerSetup-0.42.0.exe",
-          "size": 10756016
+          "file": "DisplayXRModelViewerSetup-0.42.1.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.1/DisplayXRModelViewerSetup-0.42.1.exe",
+          "size": 10758914
         },
         "macOS": {
-          "file": "DisplayXRModelViewer-0.42.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.0/DisplayXRModelViewer-0.42.0.pkg",
-          "size": 13907417
-        },
-        "Linux": {
-          "file": "displayxr-modelviewer_0.42.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.0/displayxr-modelviewer_0.42.0_amd64.deb",
-          "size": 10575504
+          "file": "DisplayXRModelViewer-0.42.1.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.1/DisplayXRModelViewer-0.42.1.pkg",
+          "size": 13909971
         },
         "Android": {
-          "file": "DisplayXRModelViewer-0.42.0.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.0/DisplayXRModelViewer-0.42.0.apk",
-          "size": 7252650
+          "file": "DisplayXRModelViewer-0.42.1.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.1/DisplayXRModelViewer-0.42.1.apk",
+          "size": 7254382
         }
       }
     },
