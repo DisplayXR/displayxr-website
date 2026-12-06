@@ -191,23 +191,28 @@
     {
       "id": "modelviewer_demo",
       "repo": "displayxr-demo-modelviewer",
-      "version": "0.41.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.41.1",
+      "version": "0.42.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.42.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRModelViewerSetup-0.41.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.1/DisplayXRModelViewerSetup-0.41.1.exe",
-          "size": 10748657
+          "file": "DisplayXRModelViewerSetup-0.42.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.0/DisplayXRModelViewerSetup-0.42.0.exe",
+          "size": 10756016
         },
         "macOS": {
-          "file": "DisplayXRModelViewer-0.41.1.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.1/DisplayXRModelViewer-0.41.1.pkg",
-          "size": 13900908
+          "file": "DisplayXRModelViewer-0.42.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.0/DisplayXRModelViewer-0.42.0.pkg",
+          "size": 13907417
+        },
+        "Linux": {
+          "file": "displayxr-modelviewer_0.42.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.0/displayxr-modelviewer_0.42.0_amd64.deb",
+          "size": 10575504
         },
         "Android": {
-          "file": "DisplayXRModelViewer-0.41.1.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.41.1/DisplayXRModelViewer-0.41.1.apk",
-          "size": 7245342
+          "file": "DisplayXRModelViewer-0.42.0.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.42.0/DisplayXRModelViewer-0.42.0.apk",
+          "size": 7252650
         }
       }
     },
@@ -251,7 +256,7 @@
         "Windows": {
           "file": "DisplayXRAvatarSetup-0.15.2.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.2/DisplayXRAvatarSetup-0.15.2.exe",
-          "size": 8741226
+          "size": 8855960
         },
         "macOS": {
           "file": "DisplayXRAvatar-0.15.2.pkg",
@@ -280,12 +285,17 @@
         "Windows": {
           "file": "DisplayXREarthViewSetup-0.12.4.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.4/DisplayXREarthViewSetup-0.12.4.exe",
-          "size": 31825642
+          "size": 31938336
         },
         "macOS": {
           "file": "DisplayXREarthView-0.12.4.pkg",
           "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.4/DisplayXREarthView-0.12.4.pkg",
           "size": 39234251
+        },
+        "Linux": {
+          "file": "displayxr-earthview_0.12.4_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.4/displayxr-earthview_0.12.4_amd64.deb",
+          "size": 35854074
         },
         "Android": {
           "file": "DisplayXREarthView-0.12.4-android.apk",

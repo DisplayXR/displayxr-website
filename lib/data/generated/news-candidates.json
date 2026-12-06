@@ -7,8 +7,10 @@
     "date": "2026-12-06",
     "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/tag/v0.15.2",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "On Android 3D devices (NP02J tablet, Lume Phone), the demo now starts in 3D after a device reboot even when the OEM blocks a cold start of the DisplayXR runtime: if the runtime's OpenXR broker is unreachable, the app wakes the runtime an…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-earthview@v0.12.4",
@@ -18,8 +20,10 @@
     "date": "2026-12-06",
     "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.4",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "On Android 3D devices (NP02J tablet, Lume Phone), the demo now starts in 3D after a device reboot even when the OEM blocks a cold start of the DisplayXR runtime: if the runtime's OpenXR broker is unreachable, the app wakes the runtime an…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-gaussiansplat@v1.31.1",
@@ -79,6 +83,17 @@
       "**Android: the demo connects to the runtime right after a reboot.** On the NP02J and the Lume Phone, the OEM blocks a cold start of the DisplayXR runtime, so a demo launched soon after a reboot could not reach the runtime's OpenXR broker…"
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-demo-modelviewer@v0.42.0",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.42.0",
+    "title": "v0.42.0",
+    "date": "2026-12-06",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.42.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-runtime@v2.74.3",
@@ -366,21 +381,6 @@
     "featureLines": [
       "Opens SOG version 3 splat bundles (written by splat-transform 3.11+), including the camera block the DisplayXR Gallery stores under `extras.displayxr`. Before this, a v3 bundle was refused.",
       "Loader: read SOG version 3 bundles (exponential-map quaternions, the new opacity curve and 24-bit `shN` labels); the camera is looked up at `extras.displayxr.camera` first, then at the v2 top-level `camera` (#175)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.40.1",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.40.1",
-    "title": "v0.40.1",
-    "date": "2026-12-03",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.40.1",
-    "prerelease": false,
-    "featureLines": [
-      "The app icon's helmet is now brighter, with a soft rim light, so it reads clearly at every size.",
-      "The Windows installer's welcome panel now says \"DXR Model Viewer\".",
-      "No code changes in this release."
     ],
     "looksMechanical": false
   },
