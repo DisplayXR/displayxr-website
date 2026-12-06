@@ -171,6 +171,11 @@
           "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.1/DisplayXRGaussianSplatSetup-1.31.1.exe",
           "size": 6744743
         },
+        "macOS": {
+          "file": "DisplayXRGaussianSplat-1.31.1.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.1/DisplayXRGaussianSplat-1.31.1.pkg",
+          "size": 9647326
+        },
         "Linux": {
           "file": "displayxr-gaussiansplat_1.31.1_amd64.deb",
           "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.1/displayxr-gaussiansplat_1.31.1_amd64.deb",
@@ -274,28 +279,13 @@
       "id": "earthview_demo",
       "repo": "displayxr-demo-earthview",
       "repoUrl": "https://github.com/DisplayXR/displayxr-demo-earthview",
-      "version": "0.12.3",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.3",
+      "version": "0.12.4",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/tag/v0.12.4",
       "files": {
-        "Windows": {
-          "file": "DisplayXREarthViewSetup-0.12.3.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.3/DisplayXREarthViewSetup-0.12.3.exe",
-          "size": 31938368
-        },
         "macOS": {
-          "file": "DisplayXREarthView-0.12.3.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.3/DisplayXREarthView-0.12.3.pkg",
-          "size": 39234352
-        },
-        "Linux": {
-          "file": "displayxr-earthview_0.12.3_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.3/displayxr-earthview_0.12.3_amd64.deb",
-          "size": 35854148
-        },
-        "Android": {
-          "file": "DisplayXREarthView-0.12.3-android.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.3/DisplayXREarthView-0.12.3-android.apk",
-          "size": 40057503
+          "file": "DisplayXREarthView-0.12.4.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.4/DisplayXREarthView-0.12.4.pkg",
+          "size": 39234251
         }
       }
     },
