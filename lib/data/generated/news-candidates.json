@@ -118,8 +118,14 @@
     "date": "2026-12-06",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.42.1",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**A new backdrop behind the model.** The wall is now a single soft glow with fine grain, tinted from the model's own colour and bright enough that a light model no longer sits on a dark background. It is modelled on the look of the Leia …",
+      "**The model keeps its depth balance as you turn it.** About one third of the model's depth stays in front of the screen and two thirds behind, at every angle. Before, that split was set once from the starting pose, so a long model turned…",
+      "The screen plane follows the turn by default on Windows, macOS and Linux; set `DXR_MODELVIEWER_SHIFT_ANGLE=off` to restore the previous behaviour on desktop (#211)",
+      "Android: the depth split holds at every angle, one third in front of the screen (#209)",
+      "Windows only, experimental and opt-in: two alternative depth rules behind `DXR_MODELVIEWER_SHIFT_ANGLE_PCT` and `DXR_MODELVIEWER_SHIFT_RADIAL` (both off by default) (#210)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.74.3",
@@ -133,6 +139,17 @@
       "The Android client wake library (`DisplayXrRuntime.wake`) now also wakes the runtime when its OpenXR broker provider is unreachable after a reboot, not only when the runtime is stopped. On devices where the OEM blocks a cold provider sta…"
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.74.4",
+    "repo": "displayxr-runtime",
+    "tag": "v2.74.4",
+    "title": "v2.74.4",
+    "date": "2026-12-06",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.4",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-browser@v1.13.2",
@@ -287,24 +304,6 @@
     "prerelease": false,
     "featureLines": [
       "Android: optional GPU-buffer frame delivery for the rear stereo camera pair, the plug-in side of `XR_DXR_stereo_camera` spec version 9 (stage 1). Frames can be handed to the runtime as GPU buffers instead of CPU copies. **Off by default*…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.74.0",
-    "repo": "displayxr-runtime",
-    "tag": "v2.74.0",
-    "title": "DisplayXR Runtime v2.74.0",
-    "date": "2026-12-04",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Android stereo camera.** The Android runtime now bundles display plug-in v2.29.0: the rear camera pair streams at a lower default rate so its delivery stays stable alongside head tracking, re-paired stereo frames keep their own per-eye…",
-      "**`XR_DXR_stereo_camera` spec version 9** adds optional GPU-buffer frame delivery. This release ships stage 1 (the runtime side), **off by default behind a kill switch**; it takes effect only with a display plug-in that implements it.",
-      "stereo_camera: v9 GPU-buffer frame delivery, stage 1, behind a kill switch (c3120ad83)",
-      "plugin iface: stereo camera v9 GPU-frame slots (header only) (3f9e3f034)",
-      "spec(stereo_camera): GPU-buffer frame delivery design (#2943)",
-      "android: report a per-session focused flag in the status provider (#2947)"
     ],
     "looksMechanical": false
   },
