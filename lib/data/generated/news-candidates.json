@@ -148,6 +148,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-installer@v2.9.52",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.52",
+    "title": "DisplayXR v2.9.52",
+    "date": "2026-12-06",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.52",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-runtime@v2.74.3",
     "repo": "displayxr-runtime",
     "tag": "v2.74.3",
@@ -420,17 +431,6 @@
       "Loader: read SOG version 3 bundles (exponential-map quaternions, the new opacity curve and 24-bit `shN` labels); the camera is looked up at `extras.displayxr.camera` first, then at the v2 top-level `camera` (#175)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.49",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.49",
-    "title": "DisplayXR v2.9.49",
-    "date": "2026-12-03",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.49",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-installer@v2.9.50",
