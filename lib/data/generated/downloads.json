@@ -219,28 +219,23 @@
     {
       "id": "mediaplayer_demo",
       "repo": "displayxr-demo-mediaplayer",
-      "version": "1.27.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.27.0",
+      "version": "1.27.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.27.1",
       "files": {
         "Windows": {
-          "file": "DisplayXRMediaPlayerSetup-1.27.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.0/DisplayXRMediaPlayerSetup-1.27.0.exe",
-          "size": 8653768
-        },
-        "macOS": {
-          "file": "DisplayXRMediaPlayer-1.27.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.0/DisplayXRMediaPlayer-1.27.0.pkg",
-          "size": 12586673
+          "file": "DisplayXRMediaPlayerSetup-1.27.1.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.1/DisplayXRMediaPlayerSetup-1.27.1.exe",
+          "size": 8530617
         },
         "Linux": {
-          "file": "displayxr-mediaplayer_1.27.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.0/displayxr-mediaplayer_1.27.0_amd64.deb",
-          "size": 9438642
+          "file": "displayxr-mediaplayer_1.27.1_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.1/displayxr-mediaplayer_1.27.1_amd64.deb",
+          "size": 9438636
         },
         "Android": {
-          "file": "DisplayXRMediaPlayer-1.27.0.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.0/DisplayXRMediaPlayer-1.27.0.apk",
-          "size": 6005534
+          "file": "DisplayXRMediaPlayer-1.27.1.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.1/DisplayXRMediaPlayer-1.27.1.apk",
+          "size": 6006150
         }
       }
     }
@@ -286,6 +281,11 @@
           "file": "DisplayXREarthView-0.12.4.pkg",
           "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.4/DisplayXREarthView-0.12.4.pkg",
           "size": 39234251
+        },
+        "Android": {
+          "file": "DisplayXREarthView-0.12.4-android.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.4/DisplayXREarthView-0.12.4-android.apk",
+          "size": 40058223
         }
       }
     },
