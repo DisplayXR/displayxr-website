@@ -159,6 +159,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-installer@v2.9.53",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.53",
+    "title": "DisplayXR v2.9.53",
+    "date": "2026-12-06",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.53",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-runtime@v2.74.3",
     "repo": "displayxr-runtime",
     "tag": "v2.74.3",
@@ -431,17 +442,6 @@
       "Loader: read SOG version 3 bundles (exponential-map quaternions, the new opacity curve and 24-bit `shN` labels); the camera is looked up at `extras.displayxr.camera` first, then at the v2 top-level `camera` (#175)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.50",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.50",
-    "title": "DisplayXR v2.9.50",
-    "date": "2026-12-03",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.50",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-browser@v1.13.0",
@@ -964,7 +964,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.51",
+    "title": "Android tablet bundle (latest) — v2.9.52",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,
