@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-runtime@v2.75.0",
+    "repo": "displayxr-runtime",
+    "tag": "v2.75.0",
+    "title": "v2.75.0",
+    "date": "2026-12-07",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.14.0",
     "repo": "displayxr-browser",
     "tag": "v1.14.0",
@@ -351,17 +362,6 @@
       "Android: optional GPU-buffer frame delivery for the rear stereo camera pair, the plug-in side of `XR_DXR_stereo_camera` spec version 9 (stage 1). Frames can be handed to the runtime as GPU buffers instead of CPU copies. **Off by default*…"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.74.1",
-    "repo": "displayxr-runtime",
-    "tag": "v2.74.1",
-    "title": "DisplayXR Runtime v2.74.1",
-    "date": "2026-12-04",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-ultraleap@v0.2.1",
@@ -964,7 +964,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.52",
+    "title": "Android tablet bundle (latest) — v2.9.53",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,
