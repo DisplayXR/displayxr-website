@@ -11,7 +11,6 @@ import { CodeTabs } from "@/components/browser/CodeTabs";
 import { HeroSplat } from "@/components/browser/HeroSplat";
 import { HELLO_WORLD_INSTALL, SDK_MODULES, browser } from "@/lib/data/web";
 import {
-  BUILDING_BLOCKS,
   CODE_TABS,
   FAQ,
   FLAGSHIPS,
@@ -78,8 +77,8 @@ export default function BrowserPage() {
             </p>
             <div className="pointer-events-auto mb-4 flex flex-wrap gap-4">
               <BrowserDownload browser={browser} />
-              <Button variant="secondary" href="#build" className="bg-black/45">
-                Build for it
+              <Button variant="secondary" href="/create" className="bg-black/45">
+                Make your own
               </Button>
             </div>
             <p className="pointer-events-auto mb-8 text-sm text-white/75">
@@ -235,39 +234,21 @@ export default function BrowserPage() {
           </p>
         </AnimateIn>
         <UseCaseGrid />
-        <div className="mt-20">
-          <h3 className="mb-2 text-xl font-semibold text-text-primary">Building blocks</h3>
-          <p className="mb-6 text-text-secondary">
-            Small samples, one SDK feature each, with their source in{" "}
-            <a href={REPO_URLS.web} target="_blank" rel="noopener noreferrer" className="text-accent hover:text-accent-hover underline underline-offset-2">
-              displayxr-web
-            </a>
-            .
-          </p>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {BUILDING_BLOCKS.map((g) => (
-              <div key={g.group}>
-                <a
-                  href={`${WEB_SAMPLES_URL}#${g.anchor}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mb-2 block text-xs font-medium uppercase tracking-wider text-text-secondary hover:text-accent"
-                >
-                  {g.group} ↗
-                </a>
-                <ul className="space-y-1.5">
-                  {g.items.map((s) => (
-                    <li key={s.name}>
-                      <a href={s.href} target="_blank" rel="noopener noreferrer" className="font-mono text-sm text-text-primary hover:text-accent">
-                        {s.name} ↗
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
+        <p className="mt-12 text-text-secondary">
+          Want to make one yourself, with no code?{" "}
+          <a href="/create" className="text-accent hover:text-accent-hover underline underline-offset-2">
+            Make 3D by asking
+          </a>
+          . Developers: small samples, one SDK feature each, are on the{" "}
+          <a href={WEB_SAMPLES_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:text-accent-hover underline underline-offset-2">
+            samples page
+          </a>
+          , with their source in{" "}
+          <a href={REPO_URLS.web} target="_blank" rel="noopener noreferrer" className="text-accent hover:text-accent-hover underline underline-offset-2">
+            displayxr-web
+          </a>
+          .
+        </p>
       </Band>
 
       {/* S6 — Build for it: the developer layer. */}
