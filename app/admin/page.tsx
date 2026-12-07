@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { auth, isAllowed, signOut } from "@/lib/auth";
+import { auth, isAllowed, roleOf, signOut } from "@/lib/auth";
 import { getOrgDashboard } from "@/lib/github";
 import { getAnalytics, type MetricItem } from "@/lib/umami";
 import { GitHubIcon } from "@/components/ui/GitHubIcon";
+import { WhoAmI } from "./social/ui";
 
 // Live dashboard — fetched per request with 5-min ISR on the upstream calls.
 export const revalidate = 300;
@@ -132,8 +133,8 @@ export default async function AdminPage() {
               className="h-8 w-8 rounded-full border border-border"
             />
           )}
-          <span className="text-sm text-text-secondary hidden sm:inline">
-            {session?.user?.login}
+          <span className="hidden sm:inline">
+            <WhoAmI login={session?.user?.login} role={roleOf(session?.user?.login)} />
           </span>
           <form
             action={async () => {

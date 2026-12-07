@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { auth, isAllowed } from "@/lib/auth";
+import { auth, isAllowed, roleOf } from "@/lib/auth";
 import { SocialNav } from "../ui";
 
 export const metadata = { title: "How the social board works · Admin", robots: { index: false, follow: false } };
@@ -17,7 +17,7 @@ export default async function HowItWorks() {
   if (!isAllowed(session?.user?.login)) redirect("/admin/signin");
   return (
     <main className="mx-auto max-w-[1100px] px-6 py-12">
-      <SocialNav active="how" />
+      <SocialNav active="how" login={session?.user?.login} role={roleOf(session?.user?.login)} />
       <h1 className="mb-8 text-3xl font-semibold text-text-primary">How it works</h1>
       <ol className="grid gap-4 md:grid-cols-2">
         {STEPS.map((s) => (

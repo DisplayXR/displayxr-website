@@ -10,22 +10,47 @@ here is touched by `scripts/sync-org.mjs`.
 ## How access works
 
 Anyone can authenticate with GitHub, but only **allowlisted GitHub usernames**
-(`ADMIN_LOGINS`) ever get a session. The allowlist is checked in three places:
+ever get a session. There are two lists and two roles:
+
+| Role | Env var | Can |
+|------|---------|-----|
+| **admin** | `ADMIN_LOGINS` | Everything: the dashboard, the social board, and every action on it. |
+| **reviewer** | `REVIEWER_LOGINS` | Sign in, see `/admin` and `/admin/social`, open posts, edit captions and the publish time (`saveEdits`) and ask for changes (`requestChanges`), on posts David has not approved yet. |
+
+Admin-only, refused to reviewers on the server: `approveAndSchedule`,
+`markPosted`, `removeFromBluesky` and `dropPost`, i.e. everything that
+schedules, publishes or removes a post. A login on both lists is an admin.
+The role helpers are `roleOf()`, `isAllowed()` (admin or reviewer: the
+session gate) and `isAdmin()` in `lib/auth.ts`, on top of the pure
+`lib/roles.ts`.
+
+The allowlists are checked in these places:
 
 - the `signIn` callback (`lib/auth.ts`), at sign-in;
 - the `jwt` callback (`lib/auth.ts`), which Auth.js runs on **every** session
   read (middleware, `auth()` in a page or server action), not only at sign-in.
-  For a login that is not allowlisted it returns `null`, so Auth.js clears the
+  For a login on neither list it returns `null`, so Auth.js clears the
   session cookie and reports no session. This is what makes removing a login
-  from `ADMIN_LOGINS` take effect on that user's next request: the session JWT
-  is re-signed with a fresh expiry on each request, so it would otherwise stay
-  valid indefinitely;
+  from `ADMIN_LOGINS` or `REVIEWER_LOGINS` take effect on that user's next
+  request: the session JWT is re-signed with a fresh expiry on each request,
+  so it would otherwise stay valid indefinitely. It also recomputes the role
+  (`token.role`, `session.user.role`) on each request, so moving a login from
+  one list to the other takes effect on the next request too;
 - `middleware.ts`, which guards `/admin/*` and sends a request with no session,
-  or with a login that is not allowlisted, to `/admin/signin` (the only public
+  or with a login on neither list, to `/admin/signin` (the only public
   route). It checks the allowlist itself because Auth.js ignores the
   `authorized` callback's result when middleware passes its own handler to
-  `auth()`, as this one does. `app/admin/page.tsx` repeats the check before
-  rendering.
+  `auth()`, as this one does. Each `/admin` page repeats the check before
+  rendering;
+- every server action in `app/admin/social/actions.ts`: reviewer-allowed ones
+  call `requireLogin()`, admin-only ones `requireAdmin()`, which refuses a
+  reviewer before any work starts. Both read the env lists, not the token's
+  role. The UI also hides the admin-only buttons from reviewers and says that
+  David approves and publishes, but the server check is what enforces it.
+
+The other write routes under `/api/social` are not session routes at all:
+`packages` and `media-token` take the planner's `SOCIAL_PLANNER_TOKEN`, and
+`cron` takes `CRON_SECRET`. A reviewer's (or admin's) login grants neither.
 
 This is why the dashboard costs nothing per user: admins log into *our* site,
 not a paid Vercel team seat.
@@ -34,7 +59,8 @@ not a paid Vercel team seat.
 
 | File | Role |
 |------|------|
-| `lib/auth.ts` | Auth.js v5 config + GitHub provider + allowlist callbacks |
+| `lib/auth.ts` | Auth.js v5 config + GitHub provider + allowlist callbacks + `roleOf` / `isAllowed` / `isAdmin` |
+| `lib/roles.ts` | Pure role helpers (`parseLogins`, `roleFor`), no Auth.js imports |
 | `app/api/auth/[...nextauth]/route.ts` | Auth.js route handlers |
 | `middleware.ts` | Guards `/admin/*` (session + allowlist) |
 | `app/admin/signin/page.tsx` | Public sign-in page |
@@ -54,7 +80,8 @@ Set these in Vercel (Project → Settings → Environment Variables) and in a lo
 | `AUTH_SECRET` | Random secret. Generate with `npx auth secret`. |
 | `AUTH_GITHUB_ID` | GitHub OAuth App client ID. |
 | `AUTH_GITHUB_SECRET` | GitHub OAuth App client secret. |
-| `ADMIN_LOGINS` | Comma-separated GitHub usernames allowed in, e.g. `dfattal,someone`. Removing a name revokes that user's access on their next request (after the deployment picks up the new value). |
+| `ADMIN_LOGINS` | Comma-separated GitHub usernames with full rights, e.g. `dfattal,someone`. Removing a name revokes that user's access on their next request (after the deployment picks up the new value). |
+| `REVIEWER_LOGINS` | Comma-separated GitHub usernames with the reviewer role (same parsing: trimmed, case-insensitive). Optional; empty means no reviewers. Removing a name revokes access the same way. |
 | `GITHUB_DASHBOARD_TOKEN` | Read-only fine-grained PAT (org repos: Contents/Metadata/Pull requests read). Falls back to `GITHUB_TOKEN` locally. |
 | `UMAMI_API_KEY` | Umami Cloud API key (Settings → API keys). |
 | `UMAMI_WEBSITE_ID` | Umami website id — used server-side for the Stats API. |
