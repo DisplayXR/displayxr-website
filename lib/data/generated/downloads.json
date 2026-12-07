@@ -33,27 +33,27 @@
   },
   "runtimeVersion": "2.75.0",
   "browser": {
-    "version": "1.14.0",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.0",
+    "version": "1.14.1",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.1",
     "files": {
       "Windows": {
-        "file": "DisplayXR-Browser-Setup-1.14.0.exe",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.0/DisplayXR-Browser-Setup-1.14.0.exe",
-        "size": 222463000
+        "file": "DisplayXR-Browser-Setup-1.14.1.exe",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.1/DisplayXR-Browser-Setup-1.14.1.exe",
+        "size": 222665680
       },
       "macOS": {
-        "file": "DisplayXR-Browser-1.14.0-mac-arm64.dmg",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.0/DisplayXR-Browser-1.14.0-mac-arm64.dmg",
-        "size": 227606996
+        "file": "DisplayXR-Browser-1.14.1-mac-arm64.dmg",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.1/DisplayXR-Browser-1.14.1-mac-arm64.dmg",
+        "size": 227555781
       },
       "Linux": {
-        "file": "displayxr-browser_1.14.0-1_amd64.deb",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.0/displayxr-browser_1.14.0-1_amd64.deb",
-        "size": 137596132
+        "file": "displayxr-browser_1.14.1-1_amd64.deb",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.1/displayxr-browser_1.14.1-1_amd64.deb",
+        "size": 137580220
       },
       "Android": {
-        "file": "DisplayXR-Browser-1.14.0-android-arm64.apk",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.0/DisplayXR-Browser-1.14.0-android-arm64.apk",
+        "file": "DisplayXR-Browser-1.14.1-android-arm64.apk",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.1/DisplayXR-Browser-1.14.1-android-arm64.apk",
         "size": 353609428
       }
     }
@@ -133,7 +133,7 @@
         "Windows": {
           "file": "DisplayXRLeiaConversionSetup-0.3.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.3.0/DisplayXRLeiaConversionSetup-0.3.0.exe",
-          "size": 551392
+          "size": 656296
         },
         "Linux": {
           "file": "displayxr-leia-conversion_0.3.0_amd64.deb",

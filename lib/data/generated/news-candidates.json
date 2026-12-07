@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.14.1",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.1",
+    "title": "DisplayXR Browser v1.14.1",
+    "date": "2026-12-07",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-conversion@v0.3.0",
     "repo": "displayxr-leia-conversion",
     "tag": "v0.3.0",
@@ -7,8 +18,16 @@
     "date": "2026-12-07",
     "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.3.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**NVIDIA GPUs convert through CUDA / TensorRT on Windows.** The `Backend` setting now defaults to `auto`: NeurD picks TensorRT when the first real adapter is NVIDIA and DirectML otherwise, falling back to DirectML, then OpenVINO, if a ba…",
+      "**Linux converts GPU frames without leaving the GPU.** When NeurD exposes Vulkan interop, mono-view conversion reads and writes the runtime's exported Vulkan memory directly, with no CPU pack or write-back.",
+      "CUDA / TensorRT backend on the D3D11 path; NeurD's device is created on CUDA's GPU (the right adapter on hybrid-graphics laptops) and shared with the provider when the host is on the same adapter, removing the bridge texture and its copy…",
+      "`Backend` defaults to `auto` instead of `directml` (#31). Float depth stays DirectML-only for now, so NVIDIA machines on `auto` get no aux depth until NeurD ships its CUDA depth path",
+      "`DXR_LEIA_LIFT_STAGE_LOG=<n>`: per-stage lift timing every n converts (#31)",
+      "Linux: NeurD Vulkan interop (`VK_OPAQUE_FD`) on the runtime's GPU lane, with per-buffer import caching (#32)",
+      "Linux: new `TimingLog` and `LogFile` settings (the latter replaces `DXR_LEIA_CONV_LOG`), read through the host settings store (#32)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.75.0",
@@ -456,17 +475,6 @@
       "Loader: read SOG version 3 bundles (exponential-map quaternions, the new opacity curve and 24-bit `shN` labels); the camera is looked up at `extras.displayxr.camera` first, then at the v2 top-level `camera` (#175)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.13.0",
-    "repo": "displayxr-browser",
-    "tag": "v1.13.0",
-    "title": "DisplayXR Browser v1.13.0",
-    "date": "2026-12-02",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.0",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-browser@v1.13.1",
