@@ -97,7 +97,7 @@
         "Windows": {
           "file": "DisplayXRLeiaSRSetup-2.31.1.exe",
           "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.1/DisplayXRLeiaSRSetup-2.31.1.exe",
-          "size": 881239
+          "size": 1009488
         },
         "Linux": {
           "file": "displayxr-leia-sr_2.31.1_amd64.deb",
