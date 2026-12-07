@@ -53,6 +53,9 @@ const nextConfig: NextConfig = {
       { source: "/catalog/companions/:id*", destination: "/developers/components#publish", permanent: true },
       { source: "/catalog/:rest*", destination: "/download#addons", permanent: true },
       { source: "/README.md", destination: "/", permanent: true },
+      // The hosted copy of the page from the /create clip is a static folder;
+      // Next does not serve a folder's index.html by itself.
+      { source: "/create/hello-rex", destination: "/create/hello-rex/index.html", permanent: false },
       // Short, ours-for-good address for the DisplayXR Discord. Temporary (307)
       // on purpose: if the invite is ever replaced, only this line and
       // DISCORD_URL in lib/constants.ts change, and no browser has cached the old one.

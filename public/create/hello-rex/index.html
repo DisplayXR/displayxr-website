@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hello-rex</title>
+<meta name="description" content="Wave hello to Rex in a sunny prehistoric valley. See him lean out of the screen on a spatial display.">
+<meta name="theme-color" content="#99dff1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='27' font-size='28'%3E%F0%9F%A6%96%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<!-- Exact pins. Bump them together, and only after reading the SDK CHANGELOG. -->
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/",
+  "@displayxr/inline3d": "https://cdn.jsdelivr.net/npm/@displayxr/inline3d@1.65.1/js/inline3d.js",
+  "@displayxr/inline3d/three": "https://cdn.jsdelivr.net/npm/@displayxr/inline3d@1.65.1/js/inline3d-three.js",
+  "@displayxr/inline3d/hands": "https://cdn.jsdelivr.net/npm/@displayxr/inline3d@1.65.1/js/inline3d-hands.js"
+} }
+</script>
+</head>
+<body>
+<main>
+  <canvas id="stage" aria-label="Rex the dinosaur leans forward and waves in a valley of palm trees."></canvas>
+  <div id="cover">Finding Rex…</div>
+  <h1 aria-label="Hello, Rex!"><span>Hello,</span> <span>Rex!</span></h1>
+  <div class="mode"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg><span id="status" role="status">Loading</span></div>
+  <button id="full" class="round" aria-label="Enter fullscreen" title="Enter fullscreen">
+    <svg viewBox="0 0 24 24"><path d="M9 4H5a1 1 0 0 0-1 1v4m11-5h4a1 1 0 0 1 1 1v4M4 15v4a1 1 0 0 0 1 1h4m6 0h4a1 1 0 0 0 1-1v-4"/></svg>
+  </button>
+  <div class="controls">
+    <button id="wave" disabled>
+      <svg viewBox="0 0 28 28" aria-hidden="true"><g transform="rotate(-25 14 14)"><path d="M7 16V8a1.65 1.65 0 1 1 3.3 0v5-8a1.7 1.7 0 0 1 3.4 0v7-8a1.7 1.7 0 0 1 3.4 0v9-6a1.7 1.7 0 0 1 3.4 0v10c0 5-3.2 8-8.1 8-3.1 0-5.2-1.5-7-4.8l-2.8-5.4c-1.1-2.4 1.6-3.7 3.1-1.6L7 16Z"/></g><path d="M2 9q0-4 4-6M23 18q2-1.5 2-5"/></svg>
+      <span>Wave again</span>
+    </button>
+    <button id="pause" class="round" aria-label="Pause animation" title="Pause animation" disabled>
+      <svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 5Q6 4 7 4H10V20H7Q6 20 6 19ZM14 4H17Q18 4 18 5V19Q18 20 17 20H14Z"/></svg>
+    </button>
+  </div>
+  <div id="failure" hidden>Rex couldn’t load. <button onclick="location.reload()">Try again</button></div>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
+

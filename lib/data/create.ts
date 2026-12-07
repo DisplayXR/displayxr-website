@@ -1,0 +1,148 @@
+// Authored content for /create, "Make 3D by asking": the front door for
+// people who want to MAKE 3D with an AI assistant (David, 2026-12-07). /browser
+// stays the page for people who VIEW 3D; /developers#ai-assistants keeps the
+// setup details for developers.
+//
+// Guardrails (KBXR marketing + dxr-web-connectors, 2026-12-07):
+// - Speak to the parent. Never invite children to sign up for anything, and
+//   never name the child in the clip (not in copy, file names or alt text).
+// - The limit goes next to the claim: 3D needs a spatial display with the
+//   DisplayXR Browser; everywhere else the page is 2D.
+// - A run takes "a few minutes", never "instantly".
+// - A brand-new character (like Rex) needs a separate 3D-generator account with
+//   paid credits. Starter prompts must work without one, and each was run
+//   through the connector's checker before it was printed here.
+// - The checker's pass is a simulated 3D browser, not a real display.
+// - Unverified facts (which ChatGPT plans see directory connectors, which have
+//   Sites) stay in [brackets] for David to confirm. Don't state them.
+// - No performance numbers, no "verified", no Leia branding.
+import { APPS } from "@/lib/data/apps";
+import { WEB_SAMPLES_URL, GALLERY_URL } from "@/lib/constants";
+
+// Directory listings (checked by dxr-web-connectors, 2026-12-07). Link them; don't
+// print a Settings click-path, and don't screenshot the ChatGPT listing until it
+// reads "By DisplayXR" (connector 0.1.3).
+export const CHATGPT_CONNECTOR_URL =
+  "https://chatgpt.com/plugins/plugin_asdk_app_6afea716345881919f6fe6568cfc4d8e";
+export const CLAUDE_CONNECTOR_URL = "https://claude.ai/directory/connectors/displayxr-inline-3d";
+
+const sample = (p: string) => `${WEB_SAMPLES_URL}samples/${p}/`;
+
+export type CreateFeature = { title: string; text: string; href: string; isNew?: boolean };
+
+// SDK_MODULES (lib/data/web.ts) in plain words. isNew follows its preview flag.
+export const CREATE_FEATURES: CreateFeature[] = [
+  {
+    title: "3D models",
+    text: "A character, a toy or a product you can turn around. Free models from public libraries work; a brand-new character needs a 3D-generator account of your own.",
+    href: sample("model"),
+    isNew: true,
+  },
+  {
+    title: "Worlds built in code",
+    text: "The solar system, an aquarium, a castle: your assistant builds the scene from shapes, and you look into it.",
+    href: sample("camera-rig"),
+  },
+  {
+    title: "3D photos",
+    text: "Stereo photos, from a phone that takes spatial photos or a 3D camera, show in depth. An ordinary photo stays flat.",
+    href: GALLERY_URL,
+  },
+  {
+    title: "3D movies",
+    text: "Side-by-side and top-bottom 3D video plays in 3D, with ordinary play controls. Streaming services won't play.",
+    href: sample("player"),
+    isNew: true,
+  },
+  {
+    title: "Captured places",
+    text: "A real place or object, captured as a Gaussian splat, shown as a 3D picture you can look around.",
+    href: sample("splat"),
+    isNew: true,
+  },
+  {
+    title: "Video calls in 3D",
+    text: "Up to four people. Someone with a stereo camera appears in depth; everyone else joins in 2D.",
+    href: sample("call-embed"),
+    isNew: true,
+  },
+];
+
+// Filled from the starter-prompt runs (see the PR description for each run's
+// checker verdict). Every prompt here works with no 3D-generator account.
+export const STARTER_PROMPTS: string[] = [];
+
+export type MadeCard = {
+  id: string;
+  name: string;
+  text: string;
+  /** What it shows, in the words of the feature list above. */
+  shows: string;
+  url: string;
+  image?: string;
+  gradient?: string;
+  madeByAsking?: boolean;
+};
+
+// One gallery for the site: web-SDK cards come from APPS (lib/data/apps.ts), so
+// /apps and /create can't drift. Only the "shows" line is authored here.
+const SHOWS: Record<string, string> = {
+  gallery: "3D photos",
+  conquer: "A world built in code, played with friends",
+  ride: "A world built in code, and 3D maps",
+  physics: "Worlds built in code",
+  chat: "Video calls in 3D",
+};
+
+const fromApps: MadeCard[] = Object.keys(SHOWS).flatMap((id) => {
+  const a = APPS.find((x) => x.id === id);
+  if (!a) throw new Error(`create.ts: no APPS entry "${id}" in lib/data/apps.ts`);
+  return [{ id, name: a.name, text: a.tagline, shows: SHOWS[id], url: a.page ?? a.url, image: a.image, gradient: a.gradient }];
+});
+
+export const MADE: MadeCard[] = [
+  {
+    // A copy of the page from the clip, hosted here: the original's address
+    // carries a personal handle and is not linked. The dinosaur is our own
+    // generated model (provenance: KBXR social/planner/shoots/2612-first-reaction/page/ASSETS.md).
+    id: "hello-rex",
+    name: "Hello, Rex!",
+    text: "A friendly dinosaur in a sunny valley who waves at you. Made by asking ChatGPT with the DisplayXR connector; Rex himself came from a 3D generator.",
+    shows: "A 3D model in a world built in code",
+    url: "/create/hello-rex/index.html",
+    image: "/art/create/hello-rex-card.webp",
+    madeByAsking: true,
+  },
+  ...fromApps,
+];
+
+export const CREATE_FAQ: { q: string; a: string }[] = [
+  {
+    q: "Do I need a 3D display?",
+    a: "To see depth, yes: a spatial display with the DisplayXR Browser. The page itself works in any browser, in 2D, so you can make it on any computer and share it with anyone.",
+  },
+  {
+    q: "Do we need to know how to code?",
+    a: "No. The assistant writes the page and checks it with the DisplayXR tools. To change something, ask again in your own words.",
+  },
+  {
+    q: "How long does it take?",
+    a: "A few minutes for a page, sometimes longer while the assistant checks its work and fixes what the checker finds.",
+  },
+  {
+    q: "Is it free?",
+    a: "The DisplayXR connector is free and needs no sign-in. Your AI assistant's own plan applies. [Which ChatGPT plans can add connectors from the directory: to confirm.]",
+  },
+  {
+    q: "Where does my page live?",
+    a: "Your assistant can publish it for you [in ChatGPT, with Sites; which plans include it: to confirm], or you can host the files like any web page. A published page is public: anyone with the link can open it.",
+  },
+  {
+    q: "The checker passed. Will it look right on my display?",
+    a: "The checker tests the page in a simulated 3D browser, not on a real display. Open it on your spatial display to be sure.",
+  },
+  {
+    q: "Can we make our own character, like Rex?",
+    a: "Rex came from a 3D generator, which needs its own account with paid credits. Without one, the assistant uses free ready-made models or builds shapes in code, and that is what the prompts above do.",
+  },
+];
