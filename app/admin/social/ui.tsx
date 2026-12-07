@@ -1,8 +1,25 @@
 import Link from "next/link";
+import type { Role } from "@/lib/roles";
 import type { Check, PostStatus } from "@/lib/social/types";
 import { STATUS_LABEL } from "@/lib/social/types";
 
-export function SocialNav({ active }: { active: "queue" | "how" }) {
+// The signed-in login and its role, small, so a reviewer knows why some
+// buttons are missing.
+export function WhoAmI({ login, role }: { login?: string; role?: Role | null }) {
+  if (!login) return null;
+  return (
+    <span className="text-sm text-text-secondary">
+      {login}
+      {role && (
+        <span className="ml-2 rounded border border-border px-1.5 py-0.5 text-[11px] uppercase tracking-wide">
+          {role}
+        </span>
+      )}
+    </span>
+  );
+}
+
+export function SocialNav({ active, login, role }: { active: "queue" | "how"; login?: string; role?: Role | null }) {
   const tab = (href: string, label: string, on: boolean) => (
     <Link
       href={href}
@@ -20,6 +37,9 @@ export function SocialNav({ active }: { active: "queue" | "how" }) {
       {tab("/admin/social/how", "How it works", active === "how")}
       <span className="px-3 py-1.5 text-sm text-text-secondary/60" title="Later">Listening</span>
       <span className="px-3 py-1.5 text-sm text-text-secondary/60" title="Later">Results</span>
+      <span className="ml-auto">
+        <WhoAmI login={login} role={role} />
+      </span>
     </nav>
   );
 }

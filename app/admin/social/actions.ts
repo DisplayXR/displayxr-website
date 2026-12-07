@@ -2,7 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
-import { auth, isAllowed } from "@/lib/auth";
+import { auth, isAdmin, isAllowed } from "@/lib/auth";
 import { bufferChannels, bufferConfigured, createScheduledPost } from "@/lib/social/buffer";
 import { blueskyConfigured, graphemes } from "@/lib/social/bluesky";
 import { removeBluesky } from "@/lib/social/direct";
@@ -11,12 +11,29 @@ import { pacificLocalToIso } from "@/lib/social/time";
 import { DIRECT, type Channel, type HistoryEntry, type Package } from "@/lib/social/types";
 
 // Every action re-checks the allowlist itself: middleware guards the pages, but
-// a server action is a POST that can be called directly.
-async function requireLogin(): Promise<string> {
+// a server action is a POST that can be called directly. Roles come from the
+// env lists on every call (isAllowed / isAdmin), not from the session token.
+//
+// Reviewer-allowed: saveEdits, requestChanges (and only on posts David has not
+// approved yet). Admin-only: approveAndSchedule, dropPost, markPosted,
+// removeFromBluesky, i.e. everything that schedules, publishes or removes.
+async function requireLogin(): Promise<{ login: string; admin: boolean }> {
   const session = await auth();
   const login = session?.user?.login;
   if (!isAllowed(login)) redirect("/admin/signin");
-  return login as string;
+  return { login: login as string, admin: isAdmin(login) };
+}
+
+const ADMIN_ONLY = "Only an admin can schedule, publish, drop or remove a post. David approves and publishes.";
+
+// Refuses reviewers (and anyone else) before any admin-only work starts.
+async function requireAdmin(id: string): Promise<string> {
+  const { login, admin } = await requireLogin();
+  if (!admin) {
+    if (id) back(id, "err", ADMIN_ONLY);
+    redirect("/admin/social?err=" + encodeURIComponent(ADMIN_ONLY));
+  }
+  return login;
 }
 
 function back(id: string, kind: "msg" | "err", text: string): never {
@@ -56,17 +73,26 @@ function applyEdits(p: Package, form: FormData): { next: Package; diff: NonNulla
   return { next: { ...p, channels, publish_at }, diff };
 }
 
-async function load(form: FormData): Promise<{ login: string; p: Package }> {
-  const login = await requireLogin();
+// Loads the post after the role check. "admin" refuses reviewers; "reviewer"
+// lets either role through and tells the caller which one it is.
+async function load(form: FormData, need: "admin" | "reviewer"): Promise<{ login: string; admin: boolean; p: Package }> {
   const id = String(form.get("id") ?? "");
+  const { login, admin } = need === "admin" ? { login: await requireAdmin(id), admin: true } : await requireLogin();
   const p = await getPackage(id);
   if (!p) redirect("/admin/social?err=" + encodeURIComponent("Post not found"));
-  return { login, p };
+  return { login, admin, p };
+}
+
+// Once David has approved a post, a reviewer can't edit it or send it back:
+// either would quietly undo his approval.
+function reviewerGuard(p: Package, admin: boolean) {
+  if (!admin && p.status === "approved") back(p.id, "err", "David has approved this post; only an admin can change it now");
 }
 
 export async function saveEdits(form: FormData) {
-  const { login, p } = await load(form);
+  const { login, admin, p } = await load(form, "reviewer");
   if (!EDITABLE.has(p.status)) back(p.id, "err", `A ${p.status} post can't be edited here`);
+  reviewerGuard(p, admin);
   const { next, diff } = applyEdits(p, form);
   if (diff.length === 0) back(p.id, "msg", "No changes");
   await savePackage(next, { at: new Date().toISOString(), by: login, action: "edited", diff });
@@ -76,7 +102,7 @@ export async function saveEdits(form: FormData) {
 // One click = David's go for this one post (D3). Never called in bulk, never
 // automatically: only from the Approve button on a single post's page.
 export async function approveAndSchedule(form: FormData) {
-  const { login, p } = await load(form);
+  const { login, p } = await load(form, "admin");
   if (!["needs_review", "changes_requested", "approved"].includes(p.status))
     back(p.id, "err", `A ${p.status} post can't be approved`);
   if (p.checks?.some((c) => c.result === "fail")) back(p.id, "err", "A check failed; fix it in the planner first");
@@ -173,16 +199,17 @@ export async function approveAndSchedule(form: FormData) {
 }
 
 export async function requestChanges(form: FormData) {
-  const { login, p } = await load(form);
+  const { login, admin, p } = await load(form, "reviewer");
   const note = String(form.get("note") ?? "").trim();
   if (!note) back(p.id, "err", "Write what should change");
   if (!EDITABLE.has(p.status)) back(p.id, "err", `A ${p.status} post can't be sent back`);
+  reviewerGuard(p, admin);
   await savePackage({ ...p, status: "changes_requested" }, { at: new Date().toISOString(), by: login, action: "changes requested", note });
   back(p.id, "msg", "Sent back to the planner");
 }
 
 export async function dropPost(form: FormData) {
-  const { login, p } = await load(form);
+  const { login, p } = await load(form, "admin");
   if (p.status === "scheduled") back(p.id, "err", "It is scheduled in Buffer: delete it there first, then drop it here");
   if (p.status === "posted") back(p.id, "err", "It is already posted");
   await savePackage({ ...p, status: "dropped" }, { at: new Date().toISOString(), by: login, action: "dropped", note: String(form.get("note") ?? "") || undefined });
@@ -190,7 +217,7 @@ export async function dropPost(form: FormData) {
 }
 
 export async function markPosted(form: FormData) {
-  const { login, p } = await load(form);
+  const { login, p } = await load(form, "admin");
   const ch = String(form.get("channel") ?? "") as Channel;
   const c = p.channels[ch];
   if (!c || c.mode !== "manual") back(p.id, "err", "Only by-hand channels are marked here");
@@ -208,7 +235,7 @@ export async function markPosted(form: FormData) {
 }
 
 export async function removeFromBluesky(form: FormData) {
-  const { login, p } = await load(form);
+  const { login, p } = await load(form, "admin");
   if (p.direct?.bluesky?.state !== "posted") back(p.id, "err", "Nothing posted on Bluesky to remove");
   try {
     await removeBluesky(p, login);

@@ -8,7 +8,10 @@ in Buffer. Built 2026-11-22 from the marketing session's brief.
 
 - **One click, one post.** "Approve and schedule" on a single post's page is
   David's go for that post (D3). There is no bulk approve and no auto-approve.
-  Every server action re-checks `isAllowed()` (GitHub login on `ADMIN_LOGINS`).
+  Every server action re-checks the login: approve, drop, mark posted and remove
+  from Bluesky need `isAdmin()` (`ADMIN_LOGINS`); saving edits and asking for
+  changes also accept a reviewer (`REVIEWER_LOGINS`), on posts not yet
+  approved. See `docs/admin.md`.
 - A failed check blocks approval. The publish time must be 5+ minutes away.
 - `hat` must be `"dxr"`: Leia posts never come here (D2).
 - The planner can upload only `drafted` or `needs_review` packages, and cannot

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { auth, isAllowed } from "@/lib/auth";
+import { auth, isAllowed, roleOf } from "@/lib/auth";
 import { bufferConfigured } from "@/lib/social/buffer";
 import { listPackages, seedMode, storeConfigured } from "@/lib/social/store";
 import { syncFromBuffer } from "@/lib/social/sync";
@@ -28,6 +28,7 @@ type FilterKey = keyof typeof FILTERS;
 export default async function SocialQueue({ searchParams }: { searchParams: Promise<{ f?: string; err?: string }> }) {
   const session = await auth();
   if (!isAllowed(session?.user?.login)) redirect("/admin/signin");
+  const role = roleOf(session?.user?.login);
   const sp = await searchParams;
   const f: FilterKey = (sp.f && sp.f in FILTERS ? sp.f : "all") as FilterKey;
 
@@ -52,10 +53,13 @@ export default async function SocialQueue({ searchParams }: { searchParams: Prom
 
   return (
     <main className="mx-auto max-w-[1100px] px-6 py-12">
-      <SocialNav active="queue" />
+      <SocialNav active="queue" login={session?.user?.login} role={role} />
       <h1 className="text-3xl font-semibold text-text-primary mb-2">Social queue</h1>
       <p className="text-text-secondary mb-8 max-w-2xl">
-        Posts the planner has built for the DisplayXR channels. Nothing goes out until you approve it here, one post at a time.
+        Posts the planner has built for the DisplayXR channels.{" "}
+        {role === "admin"
+          ? "Nothing goes out until you approve it here, one post at a time."
+          : "You can edit captions and ask for changes. David approves and publishes each post."}
       </p>
 
       {seedMode() && <Banner tone="info">Seed mode: three fake posts, kept in memory. Nothing is stored and nothing is sent to Buffer.</Banner>}

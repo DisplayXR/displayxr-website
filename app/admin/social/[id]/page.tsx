@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { auth, isAllowed } from "@/lib/auth";
+import { auth, isAllowed, roleOf } from "@/lib/auth";
 import { bufferConfigured } from "@/lib/social/buffer";
 import { getPackage, seedMode } from "@/lib/social/store";
 import { syncFromBuffer } from "@/lib/social/sync";
@@ -24,14 +24,19 @@ export default async function ReviewPost({
 }) {
   const session = await auth();
   if (!isAllowed(session?.user?.login)) redirect("/admin/signin");
+  const role = roleOf(session?.user?.login);
+  const admin = role === "admin";
   const { id } = await params;
   const sp = await searchParams;
   const loaded = await getPackage(id);
   if (!loaded) notFound();
   const p = await syncFromBuffer(loaded);
 
-  const editable = EDITABLE.has(p.status);
-  const canApprove = ["needs_review", "changes_requested", "approved"].includes(p.status);
+  // Reviewers can edit and send back only what David has not approved yet; the
+  // server actions enforce the same rules (requireAdmin, reviewerGuard).
+  const editable = EDITABLE.has(p.status) && (admin || p.status !== "approved");
+  const canApprove = admin && ["needs_review", "changes_requested", "approved"].includes(p.status);
+  const canDrop = admin && p.status !== "posted" && p.status !== "dropped" && p.status !== "scheduled";
   const failedCheck = p.checks?.some((c) => c.result === "fail");
   const media = Object.entries(p.media);
   const chans = Object.keys(p.channels) as Channel[];
@@ -39,7 +44,7 @@ export default async function ReviewPost({
 
   return (
     <main className="mx-auto max-w-[1100px] px-6 py-12">
-      <SocialNav active="queue" />
+      <SocialNav active="queue" login={session?.user?.login} role={role} />
       <div className="mb-2 flex flex-wrap items-center gap-3">
         <h1 className="text-3xl font-semibold text-text-primary">{p.title}</h1>
         <StatusPill status={p.status} />
@@ -52,6 +57,11 @@ export default async function ReviewPost({
       {!bufferConfigured() && !seedMode() && <Banner tone="warn">Buffer: not connected. You can edit; approval is off until the key is set.</Banner>}
       {sp.msg && <Banner tone="ok">{sp.msg}</Banner>}
       {sp.err && <Banner tone="err">{sp.err}</Banner>}
+      {!admin && (
+        <p className="mb-6 text-sm text-text-secondary">
+          You are a reviewer: you can edit captions and ask for changes. David approves and publishes.
+        </p>
+      )}
 
       <div className="grid gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
         {/* Left: the video, clips, checks, history */}
@@ -187,7 +197,7 @@ export default async function ReviewPost({
 
             <div className="rounded-xl border border-border p-4">
               <label htmlFor="note" className="mb-1 block text-sm font-medium text-text-primary">
-                Note to the planner (for “Ask for changes” or “Drop”)
+                Note to the planner (for “Ask for changes”{canDrop ? " or “Drop”" : ""})
               </label>
               <textarea id="note" name="note" rows={2} className="w-full rounded-md border border-border bg-background px-3 py-2 text-sm text-text-primary" />
             </div>
@@ -212,7 +222,7 @@ export default async function ReviewPost({
                   Ask for changes
                 </button>
               )}
-              {p.status !== "posted" && p.status !== "dropped" && p.status !== "scheduled" && (
+              {canDrop && (
                 <button formAction={dropPost} className={`${btn} text-red-300 hover:bg-red-500/10`}>
                   Drop
                 </button>
@@ -227,7 +237,7 @@ export default async function ReviewPost({
           </form>
 
           {/* Take a site-posted Bluesky post (and its thread) back down. */}
-          {p.direct?.bluesky?.state === "posted" && (
+          {admin && p.direct?.bluesky?.state === "posted" && (
             <form action={removeFromBluesky} className="mt-4 flex flex-wrap items-center gap-3 rounded-xl border border-dashed border-red-500/40 p-4">
               <input type="hidden" name="id" value={p.id} />
               <p className="flex-1 text-sm text-text-secondary">Delete this post and its replies from Bluesky. Likes and reposts go with it.</p>
@@ -236,7 +246,7 @@ export default async function ReviewPost({
           )}
 
           {/* "Mark posted" for by-hand channels, one small form each (forms can't nest). */}
-          {chans
+          {admin && chans
             .filter((ch) => p.channels[ch]!.mode === "manual" && !p.posted[ch] && ["approved", "scheduled", "posted"].includes(p.status))
             .map((ch) => (
               <form key={ch} action={markPosted} className="mt-4 flex flex-wrap items-end gap-2 rounded-xl border border-dashed border-border p-4">
