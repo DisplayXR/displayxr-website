@@ -7,8 +7,17 @@
     "date": "2026-12-07",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.1",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Convert video to 3D**",
+      "The chip (3D, Explore, Exit) no longer covers the player's own buttons. It sits on the picture, and when the player has controls in the top-right corner it takes a free corner instead.",
+      "When the page's player draws to a surface the browser picks itself, the conversion no longer jumps to a small secondary player (a mini player, a preview) in the short gap between two clips.",
+      "**Automatic 3D**",
+      "Settings > Site settings > 3D view: the default (show 3D automatically, offer it, or never) is now shown and saved. With \"Offer\", a 3D page stays 2D until you turn 3D on for the site from the 3D pill or the three-dot menu; the engines' o…",
+      "Auto-published from displayxr-browser-pvt @ 9c6ba3e5e31095ab53feee460d0af704b16ae853.",
+      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
+      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-conversion@v0.3.0",
@@ -28,6 +37,17 @@
       "Linux: new `TimingLog` and `LogFile` settings (the latter replaces `DXR_LEIA_CONV_LOG`), read through the host settings store (#32)"
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-leia-plugin@v2.31.1",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.31.1",
+    "title": "v2.31.1",
+    "date": "2026-12-07",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-runtime@v2.75.0",
@@ -351,19 +371,6 @@
     "prerelease": false,
     "featureLines": [
       "**DXR Dashboard 0.5.2 on Android** (`DisplayXR-Installer-0.5.2.apk`): Home now follows the app in front when the runtime reports which session is focused, and the Components list shows clearer states (an up-to-date browser is no longer s…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.28.1",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.28.1",
-    "title": "v2.28.1",
-    "date": "2026-12-04",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.28.1",
-    "prerelease": false,
-    "featureLines": [
-      "**Lume Pad 2 front 3D camera: left and right eyes are no longer swapped** (depth looked inverted). The lens poses now decide the eye order only when they actually measure the pair. NP02J and Lume phone eye order is unchanged and pinned b…"
     ],
     "looksMechanical": false
   },
