@@ -68,9 +68,20 @@ export const CREATE_FEATURES: CreateFeature[] = [
   },
 ];
 
-// Filled from the starter-prompt runs (see the PR description for each run's
-// checker verdict). Every prompt here works with no 3D-generator account.
-export const STARTER_PROMPTS: string[] = [];
+// Each was run through the connector (scaffold_page + check_files, checker
+// 0.1.12, SDK 1.65.1) on 2026-12-07 with no 3D-generator account, and reached a
+// clean PASS: solar system in round 1; fish in round 2 (round 1 warned that the
+// sea floor clipped at the bottom edge for a close, low viewer, and the
+// assistant raised it); astronaut in round 1 with Quaternius's "Astronaut"
+// (poly.pizza/m/3hC2i0CTuO, CC0 1.0). "CC0" stays in that prompt on purpose:
+// without it a search lists CC-BY astronauts first. Not printed: a space helmet
+// (Khronos Damaged Helmet, partly CC BY-NC) and a block castle (viewer-sweep
+// warning that did not clear). Re-run before changing any wording.
+export const STARTER_PROMPTS: string[] = [
+  "Make me a 3D web page of the solar system, with the planets going around the sun.",
+  "Make a 3D page of an underwater scene with fish that swim out of the screen toward me.",
+  "Make a 3D page with an astronaut I can spin with my mouse. Use a free CC0 model.",
+];
 
 export type MadeCard = {
   id: string;
