@@ -69,7 +69,7 @@
         "Windows": {
           "file": "DisplayXRSetup-2.75.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.75.0/DisplayXRSetup-2.75.0.exe",
-          "size": 50519113
+          "size": 50790768
         },
         "macOS": {
           "file": "DisplayXR-Installer-2.75.0.pkg",
@@ -127,18 +127,18 @@
     {
       "id": "leia_conversion",
       "repo": "displayxr-leia-conversion",
-      "version": "0.2.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.2.0",
+      "version": "0.3.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.3.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaConversionSetup-0.2.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.2.0/DisplayXRLeiaConversionSetup-0.2.0.exe",
-          "size": 653328
+          "file": "DisplayXRLeiaConversionSetup-0.3.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.3.0/DisplayXRLeiaConversionSetup-0.3.0.exe",
+          "size": 551392
         },
         "Linux": {
-          "file": "displayxr-leia-conversion_0.2.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.2.0/displayxr-leia-conversion_0.2.0_amd64.deb",
-          "size": 417576
+          "file": "displayxr-leia-conversion_0.3.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.3.0/displayxr-leia-conversion_0.3.0_amd64.deb",
+          "size": 423468
         }
       }
     },
