@@ -20,6 +20,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-installer@v2.9.54",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.54",
+    "title": "DisplayXR v2.9.54",
+    "date": "2026-12-08",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.54",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.31.2",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.31.2",
@@ -34,12 +45,16 @@
     "id": "displayxr-runtime@v2.75.1",
     "repo": "displayxr-runtime",
     "tag": "v2.75.1",
-    "title": "v2.75.1",
+    "title": "DisplayXR Runtime v2.75.1",
     "date": "2026-12-08",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.1",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "The DisplayXR Catalog and its install engine (`dxr-get`) now run on Linux: `displayxr-cli catalog` works there, `dxr-get` ships in the `.deb` and tarball, and Linux assets are signed and verified. Android: updated the bundled vendor disp…",
+      "Linux catalog support (ADR-064 step 5): `dxr-get` builds and runs on Linux; `displayxr-cli catalog` works on Linux; the catalog generator lists Linux assets, with a reference asset signer and the production Linux asset key delegated (#2961)",
+      "App share: tap a D3D11 session under the own-legs split, covering `_hosted` apps (#2974)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-unity@v2.39.0",
@@ -382,19 +397,6 @@
     "featureLines": [
       "Reconverged pictures no longer show one-eye black strips at their left and right edges. When you shift a picture's convergence, the player now enlarges it slightly (by up to 15%) and crops to the region both eyes share, the same rule the…",
       "View: a reconverged picture is shown through the common window of both eyes, replacing the mirror-filled edge (#302)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.51",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.51",
-    "title": "DisplayXR v2.9.51",
-    "date": "2026-12-04",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.51",
-    "prerelease": false,
-    "featureLines": [
-      "**DXR Dashboard 0.5.2 on Android** (`DisplayXR-Installer-0.5.2.apk`): Home now follows the app in front when the runtime reports which session is focused, and the Components list shows clearer states (an up-to-date browser is no longer s…"
     ],
     "looksMechanical": false
   },
