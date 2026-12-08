@@ -1,5 +1,29 @@
 [
   {
+    "id": "displayxr-demo-modelviewer@v0.43.0",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.43.0",
+    "title": "v0.43.0",
+    "date": "2026-12-08",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.43.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-unity@v2.39.0",
+    "repo": "displayxr-unity",
+    "tag": "v2.39.0",
+    "title": "DisplayXR v2.39.0",
+    "date": "2026-12-08",
+    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.39.0",
+    "prerelease": false,
+    "featureLines": [
+      "**Camera-centric rig: drag the convergence plane in the Scene view.** With a `DisplayXRCamera` selected, an arrow handle sits at the centre of the convergence (zero-parallax) plane; drag it along the camera's forward axis to set the conv…"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-browser@v1.14.1",
     "repo": "displayxr-browser",
     "tag": "v1.14.1",
@@ -143,26 +167,6 @@
     "prerelease": false,
     "featureLines": [
       "**Android: the demo connects to the runtime right after a reboot.** On the NP02J and the Lume Phone, the OEM blocks a cold start of the DisplayXR runtime, so a demo launched soon after a reboot could not reach the runtime's OpenXR broker…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.41.0",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.41.0",
-    "title": "v0.41.0",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.41.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Flick to spin.** Release an orbit drag while it is still moving and the model keeps coasting, then slows to a stop. Mouse, touch and hand pinch all behave the same way; a drag that slows or stops before release stops dead.",
-      "**Smooth reset.** Space, the MCP `reset_view` tool and the Android double tap now glide the view home instead of jumping, taking the short way round. With hand tracking, a quick double pinch resets the view too.",
-      "**Trackball orbit on Windows.** The model turns the way your hand moves, about any axis and with no pole, so a vertical flick tumbles it over continuously. macOS, Linux and Android drop the pitch clamp, so the model can tumble through th…",
-      "**Idle reset.** After 20 seconds without input the view glides back to its starting pose once, on every platform; a running auto-orbit keeps turning.",
-      "Fling inertia, smooth spring reset and hand double-pinch reset, shared across all platforms (#205)",
-      "Trackball orbit on Windows (#205)",
-      "Idle reset on every platform: `DXR_MODELVIEWER_IDLE_RESET_S` (0 = off), Android `debug.dxr.mv.idle_reset_s` (#205)",
-      "Free pitch on macOS, Linux and Android: the model tumbles through the poles, and the drag direction follows the pose at the start of each drag (#205)"
     ],
     "looksMechanical": false
   },
@@ -777,26 +781,6 @@
     "featureLines": [
       "**Native log diagnostics for the editor Game-view mirror (#459, #480, #483).** The native log now says which mirror blit is used for the active graphics API and why one is not offered, why the blit did not draw on a given frame, which co…",
       "**Editor Game view: a D3D11 native mirror blit (#483).** The docked Game view on URP + D3D11 now shows the woven image through a native blit on D3D11, as it already did on D3D12. It draws no calibration marker, so the image position on D…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-unity@v2.37.0",
-    "repo": "displayxr-unity",
-    "tag": "v2.37.0",
-    "title": "DisplayXR v2.37.0",
-    "date": "2026-11-19",
-    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.37.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Controllers and styluses from any DisplayXR input provider, as Unity `InputDevice`s.** The display provider owns the OpenXR session, so until now no Unity app could see a provider's controllers. A new `IUnityXRInput` provider, `\"Displa…",
-      "**Stereo-correct picking: `DisplayXRPicking` (#460).** `Camera.ScreenPointToRay` uses the camera's symmetric projection, so a click misses under an off-axis stereo frustum. The new public API maps a screen point to a ray / world point th…",
-      "**Auto-convergence for the camera-centric rig: `DisplayXRAutoConvergence` (#461).** Drives `DisplayXRCamera.invConvergenceDistance` (optionally `ipdFactor`) each frame from scene depth, rays or a target (`Auto` uses depth where the pipel…",
-      "**Project Validation window and rig creation menu (#462).** `DisplayXR > Project Validation` checks the project against what the package requires for the active build target (loader, graphics API, native binary, Android / Linux settings,…",
-      "**Stereo media: `DisplayXRStereoMedia` (#463).** Shows a side-by-side / top-bottom (or swapped, or mono) texture or `VideoPlayer` so each eye sees its half, as a quad on the zero-parallax plane or full screen, with Fit / Fill / Stretch a…",
-      "**Editor Game view: 1:1 diagnostic and main-view targeting (#459).** In the docked texture mode a `GameView 1:1:` log line reports whether Unity draws the woven texture texel for pixel on each axis, with one warning per kind when it does…",
-      "**Editor Game view: the image position is measured on screen (#459).** Windows editor, docked texture mode, D3D12: once the layout has settled, a short position-coded marker is drawn through the mirror blit and read back from the screen,…",
-      "**Editor texture mode: the runtime's texture target binding (`XR_DXR_win32_window_binding` spec 9, #471).** In the docked texture mode the provider tells the runtime where the woven texture is drawn (the binding at session create, the re…"
     ],
     "looksMechanical": false
   },
