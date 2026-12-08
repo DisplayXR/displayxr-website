@@ -7,6 +7,26 @@
     "date": "2026-12-08",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.43.0",
     "prerelease": false,
+    "featureLines": [
+      "**An in-app model browser on every platform.** Android, Windows, macOS and Linux now open a built-in browser of the bundled sample models (and, on desktop, your recent files and folders), built on displayxr-common's shared browser.",
+      "**See the thumbnails in 3D.** A \"2D | 3D\" switch in the browser's top bar shows each tile as a stereo pair on a 3D display. The choice is remembered across launches; a fresh install starts in 2D.",
+      "Animated models are marked with a small round play badge, and each thumbnail sits on a backdrop tinted to that model's own colour, the same wall the viewer draws behind it.",
+      "In-app model browser on Android with the bundled samples, on displayxr-common's shared `displayxr::browser` (#212)",
+      "In-app model browser on Windows, macOS and Linux: Samples, Recent and your own folders, plus \"Other files...\" for the native file dialog; under a workspace controller the workspace's file dialog is still used (#216)",
+      "Round play badge on animated models (#212)",
+      "Thumbnails rendered on each model's own tinted backdrop (#212)",
+      "Stereo view-pair thumbnails and the \"2D | 3D\" grid switch, remembered across launches, default 2D (#217)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-leia-plugin@v2.31.2",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.31.2",
+    "title": "v2.31.2",
+    "date": "2026-12-08",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.2",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -375,22 +395,6 @@
     "prerelease": false,
     "featureLines": [
       "**DXR Dashboard 0.5.2 on Android** (`DisplayXR-Installer-0.5.2.apk`): Home now follows the app in front when the runtime reports which session is focused, and the Components list shows clearer states (an up-to-date browser is no longer s…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.29.0",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.29.0",
-    "title": "v2.29.0",
-    "date": "2026-12-04",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.29.0",
-    "prerelease": false,
-    "featureLines": [
-      "Android stereo camera batch: the rear camera pair now streams from the sensors' binned whole-field mode at a lower default rate that leaves headroom for head tracking, the viewfinder starts showing pairs immediately instead of waiting fo…",
-      "Android: the rear stereo pair streams from the sensors' binned whole-field mode; JPEG stills are still read from the full sensor array. The previous behaviour stays available through a debug property. (#613)",
-      "Android: the rear pair's default stream rate is chosen for the whole device, so it no longer starves the head-tracking camera; a debug property still forces any rate. (#613)",
-      "Android: a stereo camera start publishes its pairs to the app right away while the lens-phase lock measures and restarts behind them (kill switch: `debug.dxr.leia.scam_early_preview=0`). (#618)"
     ],
     "looksMechanical": false
   },

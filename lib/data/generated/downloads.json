@@ -91,18 +91,18 @@
     {
       "id": "leia_plugin",
       "repo": "displayxr-leia-plugin",
-      "version": "2.31.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.1",
+      "version": "2.31.2",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.2",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaSRSetup-2.31.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.1/DisplayXRLeiaSRSetup-2.31.1.exe",
-          "size": 1009488
+          "file": "DisplayXRLeiaSRSetup-2.31.2.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.2/DisplayXRLeiaSRSetup-2.31.2.exe",
+          "size": 881243
         },
         "Linux": {
-          "file": "displayxr-leia-sr_2.31.1_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.1/displayxr-leia-sr_2.31.1_amd64.deb",
-          "size": 559770
+          "file": "displayxr-leia-sr_2.31.2_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.2/displayxr-leia-sr_2.31.2_amd64.deb",
+          "size": 559768
         }
       }
     },
@@ -197,7 +197,7 @@
         "Windows": {
           "file": "DisplayXRModelViewerSetup-0.43.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.43.0/DisplayXRModelViewerSetup-0.43.0.exe",
-          "size": 12954016
+          "size": 13071776
         },
         "macOS": {
           "file": "DisplayXRModelViewer-0.43.0.pkg",
