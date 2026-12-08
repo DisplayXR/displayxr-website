@@ -15,14 +15,10 @@ import {
   type MadeCard,
 } from "@/lib/data/create";
 
-// UNLINKED until David reviews (2026-12-07): no nav entry, not in the sitemap,
-// and noindex. When it goes live: drop `robots` below, add "/create" to
-// app/sitemap.ts, and point /browser's "Build for it" here.
 export const metadata: Metadata = {
   title: "Make 3D by asking",
   description:
     "Tell an AI assistant what you want. It builds a web page, and the DisplayXR Browser shows it in 3D on a spatial display. Everywhere else the page shows in 2D.",
-  robots: { index: false, follow: false },
   ...socialMeta(
     "Make 3D by asking",
     "Tell an AI assistant what you want. It builds a web page, and the DisplayXR Browser shows it in 3D on a spatial display.",
