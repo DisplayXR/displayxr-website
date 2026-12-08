@@ -13,8 +13,8 @@
 //   paid credits. Starter prompts must work without one, and each was run
 //   through the connector's checker before it was printed here.
 // - The checker's pass is a simulated 3D browser, not a real display.
-// - Unverified facts (which ChatGPT plans see directory connectors, which have
-//   Sites) stay in [brackets] for David to confirm. Don't state them.
+// - Unverified facts stay out, or in [brackets] for David to confirm. The ChatGPT
+//   plan and Sites facts in the FAQ were checked on OpenAI's pages 2026-12-07.
 // - No performance numbers, no "verified", no Leia branding.
 import { APPS } from "@/lib/data/apps";
 import { WEB_SAMPLES_URL, GALLERY_URL } from "@/lib/constants";
@@ -142,11 +142,19 @@ export const CREATE_FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Is it free?",
-    a: "The DisplayXR connector is free and needs no sign-in. Your AI assistant's own plan applies. [Which ChatGPT plans can add connectors from the directory: to confirm.]",
+    // ChatGPT facts checked on OpenAI's own pages by dxr-web-connectors, 2026-12-07:
+    // help.openai.com/en/articles/20001256 (directory on all plans), chatgpt.com/features/plugins
+    // (some plugins need a paid plan; Enterprise/Edu off until an admin enables). Region: the
+    // launch post's country exclusions are not confirmed current, so name no countries.
+    a: "The DisplayXR connector is free and needs no sign-in. ChatGPT's plugin directory is open on every ChatGPT plan; work and school accounts may need an admin to turn plugins on, and availability can vary by region. Your assistant's own plan and limits apply.",
   },
   {
     q: "Where does my page live?",
-    a: "Your assistant can publish it for you [in ChatGPT, with Sites; which plans include it: to confirm], or you can host the files like any web page. A published page is public: anyone with the link can open it.",
+    // Sites: help.openai.com/en/articles/20001339 ("not available on Free or Go"; Edu not
+    // confirmed, so not named) and learn.chatgpt.com/docs/sites/usage-and-cost (free until
+    // 2027-02-01, then charges planned above a monthly allowance). Re-check after that date.
+    // Claude publishing for non-developers is untested, so it is not claimed.
+    a: "On ChatGPT Plus, Pro, Business or Enterprise, your assistant can publish it for you with ChatGPT Sites, at a public link. Sites hosting is free until February 1, 2027; after that OpenAI plans to charge above a monthly allowance. Otherwise, host the files like any web page. A published page is public: anyone with the link can open it.",
   },
   {
     q: "The checker passed. Will it look right on my display?",
