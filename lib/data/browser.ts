@@ -99,18 +99,6 @@ export const PILLARS: Pillar[] = [
 
 const sample = (p: string) => `${WEB_SAMPLES_URL}samples/${p}/`;
 
-// Tier 3 of "Examples": the SDK samples, grouped by what they teach.
-// `anchor` = the section on the samples index (displayxr-web#123), which is
-// also the DisplayXR Browser's startup page: the two tell the same story.
-export const BUILDING_BLOCKS: { group: string; anchor: string; items: { name: string; href: string }[] }[] = [
-  { group: "Start here", anchor: "start", items: [{ name: "hello-cube", href: sample("hello-cube") }, { name: "windows", href: sample("windows") }] },
-  { group: "Media", anchor: "media", items: [{ name: "player", href: sample("player") }, { name: "wall-3d", href: sample("wall-3d") }, { name: "demo-gallery", href: sample("demo-gallery") }] },
-  { group: "3D content", anchor: "content", items: [{ name: "model", href: sample("model") }, { name: "glTF from a store CDN", href: sample("shopify") }, { name: "splat", href: sample("splat") }] },
-  { group: "Scenes and cameras", anchor: "scenes", items: [{ name: "camera-rig", href: sample("camera-rig") }, { name: "display-modes", href: sample("display-modes") }] },
-  { group: "Communication", anchor: "calls", items: [{ name: "call", href: sample("call") }, { name: "call-embed", href: sample("call-embed") }] },
-  { group: "Page composition", anchor: "composition", items: [{ name: "composition", href: sample("composition") }] },
-];
-
 // The developer layer: real snippets only (catalog §2, APIs per the 1.29.0
 // .d.ts files). Each renders as a normal 2D page outside the DisplayXR Browser.
 export const CODE_TABS: { id: string; label: string; code: string; sample: string }[] = [
