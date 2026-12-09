@@ -7,6 +7,22 @@
     "date": "2026-12-09",
     "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.4.0",
     "prerelease": false,
+    "featureLines": [
+      "**The provider now checks that the NeurD runtime is Leia-signed before loading it.** It verifies the exact file it is about to load, before any of its code runs. On Windows that means an Authenticode signature from Leia, Inc. On Linux it…",
+      "NeurD signature verification on Linux and Windows, with a new `SignatureCheck` setting: `auto` (default), `enforce`, or `audit` (verify, warn, load anyway; for development). No setting skips verification, and every load logs the outcome.…",
+      "On Linux, the first signed NeurD release is 0.5.2. Under `auto`, an unsigned NeurD that reports 0.5.2 or later is refused, as is an unsigned copy whose version can't be trusted (for example, one found through `NeurDPath` or `LD_LIBRARY_P…",
+      "`SIGNATURES.sig` may hold 1 to 8 Ed25519 signatures. The check passes when any one is made by a trusted key, so Leia can rotate its signing key without breaking installs (#39)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.75.2",
+    "repo": "displayxr-runtime",
+    "tag": "v2.75.2",
+    "title": "v2.75.2",
+    "date": "2026-12-09",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.2",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -293,19 +309,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.74.3",
-    "repo": "displayxr-runtime",
-    "tag": "v2.74.3",
-    "title": "DisplayXR Runtime v2.74.3",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.3",
-    "prerelease": false,
-    "featureLines": [
-      "The Android client wake library (`DisplayXrRuntime.wake`) now also wakes the runtime when its OpenXR broker provider is unreachable after a reboot, not only when the runtime is stopped. On devices where the OEM blocks a cold provider sta…"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.74.4",
