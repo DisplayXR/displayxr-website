@@ -1,5 +1,21 @@
 [
   {
+    "id": "displayxr-demo-modelviewer@v0.44.0",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.44.0",
+    "title": "v0.44.0",
+    "date": "2026-12-09",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.44.0",
+    "prerelease": false,
+    "featureLines": [
+      "**New 2D/3D keys.** Switch modes with **Ctrl+Shift+3** (toggle), **Ctrl+Shift+2** (2D) and **Ctrl+Shift+1** (3D), the same keys used across DisplayXR, on Windows, macOS (Control, not Command) and Linux. The old bare V / 0 / 1 keys no lon…",
+      "**Smoother switch into 2D.** Going from 3D to 2D now glides the view gently back to the centre position before the picture goes flat, instead of jumping from wherever your head was. Switching back to 3D eases the depth in. On Android the…",
+      "2D/3D switching uses the DisplayXR-wide Ctrl+Shift+3 / 2 / 1 keys on every platform; help text and README updated (#219)",
+      "The 2D/3D transition eases both eye separation and head parallax, so 2D lands on the rest pose; also fixes the mode-switch timing so the 2D request fires only after the ease completes (#220)"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-installer@v2.9.55",
     "repo": "displayxr-installer",
     "tag": "v2.9.55",
@@ -250,19 +266,6 @@
     "title": "v1.27.1",
     "date": "2026-12-06",
     "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/tag/v1.27.1",
-    "prerelease": false,
-    "featureLines": [
-      "**Android: the demo connects to the runtime right after a reboot.** On the NP02J and the Lume Phone, the OEM blocks a cold start of the DisplayXR runtime, so a demo launched soon after a reboot could not reach the runtime's OpenXR broker…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.41.1",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.41.1",
-    "title": "v0.41.1",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.41.1",
     "prerelease": false,
     "featureLines": [
       "**Android: the demo connects to the runtime right after a reboot.** On the NP02J and the Lume Phone, the OEM blocks a cold start of the DisplayXR runtime, so a demo launched soon after a reboot could not reach the runtime's OpenXR broker…"
@@ -980,7 +983,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.54",
+    "title": "Android tablet bundle (latest) — v2.9.55",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,
