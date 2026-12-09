@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.14.2",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.2",
+    "title": "DisplayXR Browser v1.14.2",
+    "date": "2026-12-09",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.44.0",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.44.0",
@@ -511,17 +522,6 @@
       "Loader: read SOG version 3 bundles (exponential-map quaternions, the new opacity curve and 24-bit `shN` labels); the camera is looked up at `extras.displayxr.camera` first, then at the v2 top-level `camera` (#175)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.13.1",
-    "repo": "displayxr-browser",
-    "tag": "v1.13.1",
-    "title": "DisplayXR Browser v1.13.1",
-    "date": "2026-12-02",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-demo-earthview@v0.12.1",
