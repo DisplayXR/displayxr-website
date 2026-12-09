@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-installer@v2.9.55",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.55",
+    "title": "DisplayXR v2.9.55",
+    "date": "2026-12-09",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.55",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-conversion@v0.4.0",
     "repo": "displayxr-leia-conversion",
     "tag": "v0.4.0",
@@ -19,12 +30,14 @@
     "id": "displayxr-runtime@v2.75.2",
     "repo": "displayxr-runtime",
     "tag": "v2.75.2",
-    "title": "v2.75.2",
+    "title": "DisplayXR Runtime v2.75.2",
     "date": "2026-12-09",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.2",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "Android: a demo started while the device is locked now launches. When an app is opened as the lock screen is being dismissed, Android takes its window away and gives it a new one a moment later; session creation used to treat the first l…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-modelviewer@v0.43.0",
@@ -287,17 +300,6 @@
       "Windows only, experimental and opt-in: two alternative depth rules behind `DXR_MODELVIEWER_SHIFT_ANGLE_PCT` and `DXR_MODELVIEWER_SHIFT_RADIAL` (both off by default) (#210)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.52",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.52",
-    "title": "DisplayXR v2.9.52",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.52",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-installer@v2.9.53",
