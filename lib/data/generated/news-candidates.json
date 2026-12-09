@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-leia-conversion@v0.4.0",
+    "repo": "displayxr-leia-conversion",
+    "tag": "v0.4.0",
+    "title": "v0.4.0",
+    "date": "2026-12-09",
+    "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.4.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.43.0",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.43.0",
@@ -732,25 +743,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-leia-conversion@v0.1.0",
-    "repo": "displayxr-leia-conversion",
-    "tag": "v0.1.0",
-    "title": "v0.1.0",
-    "date": "2026-11-23",
-    "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.1.0",
-    "prerelease": false,
-    "featureLines": [
-      "First release of the Leia 2D-to-3D conversion provider for DisplayXR, as its own component. It installs the provider only. Current Leia SR plug-in releases still carry the same provider; a coming plug-in release drops it, and this packag…",
-      "**Windows:** `DisplayXRLeiaConversionSetup-0.1.0.exe` (NSIS installer).",
-      "**Linux:** `displayxr-leia-conversion_0.1.0_amd64.deb`.",
-      "**Prerequisite, not included:** the vendor's conversion runtime is a separate install. Without it the provider loads and reports itself as unavailable.",
-      "**Linux:** install this package together with a Leia SR plug-in release that no longer carries the provider. That plug-in release is not out yet, so on a box with the current `displayxr-leia-sr` this `.deb` is refused on its own. See [do…",
-      "The Windows installer is code-signed. The Linux package is not signed.",
-      "**Full Changelog**: https://github.com/DisplayXR/displayxr-leia-conversion/commits/v0.1.0"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-unreal@v0.12.1",
