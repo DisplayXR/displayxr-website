@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-installer@v2.9.57",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.57",
+    "title": "DisplayXR v2.9.57",
+    "date": "2026-12-10",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.57",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.31.3",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.31.3",
@@ -38,12 +49,14 @@
     "id": "displayxr-runtime@v2.75.3",
     "repo": "displayxr-runtime",
     "tag": "v2.75.3",
-    "title": "v2.75.3",
+    "title": "DisplayXR Runtime v2.75.3",
     "date": "2026-12-10",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.3",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "Patch release whose main purpose is re-embedding the Leia display-processor plug-in **v2.31.3** in the Leia Android runtime APK (`DisplayXR-Runtime-Leia-*.apk`). Also includes an IPC fix for weave-idle clients, a camera-rig gain fix in t…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-shell-releases@v2.5.1",
@@ -159,17 +172,6 @@
       "Stereo view-pair thumbnails and the \"2D | 3D\" grid switch, remembered across launches, default 2D (#217)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.54",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.54",
-    "title": "DisplayXR v2.9.54",
-    "date": "2026-12-08",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.54",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-leia-plugin@v2.31.2",
