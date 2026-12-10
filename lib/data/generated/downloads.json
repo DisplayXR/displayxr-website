@@ -308,23 +308,23 @@
       "id": "shell",
       "repo": "displayxr-shell-releases",
       "repoUrl": "https://github.com/DisplayXR/displayxr-shell-releases",
-      "version": "2.5.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-shell-releases/releases/tag/v2.5.0",
+      "version": "2.5.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-shell-releases/releases/tag/v2.5.1",
       "files": {
         "Windows": {
-          "file": "DisplayXRShellSetup-2.5.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.0/DisplayXRShellSetup-2.5.0.exe",
-          "size": 19666552
+          "file": "DisplayXRShellSetup-2.5.1.exe",
+          "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.1/DisplayXRShellSetup-2.5.1.exe",
+          "size": 21093774
         },
         "macOS": {
-          "file": "DisplayXRShell-2.5.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.0/DisplayXRShell-2.5.0.pkg",
-          "size": 344662
+          "file": "DisplayXRShell-2.5.1.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.1/DisplayXRShell-2.5.1.pkg",
+          "size": 375575
         },
         "Linux": {
-          "file": "displayxr-shell_2.5.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.0/displayxr-shell_2.5.0_amd64.deb",
-          "size": 722650
+          "file": "displayxr-shell_2.5.1_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.1/displayxr-shell_2.5.1_amd64.deb",
+          "size": 722638
         }
       }
     },
