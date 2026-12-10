@@ -1,5 +1,30 @@
 [
   {
+    "id": "displayxr-installer@v2.9.56",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.56",
+    "title": "DisplayXR v2.9.56",
+    "date": "2026-12-10",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.56",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-unity@v2.40.0",
+    "repo": "displayxr-unity",
+    "tag": "v2.40.0",
+    "title": "DisplayXR v2.40.0",
+    "date": "2026-12-10",
+    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.40.0",
+    "prerelease": false,
+    "featureLines": [
+      "**Gizmos: keep the rig frustum visible when the rig is not selected.** New menu toggle **DisplayXR > Gizmos > Always Show Rig Gizmos** (editor preference, off by default): in Edit Mode every `DisplayXRCamera` / `DisplayXRDisplay` draws i…",
+      "**Camera-centric rig: depth can stay constant as the convergence distance changes (#496).** New `DisplayXRCamera.scaleDepthWithConvergence` (\"Scale Depth With Convergence\" in the inspector). The camera rig's depth gain is `metersToVirtua…"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-browser@v1.14.2",
     "repo": "displayxr-browser",
     "tag": "v1.14.2",
@@ -317,17 +342,6 @@
       "Windows only, experimental and opt-in: two alternative depth rules behind `DXR_MODELVIEWER_SHIFT_ANGLE_PCT` and `DXR_MODELVIEWER_SHIFT_RADIAL` (both off by default) (#210)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.53",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.53",
-    "title": "DisplayXR v2.9.53",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.53",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-runtime@v2.74.4",
@@ -776,20 +790,6 @@
     "prerelease": false,
     "featureLines": [
       "**Editor Game view: the on-screen calibration marker is drawn on every Windows editor path (#485).** The measurement of where the docked Game view image sits on screen (#459) drew its marker in the D3D12 native mirror blit only, so only …"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-unity@v2.38.0",
-    "repo": "displayxr-unity",
-    "tag": "v2.38.0",
-    "title": "DisplayXR v2.38.0",
-    "date": "2026-11-20",
-    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.38.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Native log diagnostics for the editor Game-view mirror (#459, #480, #483).** The native log now says which mirror blit is used for the active graphics API and why one is not offered, why the blit did not draw on a given frame, which co…",
-      "**Editor Game view: a D3D11 native mirror blit (#483).** The docked Game view on URP + D3D11 now shows the woven image through a native blit on D3D11, as it already did on D3D12. It draws no calibration marker, so the image position on D…"
     ],
     "looksMechanical": false
   },
