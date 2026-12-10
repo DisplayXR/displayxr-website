@@ -22,6 +22,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-installer@v2.9.58",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.58",
+    "title": "DisplayXR v2.9.58",
+    "date": "2026-12-10",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.58",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.31.3",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.31.3",
@@ -77,12 +88,15 @@
     "id": "displayxr-runtime@v2.75.4",
     "repo": "displayxr-runtime",
     "tag": "v2.75.4",
-    "title": "v2.75.4",
+    "title": "DisplayXR Runtime v2.75.4",
     "date": "2026-12-10",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.4",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "The Leia Android runtime APK now embeds the Leia SR plug-in **v2.31.4** (byte-identical to the plug-in's released Android build), so the next installer bundle's Android check passes against the pinned plug-in. This release also adds a ne…",
+      "dxr-get: `probe` detect rule, recognise a display with the vendor's signed probe (#2990)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-shell-releases@v2.5.1",
@@ -138,17 +152,6 @@
       "The 2D/3D transition eases both eye separation and head parallax, so 2D lands on the rest pose; also fixes the mode-switch timing so the 2D request fires only after the ease completes (#220)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.55",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.55",
-    "title": "DisplayXR v2.9.55",
-    "date": "2026-12-09",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.55",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-leia-conversion@v0.4.0",

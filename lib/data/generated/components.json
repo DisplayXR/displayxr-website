@@ -142,30 +142,30 @@
   {
     "id": "installer",
     "name": "All-in-one Installer",
-    "version": "v2.9.56",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.56",
+    "version": "v2.9.58",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.58",
     "releaseDate": "2026-12-10",
     "platforms": "Windows · macOS · Linux · Android",
     "downloads": [
       {
         "platform": "Windows",
-        "file": "DisplayXRBundle-2.9.56.exe",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.56/DisplayXRBundle-2.9.56.exe"
+        "file": "DisplayXRBundle-2.9.58.exe",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.58/DisplayXRBundle-2.9.58.exe"
       },
       {
         "platform": "macOS",
-        "file": "DisplayXRBundle-2.9.56.pkg",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.56/DisplayXRBundle-2.9.56.pkg"
+        "file": "DisplayXRBundle-2.9.58.pkg",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.58/DisplayXRBundle-2.9.58.pkg"
       },
       {
         "platform": "Linux",
-        "file": "DisplayXRBundle-2.9.56-linux-amd64.tar.gz",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.56/DisplayXRBundle-2.9.56-linux-amd64.tar.gz"
+        "file": "DisplayXRBundle-2.9.58-linux-amd64.tar.gz",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.58/DisplayXRBundle-2.9.58-linux-amd64.tar.gz"
       },
       {
         "platform": "Android",
         "file": "DisplayXR-Installer-0.6.0.apk",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.56/DisplayXR-Installer-0.6.0.apk"
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.58/DisplayXR-Installer-0.6.0.apk"
       }
     ],
     "repoUrl": "https://github.com/DisplayXR/displayxr-installer"
