@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.14.3",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.3",
+    "title": "DisplayXR Browser v1.14.3",
+    "date": "2026-12-10",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.3",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-installer@v2.9.56",
     "repo": "displayxr-installer",
     "tag": "v2.9.56",
@@ -403,26 +414,6 @@
       "The screen plane follows the turn by default on Windows, macOS and Linux; set `DXR_MODELVIEWER_SHIFT_ANGLE=off` to restore the previous behaviour on desktop (#211)",
       "Android: the depth split holds at every angle, one third in front of the screen (#209)",
       "Windows only, experimental and opt-in: two alternative depth rules behind `DXR_MODELVIEWER_SHIFT_ANGLE_PCT` and `DXR_MODELVIEWER_SHIFT_RADIAL` (both off by default) (#210)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.13.2",
-    "repo": "displayxr-browser",
-    "tag": "v1.13.2",
-    "title": "DisplayXR Browser v1.13.2",
-    "date": "2026-12-05",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.2",
-    "prerelease": false,
-    "featureLines": [
-      "**Automatic 3D (v0.9.5)** — fixes from the first tester pass:",
-      "Turning 3D back on for a site no longer reloads the tab when the 3D content sits in an embedded frame (example galleries, embedded viewers).",
-      "The background no longer snaps into depth at the end of the 2D-to-3D transition; it moves back together with the subject.",
-      "In chase-view scenes (driving games), depth is no longer exaggerated: the focus is held near the subject instead of drifting to the far scenery.",
-      "After a graphics device loss, a 3D tile no longer stays black until the browser is force-stopped.",
-      "Windows installer: it closes only the DisplayXR Browser (asking first), not other Chromium-based browsers, and refreshes the icon cache.",
-      "Chromium 158.0.8127.18.",
-      "Auto-published from displayxr-browser-pvt @ 0c2e9ed8cc9aa9af83d87b2a4490a2f644d0d051."
     ],
     "looksMechanical": false
   },
