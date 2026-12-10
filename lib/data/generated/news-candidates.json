@@ -74,6 +74,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-runtime@v2.75.4",
+    "repo": "displayxr-runtime",
+    "tag": "v2.75.4",
+    "title": "v2.75.4",
+    "date": "2026-12-10",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.4",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-shell-releases@v2.5.1",
     "repo": "displayxr-shell-releases",
     "tag": "v2.5.1",
@@ -276,20 +287,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.75.0",
-    "repo": "displayxr-runtime",
-    "tag": "v2.75.0",
-    "title": "DisplayXR Runtime v2.75.0",
-    "date": "2026-12-07",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.0",
-    "prerelease": false,
-    "featureLines": [
-      "feat(net_input): NAV message drives the rig role from an external pose source (#2971)",
-      "feat(versions): pin DXR Camera (camera_app v0.1.0), Android only (#2969)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.0",
