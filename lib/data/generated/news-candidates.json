@@ -42,8 +42,12 @@
     "date": "2026-12-10",
     "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.4",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "The DisplayXR installer and catalog now recognise a Leia SR panel by its display controller on USB, not only by its EDID, so a panel whose EDID is not yet in the table (prototypes, reworks) gets the Leia plug-in and its prerequisites on …",
+      "`displayxr-detect.json` gains two high-confidence `usb` detect rules for the SR display FPC (`04D8:EB50` and `354B:0100`-`01FF`), the same test SR Service uses to recognise an SR display (#678)",
+      "Recognise the Acer + BOE 27\" and Odyssey G8 32\" 6K prototype reworks by EDID (ACR `0x7204`/`0x123C`; Samsung `0x2D4C`/`0x7C5F` and `0x7C5C`, one per input), in both the catalog's detect rules and the plug-in's panel table (#678)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-mcp@v0.6.1",
