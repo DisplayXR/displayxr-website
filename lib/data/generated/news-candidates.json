@@ -35,6 +35,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-leia-plugin@v2.31.4",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.31.4",
+    "title": "v2.31.4",
+    "date": "2026-12-10",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.4",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-mcp@v0.6.1",
     "repo": "displayxr-mcp",
     "tag": "v0.6.1",
@@ -444,17 +455,6 @@
       "2D/3D keys: Ctrl+Shift+3 toggles, Ctrl+Shift+2 / Ctrl+Shift+1 go to 2D / 3D; bare V shows a hint for one release (#305)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.31.0",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.31.0",
-    "title": "v2.31.0",
-    "date": "2026-12-05",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.0",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-conversion-open@model-builder-v1.2.0",
@@ -972,7 +972,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.56",
+    "title": "Android tablet bundle (latest) — v2.9.57",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,

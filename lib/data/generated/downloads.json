@@ -6,7 +6,7 @@
       "Windows": {
         "file": "DisplayXRBundle-2.9.57.exe",
         "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.57/DisplayXRBundle-2.9.57.exe",
-        "size": 152285746
+        "size": 152296328
       },
       "macOS": {
         "file": "DisplayXRBundle-2.9.57.pkg",
@@ -91,23 +91,23 @@
     {
       "id": "leia_plugin",
       "repo": "displayxr-leia-plugin",
-      "version": "2.31.3",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.3",
+      "version": "2.31.4",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.4",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaSRSetup-2.31.3.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.3/DisplayXRLeiaSRSetup-2.31.3.exe",
-          "size": 1009424
+          "file": "DisplayXRLeiaSRSetup-2.31.4.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.4/DisplayXRLeiaSRSetup-2.31.4.exe",
+          "size": 881244
         },
         "macOS": {
-          "file": "DisplayXRLeiaSRPlugin-2.31.3.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.3/DisplayXRLeiaSRPlugin-2.31.3.pkg",
-          "size": 213683
+          "file": "DisplayXRLeiaSRPlugin-2.31.4.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.4/DisplayXRLeiaSRPlugin-2.31.4.pkg",
+          "size": 213687
         },
         "Linux": {
-          "file": "displayxr-leia-sr_2.31.3_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.3/displayxr-leia-sr_2.31.3_amd64.deb",
-          "size": 559764
+          "file": "displayxr-leia-sr_2.31.4_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.4/displayxr-leia-sr_2.31.4_amd64.deb",
+          "size": 559780
         }
       }
     },
