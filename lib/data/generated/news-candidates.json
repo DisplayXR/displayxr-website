@@ -18,8 +18,10 @@
     "date": "2026-12-10",
     "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.3",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "macOS: the release now carries `DisplayXRLeiaSRPlugin-<version>.pkg`, an Apple-silicon installer for the Leia SR plug-in (`DisplayXR-LeiaSR.dylib` + its display-processor manifest), Developer ID signed, notarized and stapled. It is built…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-mcp@v0.6.1",
@@ -28,6 +30,17 @@
     "title": "v0.6.1",
     "date": "2026-12-10",
     "url": "https://github.com/DisplayXR/displayxr-mcp/releases/tag/v0.6.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-runtime@v2.75.3",
+    "repo": "displayxr-runtime",
+    "tag": "v2.75.3",
+    "title": "v2.75.3",
+    "date": "2026-12-10",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.3",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -373,20 +386,6 @@
       "The screen plane follows the turn by default on Windows, macOS and Linux; set `DXR_MODELVIEWER_SHIFT_ANGLE=off` to restore the previous behaviour on desktop (#211)",
       "Android: the depth split holds at every angle, one third in front of the screen (#209)",
       "Windows only, experimental and opt-in: two alternative depth rules behind `DXR_MODELVIEWER_SHIFT_ANGLE_PCT` and `DXR_MODELVIEWER_SHIFT_RADIAL` (both off by default) (#210)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.74.4",
-    "repo": "displayxr-runtime",
-    "tag": "v2.74.4",
-    "title": "DisplayXR Runtime v2.74.4",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.74.4",
-    "prerelease": false,
-    "featureLines": [
-      "A browser window, or any other client that presents its own woven output, now keeps its view framing after it stops weaving: once the 5 s idle release kicks in it stays framed for the nominal viewer instead of falling back to the device …",
-      "Linux conversion GPU lane (#2955)"
     ],
     "looksMechanical": false
   },
