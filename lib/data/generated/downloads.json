@@ -145,18 +145,18 @@
     {
       "id": "mcp_tools",
       "repo": "displayxr-mcp",
-      "version": "0.6.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-mcp/releases/tag/v0.6.0",
+      "version": "0.6.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-mcp/releases/tag/v0.6.1",
       "files": {
         "Windows": {
-          "file": "DisplayXRMCPSetup-0.6.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-mcp/releases/download/v0.6.0/DisplayXRMCPSetup-0.6.0.exe",
-          "size": 585248
+          "file": "DisplayXRMCPSetup-0.6.1.exe",
+          "url": "https://github.com/DisplayXR/displayxr-mcp/releases/download/v0.6.1/DisplayXRMCPSetup-0.6.1.exe",
+          "size": 463326
         },
         "macOS": {
-          "file": "DisplayXRMCP-0.6.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-mcp/releases/download/v0.6.0/DisplayXRMCP-0.6.0.pkg",
-          "size": 88781
+          "file": "DisplayXRMCP-0.6.1.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-mcp/releases/download/v0.6.1/DisplayXRMCP-0.6.1.pkg",
+          "size": 108516
         }
       }
     },
