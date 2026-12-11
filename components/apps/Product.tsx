@@ -41,9 +41,14 @@ export function StatusChip({ status }: { status: AppStatus }) {
  * Page-level Open Graph / Twitter blocks. Next replaces (not merges) the
  * layout's `openGraph`, so the site image is restated here.
  */
-export function socialMeta(title: string, description: string, path: string) {
-  const og = "https://displayxr.org/og-image.jpeg";
-  const images = [{ url: og, width: 1200, height: 630, alt: "DisplayXR — OpenXR for Spatial Displays" }];
+export function socialMeta(
+  title: string,
+  description: string,
+  path: string,
+  image?: { path: string; alt: string },
+) {
+  const og = `https://displayxr.org${image?.path ?? "/og-image.jpeg"}`;
+  const images = [{ url: og, width: 1200, height: 630, alt: image?.alt ?? "DisplayXR — OpenXR for Spatial Displays" }];
   return {
     openGraph: { title, description, url: `https://displayxr.org${path}`, siteName: "DisplayXR", type: "website" as const, images },
     twitter: { card: "summary_large_image" as const, title, description, images: [og] },

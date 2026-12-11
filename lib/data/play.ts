@@ -430,7 +430,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "AMD, Intel or NVIDIA?",
-        a: "The layer is standard Vulkan and runs wherever DXVK and vkd3d-proton run. The preview was measured on an Intel integrated GPU; a handheld-class AMD box is the December target; NVIDIA on Linux is untested.",
+        a: "The layer is standard Vulkan, so it should run wherever DXVK and vkd3d-proton run. Each release's notes say which GPUs it was tested on.",
       },
       {
         q: "Do your versions of DXVK and vkd3d-proton track upstream?",

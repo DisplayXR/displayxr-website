@@ -21,6 +21,7 @@ import {
   VENDOR_GUIDE,
 } from "@/lib/data/play";
 import { DISCUSSIONS_URL, DOWNLOAD_HREF } from "@/lib/constants";
+import { socialMeta } from "@/components/apps/Product";
 import { play } from "@/lib/data/generated";
 import type { ReactNode } from "react";
 
@@ -30,10 +31,18 @@ import type { ReactNode } from "react";
 const android = play.android;
 const gameAsset = (slug?: string) => (slug ? android.games.find((g) => g.slug === slug) : undefined);
 
+const DESCRIPTION =
+  "Existing games rendered from two eyes on spatial displays. Steam on Linux, Windows and Android, through the DisplayXR runtime. Real stereo, single-player titles, you keep your game.";
+
 export const metadata: Metadata = {
   title: "DisplayXR Play",
-  description:
-    "Existing games rendered from two eyes on spatial displays. Steam on Linux, Windows and Android, through the DisplayXR runtime. Real stereo, single-player titles, you keep your game.",
+  description: DESCRIPTION,
+  // The card is an original illustration, never a game capture: a social card
+  // travels without the page's context, so no publisher's art goes on it.
+  ...socialMeta("DisplayXR Play", DESCRIPTION, "/play", {
+    path: "/art/play/og.jpg",
+    alt: "DisplayXR Play: an adventure scene on a desktop spatial display, with leaves and fireflies coming out of the screen",
+  }),
 };
 
 // A product page in the Browser page's mold: full-bleed bands, big type, one
@@ -567,6 +576,10 @@ export default function PlayPage() {
         <p className="mt-10 text-sm text-text-secondary">
           Game names appear here only to say which game a release supports. A question that is not
           here goes to Discussions.
+        </p>
+        <p className="mt-3 text-sm text-text-secondary">
+          Game, store and engine names are trademarks of their owners. DisplayXR Play is not
+          affiliated with or endorsed by any game publisher, store or engine maker.
         </p>
       </Band>
     </div>

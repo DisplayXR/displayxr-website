@@ -92,6 +92,12 @@ export default function DownloadPage() {
         </details>
       </section>
 
+      {/* Games: Play ships its own installers per platform, not in this bundle */}
+      <p className="mt-10 text-sm text-text-secondary">
+        Want existing games in 3D?{" "}
+        <a href="/play" className={link}>DisplayXR Play</a> installs on top of DisplayXR and has its own downloads.
+      </p>
+
       {/* Building apps? */}
       <section id="developers" aria-labelledby="dev-h" className="mt-10 rounded-2xl border border-border bg-surface p-6 md:p-8">
         <h2 id="dev-h" className="mb-1 text-2xl font-semibold text-text-primary">Building apps?</h2>
