@@ -7,8 +7,12 @@
     "date": "2026-12-10",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.3",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "On macOS, the browser now behaves like it does on the other platforms: the 3D keyboard shortcuts work, automatic 3D stays on, and windows showing 3D can be moved smoothly.",
+      "macOS: the Ctrl+Shift+3 / 2 / 1 / 4 shortcuts now work.",
+      "macOS: a window showing 3D can be dragged without the 3D picture stuttering. Hold Option while dragging for the normal macOS drag."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-installer@v2.9.56",
