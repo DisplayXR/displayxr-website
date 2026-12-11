@@ -1,5 +1,27 @@
 [
   {
+    "id": "displayxr-browser@v1.14.4",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.4",
+    "title": "DisplayXR Browser v1.14.4",
+    "date": "2026-12-11",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.4",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-leia-plugin@probe-v1.0.0",
+    "repo": "displayxr-leia-plugin",
+    "tag": "probe-v1.0.0",
+    "title": "Leia display probe 1.0.0 (mirror)",
+    "date": "2026-12-11",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/probe-v1.0.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.14.3",
     "repo": "displayxr-browser",
     "tag": "v1.14.3",
@@ -292,37 +314,6 @@
       "`DXR_LEIA_LIFT_STAGE_LOG=<n>`: per-stage lift timing every n converts (#31)",
       "Linux: NeurD Vulkan interop (`VK_OPAQUE_FD`) on the runtime's GPU lane, with per-buffer import caching (#32)",
       "Linux: new `TimingLog` and `LogFile` settings (the latter replaces `DXR_LEIA_CONV_LOG`), read through the host settings store (#32)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.31.1",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.31.1",
-    "title": "v2.31.1",
-    "date": "2026-12-07",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-browser@v1.14.0",
-    "repo": "displayxr-browser",
-    "tag": "v1.14.0",
-    "title": "DisplayXR Browser v1.14.0",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Convert video to 3D, one switch per tab**",
-      "**Ctrl+Shift+4** (and \"Convert video to 3D\" in the three-dot menu) converts the page's main video the same way the right-click \"Convert to 3D\" does. You get the same chip on the video: 3D, Explore, Exit.",
-      "The shortcut, the menu item, right-click and the chip's Exit all act on one state: convert with one, turn it off with another.",
-      "The chip shows \"Starting 3D…\" until the picture is in 3D, instead of hiding after a couple of seconds.",
-      "The conversion follows the player when a site swaps its video (a pre-roll, then the programme). On players the page cannot reach, the browser converts the player surface instead.",
-      "Leaving Explore (Resume or Exit) no longer shows a side-by-side frame.",
-      "**3D in this window**",
-      "**Ctrl+Shift+3** switches the whole window between 3D and 2D. **Ctrl+Shift+2** goes to 2D, **Ctrl+Shift+1** back to 3D. The per-site 3D switch is on the 3D pill and in the three-dot menu (\"3D view on this site\")."
     ],
     "looksMechanical": false
   },

@@ -33,27 +33,27 @@
   },
   "runtimeVersion": "2.75.4",
   "browser": {
-    "version": "1.14.3",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.3",
+    "version": "1.14.4",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.4",
     "files": {
       "Windows": {
-        "file": "DisplayXR-Browser-Setup-1.14.3.exe",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.3/DisplayXR-Browser-Setup-1.14.3.exe",
-        "size": 222681832
+        "file": "DisplayXR-Browser-Setup-1.14.4.exe",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.4/DisplayXR-Browser-Setup-1.14.4.exe",
+        "size": 222681904
       },
       "macOS": {
-        "file": "DisplayXR-Browser-1.14.3-mac-arm64.dmg",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.3/DisplayXR-Browser-1.14.3-mac-arm64.dmg",
-        "size": 227672792
+        "file": "DisplayXR-Browser-1.14.4-mac-arm64.dmg",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.4/DisplayXR-Browser-1.14.4-mac-arm64.dmg",
+        "size": 227692178
       },
       "Linux": {
-        "file": "displayxr-browser_1.14.3-1_amd64.deb",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.3/displayxr-browser_1.14.3-1_amd64.deb",
-        "size": 137597324
+        "file": "displayxr-browser_1.14.4-1_amd64.deb",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.4/displayxr-browser_1.14.4-1_amd64.deb",
+        "size": 137587812
       },
       "Android": {
-        "file": "DisplayXR-Browser-1.14.3-android-arm64.apk",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.3/DisplayXR-Browser-1.14.3-android-arm64.apk",
+        "file": "DisplayXR-Browser-1.14.4-android-arm64.apk",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.4/DisplayXR-Browser-1.14.4-android-arm64.apk",
         "size": 353609428
       }
     }
