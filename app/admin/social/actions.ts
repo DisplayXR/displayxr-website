@@ -89,6 +89,24 @@ function reviewerGuard(p: Package, admin: boolean) {
   if (!admin && p.status === "approved") back(p.id, "err", "David has approved this post; only an admin can change it now");
 }
 
+// Every button on the post page submits the whole form, so every action keeps
+// the caption, title and time edits in it: none may drop them silently. This
+// saves them (as an "edited" history entry with the diff) when an action stops
+// early with an error, and says so in the message.
+async function keepEditsThenFail(
+  p: Package,
+  next: Package,
+  diff: NonNullable<HistoryEntry["diff"]>,
+  login: string,
+  message: string,
+): Promise<never> {
+  if (diff.length > 0) {
+    await savePackage(next, { at: new Date().toISOString(), by: login, action: "edited", diff });
+    back(p.id, "err", `${message}. Your edits were saved.`);
+  }
+  back(p.id, "err", message);
+}
+
 export async function saveEdits(form: FormData) {
   const { login, admin, p } = await load(form, "reviewer");
   if (!EDITABLE.has(p.status)) back(p.id, "err", `A ${p.status} post can't be edited here`);
@@ -108,18 +126,19 @@ export async function approveAndSchedule(form: FormData) {
   if (p.checks?.some((c) => c.result === "fail")) back(p.id, "err", "A check failed; fix it in the planner first");
 
   const { next: edited, diff } = applyEdits(p, form);
+  const fail = (message: string) => keepEditsThenFail(p, edited, diff, login, message);
   if (Date.parse(edited.publish_at) < Date.now() + 5 * 60_000)
-    back(p.id, "err", "The publish time must be at least 5 minutes from now");
+    await fail("The publish time must be at least 5 minutes from now");
 
   const yt = edited.channels.youtube_shorts;
   if (yt?.mode === "buffer") {
     const t = (yt.title ?? "").trim();
-    if (!t) back(p.id, "err", "YouTube Shorts needs a title before it can be scheduled");
-    if ([...t].length > 100) back(p.id, "err", "The YouTube Shorts title is over 100 characters");
+    if (!t) await fail("YouTube Shorts needs a title before it can be scheduled");
+    if ([...t].length > 100) await fail("The YouTube Shorts title is over 100 characters");
     const m = yt.media ? edited.media[yt.media] : undefined;
-    if (!m) back(p.id, "err", "YouTube Shorts needs a vertical video");
+    if (!m) return await fail("YouTube Shorts needs a vertical video");
     if (m.aspect !== "9:16")
-      back(p.id, "err", `YouTube Shorts takes only vertical (9:16) video; "${yt.media}" is ${m.aspect ?? "not marked with an aspect"}`);
+      await fail(`YouTube Shorts takes only vertical (9:16) video; "${yt.media}" is ${m.aspect ?? "not marked with an aspect"}`);
   }
 
   // Scheduled channels split two ways: Bluesky is posted by the site's cron
@@ -131,11 +150,11 @@ export async function approveAndSchedule(form: FormData) {
 
   const bsky = edited.channels.bluesky;
   if (bsky?.mode === "buffer") {
-    if (!blueskyConfigured()) back(p.id, "err", "Bluesky is not connected (BLUESKY_HANDLE / BLUESKY_APP_PASSWORD)");
+    if (!blueskyConfigured()) await fail("Bluesky is not connected (BLUESKY_HANDLE / BLUESKY_APP_PASSWORD)");
     // Without the cron secret the cron gets a 401 and the post would wait forever.
-    if (!process.env.CRON_SECRET) back(p.id, "err", "The posting job is not set up (CRON_SECRET), so Bluesky can't be scheduled");
+    if (!process.env.CRON_SECRET) await fail("The posting job is not set up (CRON_SECRET), so Bluesky can't be scheduled");
     for (const t of [bsky.text, ...(bsky.reply_texts ?? [])])
-      if (graphemes(t) > 300) back(p.id, "err", "A Bluesky post is over 300 characters");
+      if (graphemes(t) > 300) await fail("A Bluesky post is over 300 characters");
   }
 
   const now = new Date().toISOString();
@@ -146,7 +165,7 @@ export async function approveAndSchedule(form: FormData) {
     );
     back(p.id, "msg", "Seed mode: marked scheduled, nothing sent");
   }
-  if (bufferTargets.length > 0 && !bufferConfigured()) back(p.id, "err", "Buffer is not connected");
+  if (bufferTargets.length > 0 && !bufferConfigured()) await fail("Buffer is not connected");
 
   const post_ids = { ...edited.buffer.post_ids };
   const errors: Partial<Record<Channel, string>> = {};
@@ -155,7 +174,7 @@ export async function approveAndSchedule(form: FormData) {
     try {
       map = await bufferChannels();
     } catch (e) {
-      back(p.id, "err", (e as Error).message);
+      await fail((e as Error).message);
     }
     for (const [ch, c] of bufferTargets) {
       if (post_ids[ch]) continue; // already scheduled on an earlier attempt
@@ -200,19 +219,29 @@ export async function approveAndSchedule(form: FormData) {
 
 export async function requestChanges(form: FormData) {
   const { login, admin, p } = await load(form, "reviewer");
-  const note = String(form.get("note") ?? "").trim();
-  if (!note) back(p.id, "err", "Write what should change");
   if (!EDITABLE.has(p.status)) back(p.id, "err", `A ${p.status} post can't be sent back`);
   reviewerGuard(p, admin);
-  await savePackage({ ...p, status: "changes_requested" }, { at: new Date().toISOString(), by: login, action: "changes requested", note });
-  back(p.id, "msg", "Sent back to the planner");
+  // Edits made before clicking this are saved with it (in the same history entry).
+  const { next, diff } = applyEdits(p, form);
+  const note = String(form.get("note") ?? "").trim();
+  if (!note) await keepEditsThenFail(p, next, diff, login, "Write what should change");
+  await savePackage(
+    { ...next, status: "changes_requested" },
+    { at: new Date().toISOString(), by: login, action: diff.length ? "edited and changes requested" : "changes requested", note, diff: diff.length ? diff : undefined },
+  );
+  back(p.id, "msg", diff.length ? "Edits saved and sent back to the planner" : "Sent back to the planner");
 }
 
 export async function dropPost(form: FormData) {
   const { login, p } = await load(form, "admin");
   if (p.status === "scheduled") back(p.id, "err", "It is scheduled in Buffer: delete it there first, then drop it here");
   if (p.status === "posted") back(p.id, "err", "It is already posted");
-  await savePackage({ ...p, status: "dropped" }, { at: new Date().toISOString(), by: login, action: "dropped", note: String(form.get("note") ?? "") || undefined });
+  // Keep any edits made before dropping, so the history shows the last text.
+  const { next, diff } = EDITABLE.has(p.status) ? applyEdits(p, form) : { next: p, diff: [] };
+  await savePackage(
+    { ...next, status: "dropped" },
+    { at: new Date().toISOString(), by: login, action: diff.length ? "edited and dropped" : "dropped", note: String(form.get("note") ?? "") || undefined, diff: diff.length ? diff : undefined },
+  );
   back(p.id, "msg", "Dropped");
 }
 
