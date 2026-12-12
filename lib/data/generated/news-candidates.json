@@ -56,6 +56,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-runtime@v2.76.1",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.1",
+    "title": "v2.76.1",
+    "date": "2026-12-12",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.14.4",
     "repo": "displayxr-browser",
     "tag": "v1.14.4",
@@ -305,19 +316,6 @@
       "NeurD signature verification on Linux and Windows, with a new `SignatureCheck` setting: `auto` (default), `enforce`, or `audit` (verify, warn, load anyway; for development). No setting skips verification, and every load logs the outcome.…",
       "On Linux, the first signed NeurD release is 0.5.2. Under `auto`, an unsigned NeurD that reports 0.5.2 or later is refused, as is an unsigned copy whose version can't be trusted (for example, one found through `NeurDPath` or `LD_LIBRARY_P…",
       "`SIGNATURES.sig` may hold 1 to 8 Ed25519 signatures. The check passes when any one is made by a trusted key, so Leia can rotate its signing key without breaking installs (#39)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.75.2",
-    "repo": "displayxr-runtime",
-    "tag": "v2.75.2",
-    "title": "DisplayXR Runtime v2.75.2",
-    "date": "2026-12-09",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.2",
-    "prerelease": false,
-    "featureLines": [
-      "Android: a demo started while the device is locked now launches. When an app is opened as the lock screen is being dismissed, Android takes its window away and gives it a new one a moment later; session creation used to treat the first l…"
     ],
     "looksMechanical": false
   },
