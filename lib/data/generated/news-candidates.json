@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-runtime@v2.76.0",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.0",
+    "title": "v2.76.0",
+    "date": "2026-12-12",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.14.4",
     "repo": "displayxr-browser",
     "tag": "v1.14.4",
@@ -295,21 +306,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.75.1",
-    "repo": "displayxr-runtime",
-    "tag": "v2.75.1",
-    "title": "DisplayXR Runtime v2.75.1",
-    "date": "2026-12-08",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.1",
-    "prerelease": false,
-    "featureLines": [
-      "The DisplayXR Catalog and its install engine (`dxr-get`) now run on Linux: `displayxr-cli catalog` works there, `dxr-get` ships in the `.deb` and tarball, and Linux assets are signed and verified. Android: updated the bundled vendor disp…",
-      "Linux catalog support (ADR-064 step 5): `dxr-get` builds and runs on Linux; `displayxr-cli catalog` works on Linux; the catalog generator lists Linux assets, with a reference asset signer and the production Linux asset key delegated (#2961)",
-      "App share: tap a D3D11 session under the own-legs split, covering `_hosted` apps (#2974)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.1",
