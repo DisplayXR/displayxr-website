@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.14.5",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.5",
+    "title": "DisplayXR Browser v1.14.5",
+    "date": "2026-12-12",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.5",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@sample-models-v1",
     "repo": "displayxr-demo-modelviewer",
     "tag": "sample-models-v1",
@@ -18,8 +29,15 @@
     "date": "2026-12-12",
     "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.5",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "A 3D screen share of an app stays in 3D while the app's window is covered: the plug-in keeps the weaver's eye tracking on while a share holds the session (#685).",
+      "The Leia SR plug-in now carries the Leia logomark icon (#683).",
+      "Android builds against CNSDK v0.10.123, which brings the per-eye crosstalk model with a built-in per-model crosstalk profile (#689).",
+      "D3D11: lazy transparency slot. While a transparency-capable session is not actually see-through, compose-under and the alpha gate are skipped and the weave reads the app's atlas directly (#684).",
+      "Android: build against CNSDK v0.10.123 (#689).",
+      "Leia logomark icon for the plug-in (#683)."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.76.0",
@@ -320,26 +338,6 @@
       "Round play badge on animated models (#212)",
       "Thumbnails rendered on each model's own tinted backdrop (#212)",
       "Stereo view-pair thumbnails and the \"2D | 3D\" grid switch, remembered across launches, default 2D (#217)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.14.1",
-    "repo": "displayxr-browser",
-    "tag": "v1.14.1",
-    "title": "DisplayXR Browser v1.14.1",
-    "date": "2026-12-07",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.1",
-    "prerelease": false,
-    "featureLines": [
-      "**Convert video to 3D**",
-      "The chip (3D, Explore, Exit) no longer covers the player's own buttons. It sits on the picture, and when the player has controls in the top-right corner it takes a free corner instead.",
-      "When the page's player draws to a surface the browser picks itself, the conversion no longer jumps to a small secondary player (a mini player, a preview) in the short gap between two clips.",
-      "**Automatic 3D**",
-      "Settings > Site settings > 3D view: the default (show 3D automatically, offer it, or never) is now shown and saved. With \"Offer\", a 3D page stays 2D until you turn 3D on for the site from the 3D pill or the three-dot menu; the engines' o…",
-      "Auto-published from displayxr-browser-pvt @ 9c6ba3e5e31095ab53feee460d0af704b16ae853.",
-      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
-      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…"
     ],
     "looksMechanical": false
   },
