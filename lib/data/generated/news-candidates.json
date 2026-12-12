@@ -1,14 +1,41 @@
 [
   {
-    "id": "displayxr-runtime@v2.76.0",
-    "repo": "displayxr-runtime",
-    "tag": "v2.76.0",
-    "title": "v2.76.0",
+    "id": "displayxr-demo-modelviewer@sample-models-v1",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "sample-models-v1",
+    "title": "Sample models v1 (build input, not an app release)",
     "date": "2026-12-12",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.0",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/sample-models-v1",
+    "prerelease": true,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-leia-plugin@v2.31.5",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.31.5",
+    "title": "v2.31.5",
+    "date": "2026-12-12",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.5",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
+  },
+  {
+    "id": "displayxr-runtime@v2.76.0",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.0",
+    "title": "DisplayXR Runtime v2.76.0",
+    "date": "2026-12-12",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.0",
+    "prerelease": false,
+    "featureLines": [
+      "An app shared in 3D now stays in 3D while its window is covered: the runtime keeps its viewer tracked instead of dropping to 2D. An in-process app's 3D share now carries the OS mouse pointer, and the D3D11 hub turns transparency on only …",
+      "Lazy transparency on the D3D11 hub: transparency is activated only while a session needs it, through a new optional D3D11 display-processor slot `set_transparency_active` (`XRT_DP_D3D11_HAS_TRANSPARENCY_ACTIVE`) (#2992)",
+      "sim_tracking `SOURCE=rig`: a viewer at a known position, plus a tracking accuracy score (#3000)",
+      "Weave QA tools: weave quality, crosstalk and eye order measured through a stereo camera, with a hand sweep (#2906)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.4",
@@ -297,17 +324,6 @@
     "looksMechanical": false
   },
   {
-    "id": "displayxr-leia-plugin@v2.31.2",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.31.2",
-    "title": "v2.31.2",
-    "date": "2026-12-08",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.2",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
     "id": "displayxr-browser@v1.14.1",
     "repo": "displayxr-browser",
     "tag": "v1.14.1",
@@ -406,21 +422,6 @@
     "prerelease": false,
     "featureLines": [
       "**Android: the demo connects to the runtime right after a reboot.** On the NP02J and the Lume Phone, the OEM blocks a cold start of the DisplayXR runtime, so a demo launched soon after a reboot could not reach the runtime's OpenXR broker…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.42.0",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.42.0",
-    "title": "v0.42.0",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.42.0",
-    "prerelease": false,
-    "featureLines": [
-      "In opaque mode the model now sits in front of a soft backdrop wall about one display height behind the glass, instead of the sky at infinity. The wall is tinted from the model's own average colour and stays fixed to the display while the…",
-      "On Android, a swipe or a fling now turns the model in screen space, the same way as on the desktop. A model tilted to be seen from the top no longer rolls when you swipe sideways, and the sky, reflections and lights stay put while the mo…",
-      "Backdrop wall behind the model in opaque mode, on every platform. A loaded HDRI and Scene lighting keep the sky, and transparent mode draws no background. Details in `docs/backdrop.md`. (#208)"
     ],
     "looksMechanical": false
   },
