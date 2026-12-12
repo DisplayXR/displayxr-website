@@ -148,6 +148,13 @@
     "archived": false
   },
   {
+    "name": "displayxr-glasses-plugin",
+    "description": "DisplayXR display-processor plug-in for video glasses (head-tracked virtual screen)",
+    "url": "https://github.com/DisplayXR/displayxr-glasses-plugin",
+    "topics": [],
+    "archived": false
+  },
+  {
     "name": "displayxr-input-template",
     "description": "Vendor-neutral, SDK-free starter kit for a DisplayXR input-provider plug-in (6-DoF stylus reference)",
     "url": "https://github.com/DisplayXR/displayxr-input-template",

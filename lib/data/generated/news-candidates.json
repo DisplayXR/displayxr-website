@@ -7,8 +7,10 @@
     "date": "2026-12-11",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.4",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "The Convert to 3D button no longer covers a video player's own controls: it re-checks its corner when the pointer moves and moves aside when every corner holds a control (for example the Feedback button on Bilibili's player)."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-plugin@probe-v1.0.0",
@@ -20,6 +22,64 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
+  },
+  {
+    "id": "displayxr-unity@v2.40.1",
+    "repo": "displayxr-unity",
+    "tag": "v2.40.1",
+    "title": "DisplayXR v2.40.1",
+    "date": "2026-12-11",
+    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.40.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-unity@v2.40.2",
+    "repo": "displayxr-unity",
+    "tag": "v2.40.2",
+    "title": "DisplayXR v2.40.2",
+    "date": "2026-12-11",
+    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.40.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-unity@v2.40.3",
+    "repo": "displayxr-unity",
+    "tag": "v2.40.3",
+    "title": "DisplayXR v2.40.3",
+    "date": "2026-12-11",
+    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.40.3",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-unity@v2.40.4",
+    "repo": "displayxr-unity",
+    "tag": "v2.40.4",
+    "title": "DisplayXR v2.40.4",
+    "date": "2026-12-11",
+    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.40.4",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-unreal@v0.13.0",
+    "repo": "displayxr-unreal",
+    "tag": "v0.13.0",
+    "title": "DisplayXR v0.13.0",
+    "date": "2026-12-11",
+    "url": "https://github.com/DisplayXR/displayxr-unreal/releases/tag/v0.13.0",
+    "prerelease": false,
+    "featureLines": [
+      "**Camera-centric rig: depth can stay constant as the convergence distance changes (#90).** New `UDisplayXRCamera::bScaleDepthWithConvergence` (off by default, so existing levels keep their look). The camera rig's depth gain is `metersToV…",
+      "**`UDisplayXREventsSubsystem`: the runtime's answer to a 2D/3D request reaches the game (#94).** `OnDisplayModeChanged(bMode3D)` fires on any rendering-mode change; `OnDisplayModeRequestDenied(bRequested3D, Reason)` fires when the runtim…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.3",
@@ -147,20 +207,6 @@
     "looksMechanical": true
   },
   {
-    "id": "displayxr-unity@v2.40.0",
-    "repo": "displayxr-unity",
-    "tag": "v2.40.0",
-    "title": "DisplayXR v2.40.0",
-    "date": "2026-12-10",
-    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.40.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Gizmos: keep the rig frustum visible when the rig is not selected.** New menu toggle **DisplayXR > Gizmos > Always Show Rig Gizmos** (editor preference, off by default): in Edit Mode every `DisplayXRCamera` / `DisplayXRDisplay` draws i…",
-      "**Camera-centric rig: depth can stay constant as the convergence distance changes (#496).** New `DisplayXRCamera.scaleDepthWithConvergence` (\"Scale Depth With Convergence\" in the inspector). The camera rig's depth gain is `metersToVirtua…"
-    ],
-    "looksMechanical": false
-  },
-  {
     "id": "displayxr-browser@v1.14.2",
     "repo": "displayxr-browser",
     "tag": "v1.14.2",
@@ -262,19 +308,6 @@
       "The DisplayXR Catalog and its install engine (`dxr-get`) now run on Linux: `displayxr-cli catalog` works there, `dxr-get` ships in the `.deb` and tarball, and Linux assets are signed and verified. Android: updated the bundled vendor disp…",
       "Linux catalog support (ADR-064 step 5): `dxr-get` builds and runs on Linux; `displayxr-cli catalog` works on Linux; the catalog generator lists Linux assets, with a reference asset signer and the production Linux asset key delegated (#2961)",
       "App share: tap a D3D11 session under the own-legs split, covering `_hosted` apps (#2974)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-unity@v2.39.0",
-    "repo": "displayxr-unity",
-    "tag": "v2.39.0",
-    "title": "DisplayXR v2.39.0",
-    "date": "2026-12-08",
-    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.39.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Camera-centric rig: drag the convergence plane in the Scene view.** With a `DisplayXRCamera` selected, an arrow handle sits at the centre of the convergence (zero-parallax) plane; drag it along the camera's forward axis to set the conv…"
     ],
     "looksMechanical": false
   },
@@ -770,17 +803,6 @@
     "looksMechanical": true
   },
   {
-    "id": "displayxr-unity@v2.38.2",
-    "repo": "displayxr-unity",
-    "tag": "v2.38.2",
-    "title": "DisplayXR v2.38.2",
-    "date": "2026-11-24",
-    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.38.2",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
     "id": "displayxr-unreal@v0.12.1",
     "repo": "displayxr-unreal",
     "tag": "v0.12.1",
@@ -790,19 +812,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-unity@v2.38.1",
-    "repo": "displayxr-unity",
-    "tag": "v2.38.1",
-    "title": "DisplayXR v2.38.1",
-    "date": "2026-11-21",
-    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.38.1",
-    "prerelease": false,
-    "featureLines": [
-      "**Editor Game view: the on-screen calibration marker is drawn on every Windows editor path (#485).** The measurement of where the docked Game view image sits on screen (#459) drew its marker in the D3D12 native mirror blit only, so only …"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-unreal@v0.12.0",
@@ -1000,17 +1009,6 @@
     "title": "Model blobs (content-addressed, permanent)",
     "date": "2026-09-25",
     "url": "https://github.com/DisplayXR/displayxr-models/releases/tag/blobs",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-unreal@v0.9.4",
-    "repo": "displayxr-unreal",
-    "tag": "v0.9.4",
-    "title": "DisplayXR v0.9.4",
-    "date": "2026-09-19",
-    "url": "https://github.com/DisplayXR/displayxr-unreal/releases/tag/v0.9.4",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
