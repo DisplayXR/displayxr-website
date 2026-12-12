@@ -8,7 +8,7 @@ import { formatPacific, isoToPacificLocal } from "@/lib/social/time";
 import { CHANNEL_LABEL, DIRECT, type Channel } from "@/lib/social/types";
 import { approveAndSchedule, dropPost, markPosted, removeFromBluesky, requestChanges, saveEdits } from "../actions";
 import { Banner, CheckBadge, SocialNav, StatusPill } from "../ui";
-import { CaptionField, CopyButton } from "./client";
+import { CaptionField, CopyButton, UnsavedEditsGuard } from "./client";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Review post · Admin", robots: { index: false, follow: false } };
@@ -130,7 +130,8 @@ export default async function ReviewPost({
 
         {/* Right: captions and actions, in one form */}
         <div>
-          <form className="space-y-6">
+          {editable && <UnsavedEditsGuard formId="post-form" />}
+          <form id="post-form" className="space-y-6">
             <input type="hidden" name="id" value={p.id} />
             <div>
               <label htmlFor="publish_local" className="mb-1 block text-sm font-medium text-text-primary">
@@ -197,7 +198,7 @@ export default async function ReviewPost({
 
             <div className="rounded-xl border border-border p-4">
               <label htmlFor="note" className="mb-1 block text-sm font-medium text-text-primary">
-                Note to the planner (for “Ask for changes”{canDrop ? " or “Drop”" : ""})
+                Note to the planner (for “Ask for changes”{canDrop ? " or “Drop”" : ""}; any edits above are saved with it)
               </label>
               <textarea id="note" name="note" rows={2} className="w-full rounded-md border border-border bg-background px-3 py-2 text-sm text-text-primary" />
             </div>

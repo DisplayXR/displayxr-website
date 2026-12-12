@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { countFor } from "@/lib/social/count";
 import { LIMITS, type Channel } from "@/lib/social/types";
 
@@ -70,4 +70,48 @@ export function CopyButton({ text }: { text: string }) {
       {done ? "Copied" : "Copy text"}
     </button>
   );
+}
+
+// Warns before unsaved edits in the post form are lost. Every button of that
+// form saves its fields (see actions.ts), so submitting it is safe; leaving the
+// page, following a link or submitting one of the page's other small forms
+// (Mark posted, Remove from Bluesky) is not. In-app links and server-action
+// forms never fire beforeunload, so both are caught here in the capture phase.
+export function UnsavedEditsGuard({ formId }: { formId: string }) {
+  useEffect(() => {
+    const form = document.getElementById(formId) as HTMLFormElement | null;
+    if (!form) return;
+    let dirty = false;
+    const ask = () => window.confirm("You have unsaved edits to this post. Leave without saving them?");
+    const onInput = () => { dirty = true; };
+    const onBeforeUnload = (e: BeforeUnloadEvent) => {
+      if (!dirty) return;
+      e.preventDefault();
+      e.returnValue = "";
+    };
+    const onSubmit = (e: SubmitEvent) => {
+      if (!dirty) return;
+      if (e.target === form) { dirty = false; return; }
+      if (!ask()) { e.preventDefault(); e.stopImmediatePropagation(); }
+      else dirty = false;
+    };
+    const onClick = (e: MouseEvent) => {
+      if (!dirty || e.defaultPrevented) return;
+      const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!a || a.target === "_blank" || a.href.startsWith("javascript:")) return;
+      if (!ask()) { e.preventDefault(); e.stopImmediatePropagation(); }
+      else dirty = false;
+    };
+    form.addEventListener("input", onInput);
+    window.addEventListener("beforeunload", onBeforeUnload);
+    document.addEventListener("submit", onSubmit, true);
+    document.addEventListener("click", onClick, true);
+    return () => {
+      form.removeEventListener("input", onInput);
+      window.removeEventListener("beforeunload", onBeforeUnload);
+      document.removeEventListener("submit", onSubmit, true);
+      document.removeEventListener("click", onClick, true);
+    };
+  }, [formId]);
+  return null;
 }
