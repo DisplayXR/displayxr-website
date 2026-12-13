@@ -6,7 +6,7 @@
       "Windows": {
         "file": "DisplayXRBundle-2.9.60.exe",
         "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.60/DisplayXRBundle-2.9.60.exe",
-        "size": 154559098
+        "size": 154569680
       },
       "macOS": {
         "file": "DisplayXRBundle-2.9.60.pkg",
@@ -356,15 +356,9 @@
       "id": "ultraleap",
       "repo": "displayxr-ultraleap",
       "repoUrl": "https://github.com/DisplayXR/displayxr-ultraleap",
-      "version": "0.2.2",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.2",
-      "files": {
-        "Windows": {
-          "file": "DisplayXRUltraleapSetup-0.2.2.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.2.2/DisplayXRUltraleapSetup-0.2.2.0.exe",
-          "size": 513480
-        }
-      }
+      "version": "0.2.3",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.3",
+      "files": {}
     },
     {
       "id": "model_builder",
