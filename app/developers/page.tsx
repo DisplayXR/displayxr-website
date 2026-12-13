@@ -21,7 +21,8 @@ const link = "text-accent hover:text-accent-hover underline underline-offset-2";
 
 // Install commands for the inline 3D agent tools (#ai-assistants). Plugin and
 // marketplace names match displayxr-web's .claude-plugin/ and .agents/plugins/.
-const CODEX_HOSTED = "codex mcp add displayxr-inline3d --url https://mcp.displayxr.org/mcp";
+const CHATGPT_PLUGIN_URL = "https://chatgpt.com/plugins/plugin_asdk_app_6afea716345881919f6fe6568cfc4d8e";
+const CODEX_HOSTED ="codex mcp add displayxr-inline3d --url https://mcp.displayxr.org/mcp";
 const CLAUDE_CODE_PLUGIN = `/plugin marketplace add DisplayXR/displayxr-web
 /plugin install displayxr-inline3d@displayxr`;
 const CODEX_PLUGIN = `codex plugin marketplace add DisplayXR/displayxr-web
@@ -143,15 +144,15 @@ export default function DevelopersPage() {
 
             <div className="rounded-lg border border-border bg-surface p-6">
               <h3 className="mb-1 text-lg font-semibold text-text-primary">ChatGPT and Codex</h3>
-              <p className="mb-4 text-xs text-text-secondary">Coming to the ChatGPT directory</p>
+              <p className="mb-4 text-xs text-text-secondary">Available in ChatGPT</p>
               <p className="mb-4 text-sm leading-relaxed text-text-secondary">
-                Until it is listed, add it yourself. In ChatGPT, go to{" "}
-                <strong className="text-text-primary">Plugins → Add → Add custom MCP server</strong>,
-                enter the URL{" "}
-                <code className="font-mono text-xs break-all">https://mcp.displayxr.org/mcp</code>{" "}
-                and set Authentication to <strong className="text-text-primary">None</strong>.
-                In Codex:
+                Open the DisplayXR inline 3D plugin in ChatGPT and add it to
+                your chats; it needs no sign-in.
               </p>
+              <div className="mb-6">
+                <Button href={CHATGPT_PLUGIN_URL}>Open in ChatGPT</Button>
+              </div>
+              <p className="mb-4 text-sm leading-relaxed text-text-secondary">In Codex:</p>
               <CodeSnippet code={CODEX_HOSTED} label="terminal" />
             </div>
           </div>
