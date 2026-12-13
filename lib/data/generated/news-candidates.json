@@ -11,15 +11,29 @@
     "looksMechanical": true
   },
   {
-    "id": "displayxr-runtime@v2.76.2",
-    "repo": "displayxr-runtime",
-    "tag": "v2.76.2",
-    "title": "v2.76.2",
+    "id": "displayxr-leia-plugin@v2.31.6",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.31.6",
+    "title": "v2.31.6",
     "date": "2026-12-13",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.2",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.6",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
+  },
+  {
+    "id": "displayxr-runtime@v2.76.2",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.2",
+    "title": "DisplayXR Runtime v2.76.2",
+    "date": "2026-12-13",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.2",
+    "prerelease": false,
+    "featureLines": [
+      "Before installing a display maker's runtime (LeiaSR, the Leia conversion runtime), the DisplayXR Catalog now shows that runtime's own licence and asks you to accept it. This works from the installer, the Dashboard and the CLI. Silent ins…",
+      "catalog: accept a prerequisite's licence before installing it (#2979)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.5",
@@ -102,17 +116,6 @@
       "The Convert to 3D button no longer covers a video player's own controls: it re-checks its corner when the pointer moves and moves aside when every corner holds a control (for example the Feedback button on Bilibili's player)."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-leia-plugin@probe-v1.0.0",
-    "repo": "displayxr-leia-plugin",
-    "tag": "probe-v1.0.0",
-    "title": "Leia display probe 1.0.0 (mirror)",
-    "date": "2026-12-11",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/probe-v1.0.0",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-unity@v2.40.1",
