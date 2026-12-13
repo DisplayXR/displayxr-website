@@ -124,6 +124,19 @@ export const MADE: MadeCard[] = [
     image: "/art/create/hello-rex-card.webp",
     madeByAsking: true,
   },
+  {
+    // A copy of the page, hosted here (the original's address carries a
+    // personal handle). Checked on a spatial display by David, 2026-12-12.
+    // The scene is drawn in code (ocean.js); the video files are only the
+    // fallback for browsers without WebGL 2.
+    id: "pelagia",
+    name: "Pelagia",
+    text: "Glowing jellyfish drifting in a deep ocean. Drag to turn the scene, tap a jellyfish to send a pulse of light. Made by asking ChatGPT with the DisplayXR connector.",
+    shows: "A world built in code, with touch and sound",
+    url: "/create/pelagia/index.html",
+    image: "/art/create/pelagia-card.webp",
+    madeByAsking: true,
+  },
   ...fromApps,
 ];
 

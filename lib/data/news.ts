@@ -107,6 +107,16 @@ export const NEWS_KIND_LABELS: Record<NewsKind, string> = {
  */
 export const NEWS: NewsItem[] = [
   {
+    id: "pelagia-made-by-asking",
+    date: "2026-12-12",
+    kind: "demo",
+    tier: "list",
+    headline: "Pelagia: a 3D ocean made by asking an AI",
+    blurb:
+      "An underwater scene of glowing jellyfish you can turn and tap, made by asking ChatGPT with the DisplayXR connector on the DisplayXR Web SDK: 3D in the DisplayXR Browser on a spatial display, 2D in any other browser.",
+    href: "/create/pelagia",
+  },
+  {
     id: "play-armsx2-stereoscopic",
     date: "2026-12-03",
     kind: "product",
