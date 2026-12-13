@@ -77,13 +77,26 @@ export function CopyButton({ text }: { text: string }) {
 // page, following a link or submitting one of the page's other small forms
 // (Mark posted, Remove from Bluesky) is not. In-app links and server-action
 // forms never fire beforeunload, so both are caught here in the capture phase.
+// The browser's Back/Forward inside the app fires neither beforeunload nor a
+// click, and popstate cannot be cancelled. So the first edit pushes one guard
+// entry (same URL, Next's own state kept): Back then lands on the real entry
+// for this page, the confirm runs there, and "stay" pushes the guard again.
 export function UnsavedEditsGuard({ formId }: { formId: string }) {
   useEffect(() => {
     const form = document.getElementById(formId) as HTMLFormElement | null;
     if (!form) return;
     let dirty = false;
     const ask = () => window.confirm("You have unsaved edits to this post. Leave without saving them?");
-    const onInput = () => { dirty = true; };
+    const GUARD = "__dxrUnsavedGuard";
+    const onInput = () => {
+      if (!dirty && !history.state?.[GUARD]) history.pushState({ ...history.state, [GUARD]: true }, "", location.href);
+      dirty = true;
+    };
+    const onPopState = () => {
+      if (!dirty || history.state?.[GUARD]) return;
+      if (ask()) { dirty = false; history.back(); }
+      else history.pushState({ ...history.state, [GUARD]: true }, "", location.href);
+    };
     const onBeforeUnload = (e: BeforeUnloadEvent) => {
       if (!dirty) return;
       e.preventDefault();
@@ -97,6 +110,9 @@ export function UnsavedEditsGuard({ formId }: { formId: string }) {
     };
     const onClick = (e: MouseEvent) => {
       if (!dirty || e.defaultPrevented) return;
+      // A modified or non-primary click opens a new tab or window and this page
+      // stays: no warning, and the edits stay marked unsaved.
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
       if (!a || a.target === "_blank" || a.href.startsWith("javascript:")) return;
       if (!ask()) { e.preventDefault(); e.stopImmediatePropagation(); }
@@ -104,11 +120,13 @@ export function UnsavedEditsGuard({ formId }: { formId: string }) {
     };
     form.addEventListener("input", onInput);
     window.addEventListener("beforeunload", onBeforeUnload);
+    window.addEventListener("popstate", onPopState);
     document.addEventListener("submit", onSubmit, true);
     document.addEventListener("click", onClick, true);
     return () => {
       form.removeEventListener("input", onInput);
       window.removeEventListener("beforeunload", onBeforeUnload);
+      window.removeEventListener("popstate", onPopState);
       document.removeEventListener("submit", onSubmit, true);
       document.removeEventListener("click", onClick, true);
     };
