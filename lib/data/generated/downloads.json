@@ -358,7 +358,13 @@
       "repoUrl": "https://github.com/DisplayXR/displayxr-ultraleap",
       "version": "0.2.3",
       "releaseUrl": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.3",
-      "files": {}
+      "files": {
+        "Windows": {
+          "file": "DisplayXRUltraleapSetup-0.2.3.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.2.3/DisplayXRUltraleapSetup-0.2.3.0.exe",
+          "size": 513464
+        }
+      }
     },
     {
       "id": "model_builder",
