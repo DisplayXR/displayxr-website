@@ -36,6 +36,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-runtime@v2.76.3",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.3",
+    "title": "v2.76.3",
+    "date": "2026-12-13",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.3",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.14.5",
     "repo": "displayxr-browser",
     "tag": "v1.14.5",
@@ -261,20 +272,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.75.4",
-    "repo": "displayxr-runtime",
-    "tag": "v2.75.4",
-    "title": "DisplayXR Runtime v2.75.4",
-    "date": "2026-12-10",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.4",
-    "prerelease": false,
-    "featureLines": [
-      "The Leia Android runtime APK now embeds the Leia SR plug-in **v2.31.4** (byte-identical to the plug-in's released Android build), so the next installer bundle's Android check passes against the pinned plug-in. This release also adds a ne…",
-      "dxr-get: `probe` detect rule, recognise a display with the vendor's signed probe (#2990)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-shell-releases@v2.5.1",
