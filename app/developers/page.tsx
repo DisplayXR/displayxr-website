@@ -22,7 +22,8 @@ const link = "text-accent hover:text-accent-hover underline underline-offset-2";
 // Install commands for the inline 3D agent tools (#ai-assistants). Plugin and
 // marketplace names match displayxr-web's .claude-plugin/ and .agents/plugins/.
 const CHATGPT_PLUGIN_URL = "https://chatgpt.com/plugins/plugin_asdk_app_6afea716345881919f6fe6568cfc4d8e";
-const CODEX_HOSTED ="codex mcp add displayxr-inline3d --url https://mcp.displayxr.org/mcp";
+const HOSTED_MCP_URL = "https://mcp.displayxr.org/mcp";
+const CODEX_HOSTED = `codex mcp add displayxr-inline3d --url ${HOSTED_MCP_URL}`;
 const CLAUDE_CODE_PLUGIN = `/plugin marketplace add DisplayXR/displayxr-web
 /plugin install displayxr-inline3d@displayxr`;
 const CODEX_PLUGIN = `codex plugin marketplace add DisplayXR/displayxr-web
@@ -155,6 +156,14 @@ export default function DevelopersPage() {
               <p className="mb-4 text-sm leading-relaxed text-text-secondary">In Codex:</p>
               <CodeSnippet code={CODEX_HOSTED} label="terminal" />
             </div>
+          </div>
+          <div className="mt-4 rounded-lg border border-border bg-surface p-6">
+            <h3 className="mb-1 text-lg font-semibold text-text-primary">Any other MCP client</h3>
+            <p className="mb-4 max-w-2xl text-sm leading-relaxed text-text-secondary">
+              Add the hosted server by URL in any client that takes a remote
+              MCP server. It needs no sign-in.
+            </p>
+            <CodeSnippet code={HOSTED_MCP_URL} label="MCP server URL" />
           </div>
           <p className="mt-3 text-xs text-text-secondary">
             The hosted checker reaches public pages only. To check a page on
