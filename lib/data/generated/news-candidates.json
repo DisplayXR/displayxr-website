@@ -1,5 +1,27 @@
 [
   {
+    "id": "displayxr-installer@v2.9.59",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.59",
+    "title": "DisplayXR v2.9.59",
+    "date": "2026-12-13",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.59",
+    "prerelease": true,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-runtime@v2.76.2",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.2",
+    "title": "v2.76.2",
+    "date": "2026-12-13",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.14.5",
     "repo": "displayxr-browser",
     "tag": "v1.14.5",
@@ -236,19 +258,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.75.3",
-    "repo": "displayxr-runtime",
-    "tag": "v2.75.3",
-    "title": "DisplayXR Runtime v2.75.3",
-    "date": "2026-12-10",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.75.3",
-    "prerelease": false,
-    "featureLines": [
-      "Patch release whose main purpose is re-embedding the Leia display-processor plug-in **v2.31.3** in the Leia Android runtime APK (`DisplayXR-Runtime-Leia-*.apk`). Also includes an IPC fix for weave-idle clients, a camera-rig gain fix in t…"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.75.4",
@@ -959,17 +968,6 @@
     "date": "2026-10-12",
     "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/tag/v2.4.1",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-installer@android-bundle-latest",
-    "repo": "displayxr-installer",
-    "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.58",
-    "date": "2026-10-07",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
-    "prerelease": true,
     "featureLines": [],
     "looksMechanical": true
   },
