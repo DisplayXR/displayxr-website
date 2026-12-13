@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-installer@v2.9.60",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.60",
+    "title": "DisplayXR v2.9.60",
+    "date": "2026-12-13",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.60",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.31.6",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.31.6",
@@ -39,12 +50,15 @@
     "id": "displayxr-runtime@v2.76.3",
     "repo": "displayxr-runtime",
     "tag": "v2.76.3",
-    "title": "v2.76.3",
+    "title": "DisplayXR Runtime v2.76.3",
     "date": "2026-12-13",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.3",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "A declared view rig may now follow navigation (`XR_DXR_view_rig` spec 6), and the macOS service no longer leaks its weave output surface. The Android runtime APK now embeds Leia plug-in v2.31.6.",
+      "feat(view_rig): spec 6 - a declared view rig may follow navigation (ADR-034 Amendment 9) (#2973)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.5",
@@ -200,28 +214,6 @@
       "macOS: a window showing 3D can be dragged without the 3D picture stuttering. Hold Option while dragging for the normal macOS drag."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.56",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.56",
-    "title": "DisplayXR v2.9.56",
-    "date": "2026-12-10",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.56",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-installer@v2.9.57",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.57",
-    "title": "DisplayXR v2.9.57",
-    "date": "2026-12-10",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.57",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-installer@v2.9.58",
@@ -968,6 +960,17 @@
     "date": "2026-10-12",
     "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/tag/v2.4.1",
     "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-installer@android-bundle-latest",
+    "repo": "displayxr-installer",
+    "tag": "android-bundle-latest",
+    "title": "Android tablet bundle (latest) — v2.9.58",
+    "date": "2026-10-07",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
+    "prerelease": true,
     "featureLines": [],
     "looksMechanical": true
   },
