@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.14.6",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.6",
+    "title": "DisplayXR Browser v1.14.6",
+    "date": "2026-12-14",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.6",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-gaussiansplat@v1.32.0",
     "repo": "displayxr-demo-gaussiansplat",
     "tag": "v1.32.0",
@@ -359,20 +370,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-browser@v1.14.2",
-    "repo": "displayxr-browser",
-    "tag": "v1.14.2",
-    "title": "DisplayXR Browser v1.14.2",
-    "date": "2026-12-09",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.2",
-    "prerelease": false,
-    "featureLines": [
-      "Streaming sites that deliver AAC audio through Media Source Extensions (for example Bilibili) start playing again on Windows.",
-      "Automatic 3D v0.9.7: the 2D/3D chip follows a video that moves on the page."
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-modelviewer@v0.44.0",
