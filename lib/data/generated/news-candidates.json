@@ -20,12 +20,43 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-demo-gaussiansplat@v1.32.1",
+    "repo": "displayxr-demo-gaussiansplat",
+    "tag": "v1.32.1",
+    "title": "v1.32.1",
+    "date": "2026-12-14",
+    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.45.0",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.45.0",
     "title": "v0.45.0",
     "date": "2026-12-14",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.45.0",
+    "prerelease": false,
+    "featureLines": [
+      "**The Library is now the home screen.** The viewer opens on the in-app Library of samples and your models. Launching with a model path, or with `DXR_MODELVIEWER_BROWSER=model`, still opens straight on the model.",
+      "**New viewer chrome, shared with the splat viewer:** a dock, top and bottom bars that hide on their own, a side rail in landscape windows, and a chip that shows the current setting. The model is framed inside the area the chrome leaves f…",
+      "**New bundled samples**, each with a thumbnail rendered by the viewer itself: Sentinel Robot, Bronze Horse, Roman Bust, Sneaker, Jetpack Cat and Sea Turtle. Monster Hunter is fixed.",
+      "The in-app Library is the home screen; a model path or `DXR_MODELVIEWER_BROWSER=model` opens directly on the model (47aa20b).",
+      "Viewer chrome from the shared DisplayXR UI kit on every platform: dock, auto-hiding bars, landscape rail and the setting chip, with chrome-aware framing (7305614).",
+      "Sample thumbnails are rendered by the viewer, looking down on each model and filling the tile (a27caee, a5fbf15, bde4ac3).",
+      "New samples Sentinel Robot, Bronze Horse, Roman Bust, Sneaker, Jetpack Cat and Sea Turtle; Sneaker and Sea Turtle open at a hero angle facing the viewer (bed60df, c28e285, 0b2da32, d05f3de, b93b325).",
+      "The material test scenes and a few older samples (Fox, Box Animated, Animated Morph Cube, Tree Cascade) are no longer listed in the Library (98964af, 97f5e32, 8c6f715)."
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-unity@v2.41.0",
+    "repo": "displayxr-unity",
+    "tag": "v2.41.0",
+    "title": "DisplayXR v2.41.0",
+    "date": "2026-12-14",
+    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.41.0",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -205,17 +236,6 @@
       "The Convert to 3D button no longer covers a video player's own controls: it re-checks its corner when the pointer moves and moves aside when every corner holds a control (for example the Feedback button on Bilibili's player)."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-unity@v2.40.1",
-    "repo": "displayxr-unity",
-    "tag": "v2.40.1",
-    "title": "DisplayXR v2.40.1",
-    "date": "2026-12-11",
-    "url": "https://github.com/DisplayXR/displayxr-unity/releases/tag/v2.40.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-unity@v2.40.2",
@@ -612,20 +632,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-gaussiansplat@v1.31.0",
-    "repo": "displayxr-demo-gaussiansplat",
-    "tag": "v1.31.0",
-    "title": "v1.31.0",
-    "date": "2026-12-03",
-    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.31.0",
-    "prerelease": false,
-    "featureLines": [
-      "Opens SOG version 3 splat bundles (written by splat-transform 3.11+), including the camera block the DisplayXR Gallery stores under `extras.displayxr`. Before this, a v3 bundle was refused.",
-      "Loader: read SOG version 3 bundles (exponential-map quaternions, the new opacity curve and 24-bit `shN` labels); the camera is looked up at `extras.displayxr.camera` first, then at the v2 top-level `camera` (#175)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-earthview@v0.12.1",
