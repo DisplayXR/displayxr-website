@@ -7,6 +7,26 @@
     "date": "2026-12-14",
     "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.0",
     "prerelease": false,
+    "featureLines": [
+      "**A new in-app Library and viewer chrome on every platform** (Windows, macOS, Linux, Android and the browser viewer). Pick a scene from the Library and control it from the new viewer chrome, which replaces the old top bars and drawn HUDs.",
+      "**Five bundled samples with 3D thumbnails**: Butterfly, KAWS Family, Venus de Milo, Zafra Castle and Stonehenge. The installers are larger as a result (about 80 MB on desktop).",
+      "**Stored viewpoints**: a scene file can carry its own viewpoints (`extras.displayxr.views`, a rig per view), and the viewer moves smoothly around the focus from one to the next.",
+      "**Windows: a Render quality choice** (key R: Full / Balanced / Performance, default Full), and the graphics splat renderer is now the default on every GPU.",
+      "Library and viewer chrome on Windows, macOS, Linux (the `.deb` ships the thumbnails), Android (touch chrome) and the shared browser viewer.",
+      "Five Library samples fetched at build time, with a backdrop wall and capture-camera info (#183).",
+      "Stored viewpoints read from the scene file, one rig per view, stepped with a smooth move flown about the focus: PageUp/PageDown or `[` `]` to step, Home, Space, and P prints the current pose.",
+      "A scene file can reduce its own depth on the display rig (a per-view `dxr.ipd_factor`)."
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-demo-modelviewer@v0.45.0",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.45.0",
+    "title": "v0.45.0",
+    "date": "2026-12-14",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.45.0",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -465,23 +485,6 @@
     "prerelease": false,
     "featureLines": [
       "**Android: the demo connects to the runtime right after a reboot.** On the NP02J and the Lume Phone, the OEM blocks a cold start of the DisplayXR runtime, so a demo launched soon after a reboot could not reach the runtime's OpenXR broker…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.42.1",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.42.1",
-    "title": "v0.42.1",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.42.1",
-    "prerelease": false,
-    "featureLines": [
-      "**A new backdrop behind the model.** The wall is now a single soft glow with fine grain, tinted from the model's own colour and bright enough that a light model no longer sits on a dark background. It is modelled on the look of the Leia …",
-      "**The model keeps its depth balance as you turn it.** About one third of the model's depth stays in front of the screen and two thirds behind, at every angle. Before, that split was set once from the starting pose, so a long model turned…",
-      "The screen plane follows the turn by default on Windows, macOS and Linux; set `DXR_MODELVIEWER_SHIFT_ANGLE=off` to restore the previous behaviour on desktop (#211)",
-      "Android: the depth split holds at every angle, one third in front of the screen (#209)",
-      "Windows only, experimental and opt-in: two alternative depth rules behind `DXR_MODELVIEWER_SHIFT_ANGLE_PCT` and `DXR_MODELVIEWER_SHIFT_RADIAL` (both off by default) (#210)"
     ],
     "looksMechanical": false
   },
