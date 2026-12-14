@@ -196,28 +196,18 @@
     {
       "id": "modelviewer_demo",
       "repo": "displayxr-demo-modelviewer",
-      "version": "0.45.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.45.0",
+      "version": "0.45.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.45.1",
       "files": {
-        "Windows": {
-          "file": "DisplayXRModelViewerSetup-0.45.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.0/DisplayXRModelViewerSetup-0.45.0.exe",
-          "size": 58097744
-        },
         "macOS": {
-          "file": "DisplayXRModelViewer-0.45.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.0/DisplayXRModelViewer-0.45.0.pkg",
-          "size": 61416537
-        },
-        "Linux": {
-          "file": "displayxr-modelviewer_0.45.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.0/displayxr-modelviewer_0.45.0_amd64.deb",
-          "size": 57178944
+          "file": "DisplayXRModelViewer-0.45.1.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.1/DisplayXRModelViewer-0.45.1.pkg",
+          "size": 61419359
         },
         "Android": {
-          "file": "DisplayXRModelViewer-0.45.0.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.0/DisplayXRModelViewer-0.45.0.apk",
-          "size": 54764064
+          "file": "DisplayXRModelViewer-0.45.1.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.1/DisplayXRModelViewer-0.45.1.apk",
+          "size": 54766212
         }
       }
     },

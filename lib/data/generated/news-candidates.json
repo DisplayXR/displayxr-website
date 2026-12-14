@@ -7,8 +7,17 @@
     "date": "2026-12-14",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.6",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "Explore (turn a photo into a 3D scene) now works for pictures on pages opened from disk and for cross-origin pictures.",
+      "The Explore button is shown only when its converter can run.",
+      "While the converter is starting, the button shows \"Starting 3D...\" and waits instead of failing.",
+      "Windows and Linux. No change on macOS and Android.",
+      "Auto-published from displayxr-browser-pvt @ 7ca14b5cf6ef7c0e388787677812210cfe279c25.",
+      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
+      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…",
+      "Linux (.deb, x64): sudo apt install ./displayxr-browser_1.14.6-1_amd64.deb - needs displayxr-runtime (>= 2.62.0) from DisplayXR/displayxr-runtime releases. A newer .deb upgrades in place; there is no apt repository."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-gaussiansplat@v1.32.0",
@@ -60,6 +69,28 @@
       "The material test scenes and a few older samples (Fox, Box Animated, Animated Morph Cube, Tree Cascade) are no longer listed in the Library (98964af, 97f5e32, 8c6f715)."
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-demo-modelviewer@v0.45.1",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.45.1",
+    "title": "v0.45.1",
+    "date": "2026-12-14",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.45.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-runtime@v2.76.4",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.4",
+    "title": "v2.76.4",
+    "date": "2026-12-14",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.4",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-unity@v2.41.0",
@@ -203,22 +234,6 @@
       "D3D11: lazy transparency slot. While a transparency-capable session is not actually see-through, compose-under and the alpha gate are skipped and the weave reads the app's atlas directly (#684).",
       "Android: build against CNSDK v0.10.123 (#689).",
       "Leia logomark icon for the plug-in (#683)."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.76.0",
-    "repo": "displayxr-runtime",
-    "tag": "v2.76.0",
-    "title": "DisplayXR Runtime v2.76.0",
-    "date": "2026-12-12",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.0",
-    "prerelease": false,
-    "featureLines": [
-      "An app shared in 3D now stays in 3D while its window is covered: the runtime keeps its viewer tracked instead of dropping to 2D. An in-process app's 3D share now carries the OS mouse pointer, and the D3D11 hub turns transparency on only …",
-      "Lazy transparency on the D3D11 hub: transparency is activated only while a session needs it, through a new optional D3D11 display-processor slot `set_transparency_active` (`XRT_DP_D3D11_HAS_TRANSPARENCY_ACTIVE`) (#2992)",
-      "sim_tracking `SOURCE=rig`: a viewer at a known position, plus a tracking accuracy score (#3000)",
-      "Weave QA tools: weave quality, crosstalk and eye order measured through a stereo camera, with a hand sweep (#2906)"
     ],
     "looksMechanical": false
   },
@@ -400,26 +415,6 @@
       "NeurD signature verification on Linux and Windows, with a new `SignatureCheck` setting: `auto` (default), `enforce`, or `audit` (verify, warn, load anyway; for development). No setting skips verification, and every load logs the outcome.…",
       "On Linux, the first signed NeurD release is 0.5.2. Under `auto`, an unsigned NeurD that reports 0.5.2 or later is refused, as is an unsigned copy whose version can't be trusted (for example, one found through `NeurDPath` or `LD_LIBRARY_P…",
       "`SIGNATURES.sig` may hold 1 to 8 Ed25519 signatures. The check passes when any one is made by a trusted key, so Leia can rotate its signing key without breaking installs (#39)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.43.0",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.43.0",
-    "title": "v0.43.0",
-    "date": "2026-12-08",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.43.0",
-    "prerelease": false,
-    "featureLines": [
-      "**An in-app model browser on every platform.** Android, Windows, macOS and Linux now open a built-in browser of the bundled sample models (and, on desktop, your recent files and folders), built on displayxr-common's shared browser.",
-      "**See the thumbnails in 3D.** A \"2D | 3D\" switch in the browser's top bar shows each tile as a stereo pair on a 3D display. The choice is remembered across launches; a fresh install starts in 2D.",
-      "Animated models are marked with a small round play badge, and each thumbnail sits on a backdrop tinted to that model's own colour, the same wall the viewer draws behind it.",
-      "In-app model browser on Android with the bundled samples, on displayxr-common's shared `displayxr::browser` (#212)",
-      "In-app model browser on Windows, macOS and Linux: Samples, Recent and your own folders, plus \"Other files...\" for the native file dialog; under a workspace controller the workspace's file dialog is still used (#216)",
-      "Round play badge on animated models (#212)",
-      "Thumbnails rendered on each model's own tinted backdrop (#212)",
-      "Stereo view-pair thumbnails and the \"2D | 3D\" grid switch, remembered across launches, default 2D (#217)"
     ],
     "looksMechanical": false
   },
