@@ -159,7 +159,7 @@ export const DISPLAY_MAKERS: MakerRole[] = [
   {
     who: "DisplayXR runtime",
     title: "Tracked views and the weave call",
-    text: "Takes the two eyes from the game, applies the tracked eye positions and off-axis projection, calls your plug-in at display rate, and drops to 2D on flat menus.",
+    text: "Takes the two eyes from the game, applies the tracked eye positions and off-axis projection, and calls your plug-in at display rate. When Play detects a flat screen, it asks the runtime to switch to 2D.",
   },
   {
     who: "Play",
@@ -177,7 +177,7 @@ export interface Milestone {
 export const TIMELINE: Milestone[] = [
   {
     when: "Now",
-    what: "DXR Play for Windows: an app that sets up Steam games with graphics-layer stereo for Direct3D 11 and 12. On Android: the native mod core, the first game's mod, the companion app.",
+    what: "DXR Play for Windows: an app that sets up Steam games, with engine stereo and graphics-layer stereo for Direct3D 11 and 12. On Android: the native mod core, the first game's mod, the companion app.",
     status: "live",
   },
   {
@@ -209,9 +209,9 @@ export const ROUTES: PlayRoute[] = [
     text: "Our versions of DXVK and vkd3d-proton sit next to the game's executable and render each draw again for the second eye. Works with Direct3D 11 and 12 games on any engine; lighting and screen effects can be wrong in the second eye, and each title needs a profile.",
   },
   {
-    name: "Engine stereo (planned)",
+    name: "Engine stereo",
     slug: "engine",
-    text: "A small DisplayXR library drives the stereo mode built into the game engine, so the engine draws both eyes with its own lighting at close to native cost. For Unreal Engine 4 and 5 titles, Windows first; not in a release yet.",
+    text: "A small DisplayXR library drives the stereo mode built into the game engine, so the engine draws both eyes with its own lighting. In DXR Play for Windows, for some Unreal Engine games.",
   },
   {
     name: "Native mod",
@@ -235,9 +235,9 @@ export interface PipelineStage {
 
 export const PIPELINE: PipelineStage[] = [
   { n: "01", title: "Your game", text: "Direct3D 11 and 12 games installed through Steam. Native Android games." },
-  { n: "02", title: "Stereo producer", text: "Every geometry pass rendered from two eye positions; screen-space effects carried per eye. Not a depth reprojection." },
-  { n: "03", title: "Hand-off", text: "An OpenXR session on the game’s own device, a side-by-side bridge, or the companion app on Android." },
-  { n: "04", title: "DisplayXR runtime", text: "Tracked eyes, off-axis views, late weave at display rate, automatic 2D on flat menus.", highlight: true },
+  { n: "02", title: "Stereo producer", text: "Each eye is drawn from its own position, by the game’s engine or by the graphics layer. Not a depth reprojection." },
+  { n: "03", title: "Hand-off", text: "An OpenXR session on the game’s own device, a side-by-side bridge, or the companion app on Android. Play also asks the runtime to switch the display to 2D on flat screens." },
+  { n: "04", title: "DisplayXR runtime", text: "Tracked eyes, off-axis views, late weave at display rate.", highlight: true },
   { n: "05", title: "Your display", text: "The display’s own plug-in weaves the pair, pixel-exact. Any vendor that ships a plug-in." },
 ];
 
@@ -269,7 +269,7 @@ export const GAMES: GameRow[] = [
   {
     game: "Steam app 414340",
     systems: "Windows",
-    route: "Graphics-layer stereo, Direct3D 12 or 11",
+    route: "Engine stereo on Direct3D 12, graphics-layer stereo on Direct3D 11",
     status: "tested",
     statusLabel: "Tested with v0.1.3",
     notes: "Direct3D 12 is its normal route. Checked with captures and logs on one laptop; the release notes list its hardware.",
@@ -375,7 +375,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "What does DXR Play put in my game folder, and how do I remove it?",
-        a: "Graphics DLLs, a small configuration file and, for most games, a folder named dxr-bridge. The game's own program files are not changed. For Unreal games it can also set the render scale in the game's user settings, and some games get a Windows compatibility flag. Remove, in DXR Play, takes out what it added and puts back the files and settings it replaced. Two things stay: files someone else put in the dxr-bridge folder, and a setting that was changed since. Uninstalling DXR Play does the same for every game. Close your games first.",
+        a: "Graphics DLLs, a small configuration file and, for most games, a folder named dxr-bridge. The game's own program files are not changed. For Unreal games it can also set the render scale in the game's user settings, and some games get a Windows compatibility flag. Remove, in DXR Play, normally takes out what it added and puts back the files and settings it replaced. Two things stay: files someone else put in the dxr-bridge folder, and a setting that was changed since. If a file cannot be put back, a log lists it. Uninstalling DXR Play does the same for every game you set up from the same Windows account. Close your games first: while one of them is running, the uninstaller removes nothing.",
       },
       {
         q: "Will it get me banned?",
@@ -383,7 +383,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "Saves, achievements, cloud sync and the store overlay?",
-        a: "Saves, achievements and cloud sync are untouched; they never go through the graphics API. Turn the store's in-game overlay off for now: it draws into the frame before the weave and shows doubled. Overlays across the weave are an open item.",
+        a: "DXR Play does not change saves. Some games start without Steam's cloud sync and overlay. On Direct3D 12 games, DXR Play for Windows turns the Steam overlay off while you play. For other games, turn it off yourself if it shows doubled.",
       },
       {
         q: "Does a game that is not in the table work?",
