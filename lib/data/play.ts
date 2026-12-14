@@ -415,7 +415,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "What can I download today, and is it free?",
-        a: "DXR Play for Windows and the Android lane, both free. The compatibility tool for Steam on Linux and SteamOS is still in private preview. DXR Play is separate from the all-in-one DisplayXR installer, so download it from this page.",
+        a: "DXR Play for Windows and the Android lane, both free. The compatibility tool for Steam on Linux and SteamOS is still in private preview. Download DXR Play from this page, or tick it in the all-in-one DisplayXR installer for Windows: it is optional, off by default, and the installer downloads it when you tick it.",
       },
     ],
   },

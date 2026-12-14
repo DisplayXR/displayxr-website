@@ -92,10 +92,12 @@ export default function DownloadPage() {
         </details>
       </section>
 
-      {/* Games: Play ships its own installers per platform, not in this bundle */}
+      {/* Games: Play has its own downloads; the Windows bundle (2.9.62+) also offers DXR Play, unticked */}
       <p className="mt-10 text-sm text-text-secondary">
         Want existing games in 3D?{" "}
-        <a href="/play" className={link}>DisplayXR Play</a> installs on top of DisplayXR and has its own downloads.
+        <a href="/play" className={link}>DisplayXR Play</a> installs on top of DisplayXR. In the
+        Windows installer, DXR Play is an optional checkbox, off by default, and is downloaded when you tick it. The
+        Play page has separate downloads.
       </p>
 
       {/* Building apps? */}
