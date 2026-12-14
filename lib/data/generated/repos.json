@@ -149,6 +149,13 @@
     "archived": false
   },
   {
+    "name": "displayxr-dxvk",
+    "description": "Fork of DXVK with an opt-in stereo mode for D3D11, used by DisplayXR Play",
+    "url": "https://github.com/DisplayXR/displayxr-dxvk",
+    "topics": [],
+    "archived": false
+  },
+  {
     "name": "displayxr-extensions",
     "description": "OpenXR extension specs and headers for 3D displays",
     "url": "https://github.com/DisplayXR/displayxr-extensions",
@@ -262,6 +269,13 @@
     "archived": false
   },
   {
+    "name": "displayxr-play",
+    "description": "DXR Play: PC games you already own, in 3D on a DisplayXR display. Windows downloads.",
+    "url": "https://github.com/DisplayXR/displayxr-play",
+    "topics": [],
+    "archived": false
+  },
+  {
     "name": "displayxr-play-android",
     "description": "DisplayXR Play, Android lane: real two-eye stereo mods for native Android games, woven by the DisplayXR runtime. First game: Minecraft Bedrock.",
     "url": "https://github.com/DisplayXR/displayxr-play-android",
@@ -372,6 +386,13 @@
     "name": "displayxr-vendor-template",
     "description": "Vendor-neutral starter kit for a DisplayXR display-processor plug-in (no vendor SDK required).",
     "url": "https://github.com/DisplayXR/displayxr-vendor-template",
+    "topics": [],
+    "archived": false
+  },
+  {
+    "name": "displayxr-vkd3d-proton",
+    "description": "Fork of vkd3d-proton with an opt-in stereo mode for D3D12, used by DisplayXR Play",
+    "url": "https://github.com/DisplayXR/displayxr-vkd3d-proton",
     "topics": [],
     "archived": false
   },
