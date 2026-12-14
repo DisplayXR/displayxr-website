@@ -168,28 +168,23 @@
     {
       "id": "gauss_demo",
       "repo": "displayxr-demo-gaussiansplat",
-      "version": "1.31.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.31.1",
+      "version": "1.32.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRGaussianSplatSetup-1.31.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.1/DisplayXRGaussianSplatSetup-1.31.1.exe",
-          "size": 6854736
-        },
-        "macOS": {
-          "file": "DisplayXRGaussianSplat-1.31.1.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.1/DisplayXRGaussianSplat-1.31.1.pkg",
-          "size": 9647326
+          "file": "DisplayXRGaussianSplatSetup-1.32.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.0/DisplayXRGaussianSplatSetup-1.32.0.exe",
+          "size": 80379145
         },
         "Linux": {
-          "file": "displayxr-gaussiansplat_1.31.1_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.1/displayxr-gaussiansplat_1.31.1_amd64.deb",
-          "size": 6034920
+          "file": "displayxr-gaussiansplat_1.32.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.0/displayxr-gaussiansplat_1.32.0_amd64.deb",
+          "size": 79961468
         },
         "Android": {
-          "file": "DisplayXRGaussianSplat-1.31.1.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.1/DisplayXRGaussianSplat-1.31.1.apk",
-          "size": 7942087
+          "file": "DisplayXRGaussianSplat-1.32.0.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.0/DisplayXRGaussianSplat-1.32.0.apk",
+          "size": 36646316
         }
       }
     },

@@ -135,6 +135,20 @@
     "archived": false
   },
   {
+    "name": "displayxr-dxbc-spirv",
+    "description": "Companion fork of dxbc-spirv for DisplayXR Play's DXVK fork: adds a ViewIndex built-in",
+    "url": "https://github.com/DisplayXR/displayxr-dxbc-spirv",
+    "topics": [],
+    "archived": false
+  },
+  {
+    "name": "displayxr-dxil-spirv",
+    "description": "Companion fork of dxil-spirv for DisplayXR Play's vkd3d-proton fork: adds a per-eye position shift",
+    "url": "https://github.com/DisplayXR/displayxr-dxil-spirv",
+    "topics": [],
+    "archived": false
+  },
+  {
     "name": "displayxr-extensions",
     "description": "OpenXR extension specs and headers for 3D displays",
     "url": "https://github.com/DisplayXR/displayxr-extensions",
@@ -152,6 +166,20 @@
     "description": "DisplayXR display-processor plug-in for video glasses (head-tracked virtual screen)",
     "url": "https://github.com/DisplayXR/displayxr-glasses-plugin",
     "topics": [],
+    "archived": false
+  },
+  {
+    "name": "displayxr-godot",
+    "description": "Godot Engine plugin for DisplayXR",
+    "url": "https://github.com/DisplayXR/displayxr-godot",
+    "topics": [
+      "3d-display",
+      "displayxr",
+      "gdextension",
+      "godot",
+      "openxr",
+      "stereoscopic"
+    ],
     "archived": false
   },
   {

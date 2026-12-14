@@ -1,5 +1,27 @@
 [
   {
+    "id": "displayxr-demo-gaussiansplat@v1.32.0",
+    "repo": "displayxr-demo-gaussiansplat",
+    "tag": "v1.32.0",
+    "title": "v1.32.0",
+    "date": "2026-12-14",
+    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-unreal@v0.13.1",
+    "repo": "displayxr-unreal",
+    "tag": "v0.13.1",
+    "title": "DisplayXR v0.13.1",
+    "date": "2026-12-14",
+    "url": "https://github.com/DisplayXR/displayxr-unreal/releases/tag/v0.13.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-gaussiansplat@sample-splats-v1",
     "repo": "displayxr-demo-gaussiansplat",
     "tag": "sample-splats-v1",
@@ -662,19 +684,6 @@
     "looksMechanical": false
   },
   {
-    "id": "displayxr-demo-gaussiansplat@v1.30.0",
-    "repo": "displayxr-demo-gaussiansplat",
-    "tag": "v1.30.0",
-    "title": "v1.30.0",
-    "date": "2026-12-01",
-    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.30.0",
-    "prerelease": false,
-    "featureLines": [
-      "New DisplayXR v3 app icon and installer artwork. The app is now named **DXR Splat Viewer** (it was DisplayXR Gaussian Splat Demo). The Windows installer also adds a desktop shortcut."
-    ],
-    "looksMechanical": false
-  },
-  {
     "id": "displayxr-leia-conversion@v0.2.0",
     "repo": "displayxr-leia-conversion",
     "tag": "v0.2.0",
@@ -817,22 +826,6 @@
     "prerelease": false,
     "featureLines": [
       "**Controllers and styluses from any DisplayXR input provider reach Unreal apps.** The core module now creates an OpenXR action set, suggests bindings for `/interaction_profiles/khr/simple_controller` and, when the runtime advertises `XR_…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-unreal@v0.11.0",
-    "repo": "displayxr-unreal",
-    "tag": "v0.11.0",
-    "title": "DisplayXR v0.11.0",
-    "date": "2026-11-12",
-    "url": "https://github.com/DisplayXR/displayxr-unreal/releases/tag/v0.11.0",
-    "prerelease": false,
-    "featureLines": [
-      "**`DisplayXR.Hands.Debug 1` draws the tracked hand joints in both views (refs #70).** One sphere per joint at its radius, both hands (left cyan, right orange, grey while a hand holds its last pose), drawn from the world's post-actor tick…",
-      "**The plug-in publishes a release fence for the runtime to wait on (#62).** At every `xrReleaseSwapchainImage` that follows UE work it signals a fence from UE's main queue through UE's own RHI (`RHISignalManualFence`, enqueued after the …",
-      "**Hand tracking (Ultraleap / Leap Motion and any other source the runtime serves) through standard OpenXR `XR_EXT_hand_tracking`, exposed as Unreal's `IHandTracker` modular feature (device type `\"DisplayXR\"`).** The session probes and en…",
-      "`Scripts/tests/pose_math_test.cpp` + a `pose-math-test` lint job: the OpenXR <-> UE pose conversion and the `XrPosef` helpers now live in a UE-free header (`Source/DisplayXRCore/Private/Native/dxr_pose_math.h`) and are checked with a bar…"
     ],
     "looksMechanical": false
   },
