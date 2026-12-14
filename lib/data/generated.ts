@@ -100,8 +100,17 @@ export interface PlayAndroidRelease {
   companion: { file: string; url: string } | null;
   games: PlayGameAsset[];
 }
+/** DXR Play for Windows: one signed setup exe per release. */
+export interface PlayWindowsRelease {
+  version: string | null;
+  releaseUrl: string;
+  releaseDate: string | null;
+  repoUrl: string;
+  installer: { file: string; url: string } | null;
+}
 export interface PlayGenerated {
   android: PlayAndroidRelease;
+  windows: PlayWindowsRelease;
 }
 
 export const components = componentsJson as ComponentRelease[];

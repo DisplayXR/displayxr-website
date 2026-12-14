@@ -13,12 +13,12 @@ import {
   PIPELINE,
   ROUTES,
   PLAY_PORTING_GUIDE,
-  PROFILE_SNIPPET,
   REPOS,
   RULES,
   SYSTEMS,
   TIMELINE,
   VENDOR_GUIDE,
+  type PlaySystem,
 } from "@/lib/data/play";
 import { DISCUSSIONS_URL, DOWNLOAD_HREF } from "@/lib/constants";
 import { socialMeta } from "@/components/apps/Product";
@@ -28,7 +28,17 @@ import type { ReactNode } from "react";
 // Versions and download links come from the synced release record; status,
 // notes per game are authored in lib/data/play.ts (the site's
 // generated-vs-authored split).
-const android = play.android;
+const { android, windows } = play;
+// The release behind each system that has one; Steam on Linux has none yet.
+const RELEASES: Record<PlaySystem["id"], { version: string | null; url?: string } | null> = {
+  steam: null,
+  windows: { version: windows.version, url: windows.installer?.url },
+  android: { version: android.version, url: android.companion?.url },
+};
+const REPO_VERSIONS: Record<string, string | null> = {
+  "displayxr-play": windows.version,
+  "displayxr-play-android": android.version,
+};
 const gameAsset = (slug?: string) => (slug ? android.games.find((g) => g.slug === slug) : undefined);
 
 const DESCRIPTION =
@@ -66,16 +76,16 @@ const H2 = ({ children }: { children: ReactNode }) => (
   </h2>
 );
 
-const Dot = ({ color }: { color: "green" | "yellow" | "gray" }) => {
-  const c = { green: "bg-success", yellow: "bg-warning", gray: "bg-text-secondary" }[color];
+const Dot = ({ color }: { color: "green" | "blue" | "yellow" | "gray" }) => {
+  const c = { green: "bg-success", blue: "bg-accent", yellow: "bg-warning", gray: "bg-text-secondary" }[color];
   return <span aria-hidden className={`inline-block h-2 w-2 rounded-full ${c}`} />;
 };
 
-const statusDot = { plays: "green", partial: "yellow", refused: "gray" } as const;
+const statusDot = { plays: "green", tested: "blue", partial: "yellow", refused: "gray" } as const;
 
 const Chip = ({ children, tone }: { children: ReactNode; tone: "green" | "yellow" }) => (
   <span
-    className={`rounded-full px-2.5 py-1 text-xs font-medium ${
+    className={`shrink-0 whitespace-nowrap rounded-full px-2.5 py-1 text-xs font-medium ${
       tone === "green" ? "bg-success/15 text-success" : "bg-warning/15 text-warning"
     }`}
   >
@@ -184,6 +194,7 @@ export default function PlayPage() {
           <div className="grid gap-5 md:grid-cols-3">
             {SYSTEMS.map((s) => {
               const live = s.status === "available";
+              const release = RELEASES[s.id];
               return (
                 <article
                   key={s.id}
@@ -194,7 +205,7 @@ export default function PlayPage() {
                   <div className="flex items-center justify-between gap-3">
                     <h3 className="text-xl font-semibold text-text-primary">{s.name}</h3>
                     <Chip tone={live ? "green" : "yellow"}>
-                      {live ? (android.version ? `Available · ${android.version}` : "Available") : "Preview"}
+                      {live ? (release?.version ? `Available · ${release.version}` : "Available") : "Preview"}
                     </Chip>
                   </div>
                   <p className="text-sm text-text-secondary">{s.how}</p>
@@ -205,7 +216,7 @@ export default function PlayPage() {
                   </ol>
                   <div className="mt-auto flex flex-wrap gap-2.5 pt-2">
                     <Button
-                      href={s.id === "android" && android.companion ? android.companion.url : s.primary.href}
+                      href={release?.url ?? s.primary.href}
                       variant={live ? "primary" : "secondary"}
                     >
                       {s.primary.label}
@@ -362,8 +373,8 @@ export default function PlayPage() {
               <p className="mb-6 text-text-secondary">
                 The vendor onboarding guide walks through the plug-in interface and the test
                 scenes; the Components page lists what already ships with DisplayXR. Display and
-                PC makers who want to run Play on a panel before the December release: start a
-                thread in Discussions and we take it from there.
+                PC makers who want to run Play on a panel: start a thread in Discussions and we
+                take it from there.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Button href={DISCUSSIONS_URL}>Display makers: talk to us</Button>
@@ -381,12 +392,12 @@ export default function PlayPage() {
           <Eyebrow>What plays today</Eyebrow>
           <H2>What plays, and how.</H2>
           <p className="mb-9 max-w-2xl text-lg leading-relaxed text-text-secondary">
-            Every game marked Plays or Partial was played in stereo by a person on a spatial display. A Refused row is a game Play turns off on purpose. A title is named only once a release carries it. Games with anti-cheat
-            or that need a headset are refused by the detector and listed as such.
+            Every game marked Plays or Partial was played in stereo by a person on a spatial display. A Refused row is a game Play turns off on purpose. Tested means checked with captures and logs on one PC. A title is named only once a release names it.
           </p>
           <div className="mb-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-text-primary/90">
             <span className="text-text-secondary">Legend:</span>
             <span className="inline-flex items-center gap-1.5"><Dot color="green" />Plays</span>
+            <span className="inline-flex items-center gap-1.5"><Dot color="blue" />Tested</span>
             <span className="inline-flex items-center gap-1.5"><Dot color="yellow" />Partial</span>
             <span className="inline-flex items-center gap-1.5"><Dot color="gray" />Refused</span>
           </div>
@@ -437,10 +448,9 @@ export default function PlayPage() {
           </div>
           <div className="mt-6 flex flex-wrap items-center gap-4">
             <Button variant="secondary" href={DISCUSSIONS_URL}>Report a game</Button>
-            <Button variant="secondary" href="#profiles">Share a profile</Button>
+            <Button variant="secondary" href="#profiles">Settings per game</Button>
             <p className="text-sm text-text-secondary">
-              Ten more titles are in the December run. Player reports go into the same table, marked
-              as community reports.
+              Player reports go into the same table, marked as community reports.
             </p>
           </div>
         </AnimateIn>
@@ -449,42 +459,19 @@ export default function PlayPage() {
       {/* S5 — Settings */}
       <Band id="profiles" className="bg-[#0b0c10]">
         <AnimateIn>
-          <div className="flex flex-wrap items-start gap-14">
-            <div className="min-w-0 flex-[1_1_440px]">
-              <Eyebrow>You stay in control</Eyebrow>
-              <H2>Three dials. Auto by default, yours on demand.</H2>
-              <p className="mb-7 text-lg leading-relaxed text-text-secondary">
-                Each game gets the same three controls, in the same overlay, on every system. The
-                defaults come from the per-game profile; anything you change is saved back into it
-                and can be shared.
-              </p>
-              <div className="flex flex-col gap-3.5">
-                {CONTROLS.map((c) => (
-                  <div key={c.key} className="flex gap-4 rounded-xl border border-border bg-[#0f0f12] p-4.5">
-                    <span className="pt-0.5 font-mono text-xs text-accent">{c.key}</span>
-                    <div>
-                      <h3 className="mb-1 text-base font-semibold text-text-primary">{c.title}</h3>
-                      <p className="text-sm text-text-secondary">{c.text}</p>
-                    </div>
-                  </div>
-                ))}
+          <Eyebrow>You stay in control</Eyebrow>
+          <H2>Settings for each game.</H2>
+          <p className="mb-9 max-w-2xl text-lg leading-relaxed text-text-secondary">
+            In DXR Play for Windows, you change a game&apos;s settings in the app&apos;s window. Which ones you get
+            depends on the game; depth and convergence are the usual ones. What you change is saved for that game.
+          </p>
+          <div className="grid gap-5 md:grid-cols-3">
+            {CONTROLS.map((c) => (
+              <div key={c.title} className="rounded-2xl border border-border bg-[#0f0f12] p-6">
+                <h3 className="mb-2 text-base font-semibold text-text-primary">{c.title}</h3>
+                <p className="text-sm text-text-secondary">{c.text}</p>
               </div>
-            </div>
-            <div className="flex min-w-0 flex-[1_1_440px] flex-col gap-3.5">
-              <div className="overflow-hidden rounded-2xl border border-border bg-[#0f0f12]">
-                <div className="flex items-center justify-between border-b border-border px-4 py-3 text-xs text-text-secondary">
-                  <span>profiles/414340.toml</span>
-                  <span>per-game profile, shared on GitHub</span>
-                </div>
-                <pre className="overflow-x-auto p-4.5 font-mono text-[13px] leading-relaxed text-text-primary/90">
-                  {PROFILE_SNIPPET}
-                </pre>
-              </div>
-              <p className="text-sm text-text-secondary">
-                Power users edit the pass section; everyone else never sees it. A submitted profile
-                is reviewed and lands in the table above as a community report.
-              </p>
-            </div>
+            ))}
           </div>
         </AnimateIn>
       </Band>
@@ -493,7 +480,7 @@ export default function PlayPage() {
       <Band>
         <AnimateIn>
           <Eyebrow>The rules</Eyebrow>
-          <H2>Four things we will not do.</H2>
+          <H2>Four ground rules.</H2>
           <div className="mt-11 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {RULES.map((r) => (
               <div key={r.title} className="rounded-2xl border border-border bg-surface p-6">
@@ -511,10 +498,10 @@ export default function PlayPage() {
           <div className="flex flex-wrap gap-14">
             <div className="min-w-0 flex-[1_1_440px]">
               <Eyebrow>Build with us</Eyebrow>
-              <H2>Port a game, submit a profile, fix a pass.</H2>
+              <H2>Port a game, report a game, fix a pass.</H2>
               <p className="mb-6 text-lg leading-relaxed text-text-secondary">
                 The porting guide explains the method behind every rule, with the measurements.
-                Profiles are plain text keyed by store app id. Graphics-layer stereo runs on
+                Graphics-layer stereo runs on
                 maintained forks of DXVK and vkd3d-proton.
               </p>
               <div className="flex flex-wrap gap-3">
@@ -531,7 +518,7 @@ export default function PlayPage() {
                       <span className="block text-[13px] text-text-secondary">{r.text}</span>
                     </span>
                     <Chip tone={r.status === "live" ? "green" : "yellow"}>
-                      {r.name === "displayxr-play-android" && android.version ? android.version : r.label}
+                      {REPO_VERSIONS[r.name] ?? r.label}
                     </Chip>
                   </>
                 );

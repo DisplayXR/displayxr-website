@@ -443,6 +443,30 @@ async function buildComponent(c, versions) {
 // newest non-draft release counts, prereleases included (the lane ships as
 // prereleases until M2), which is why this does not use /releases/latest.
 const PLAY_ANDROID_REPO = "displayxr-play-android";
+// DXR Play for Windows: one signed setup exe per release, published as "latest".
+const PLAY_WINDOWS_REPO = "displayxr-play";
+async function buildPlayWindows() {
+  let rel = null;
+  try {
+    const list = await api(`/repos/${ORG}/${PLAY_WINDOWS_REPO}/releases?per_page=10`);
+    rel =
+      (list || []).find(
+        (r) => !r.draft && !r.prerelease && (r.assets || []).some((a) => /^DXRPlaySetup-.*\.exe$/i.test(a.name)),
+      ) || null;
+  } catch (e) {
+    report(`${PLAY_WINDOWS_REPO}: releases`, e);
+  }
+  const exe = (rel?.assets || []).find((a) => /^DXRPlaySetup-.*\.exe$/i.test(a.name));
+  if (!exe) warn(`${PLAY_WINDOWS_REPO}: no release with a DXRPlaySetup-<version>.exe asset`);
+  return {
+    version: rel?.tag_name || null,
+    releaseUrl: rel?.html_url || `https://github.com/${ORG}/${PLAY_WINDOWS_REPO}/releases`,
+    releaseDate: (rel?.published_at || "").slice(0, 10) || null,
+    repoUrl: `https://github.com/${ORG}/${PLAY_WINDOWS_REPO}`,
+    installer: exe ? { file: exe.name, url: exe.browser_download_url } : null,
+  };
+}
+
 async function buildPlay() {
   let rel = null;
   try {
@@ -469,6 +493,7 @@ async function buildPlay() {
       companion,
       games,
     },
+    windows: await buildPlayWindows(),
   };
 }
 

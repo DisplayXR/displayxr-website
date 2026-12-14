@@ -1,6 +1,7 @@
 // DisplayXR Play: the games program page (/play). Hand-authored, like
 // lib/data/browser.ts. Game titles appear only once a public release carries
-// them (site rule); the PC titles are described until the December release.
+// them (site rule). DXR Play for Windows (v0.1.3, Dec 14, 2026) names only a Steam
+// app id in its notes, so the table does too.
 
 export type SystemStatus = "available" | "preview";
 
@@ -17,6 +18,9 @@ export interface PlaySystem {
   /** An extra line under the note, with a link (Android: Dolphin 3D). */
   more?: { text: string; label: string; href: string };
 }
+
+export const PLAY_WINDOWS_REPO = "https://github.com/DisplayXR/displayxr-play";
+export const PLAY_WINDOWS_RELEASES = `${PLAY_WINDOWS_REPO}/releases`;
 
 export const PLAY_ANDROID_REPO = "https://github.com/DisplayXR/displayxr-play-android";
 export const PLAY_ANDROID_RELEASES = `${PLAY_ANDROID_REPO}/releases`;
@@ -82,32 +86,21 @@ export const COMMUNITY_APPS: CommunityApp[] = [
 
 export const SYSTEMS: PlaySystem[] = [
   {
-    id: "steam",
-    name: "Play for Steam",
-    tagline: "Linux and SteamOS",
-    status: "preview",
-    how: "A Steam compatibility tool named “DisplayXR 3D”. Pick it in a game’s properties and the game starts in 3D; a detector chooses the route per title.",
-    steps: [
-      "Install DisplayXR for Linux.",
-      "Install the compatibility tool.",
-      "Game › Properties › Compatibility › DisplayXR 3D.",
-    ],
-    primary: { label: "Join the preview", href: "https://github.com/DisplayXR/displayxr-runtime/discussions" },
-    note: "Desktop mode today. Gaming Mode depends on the compositor presenting pixel-exact.",
-  },
-  {
     id: "windows",
-    name: "Play for Windows",
-    tagline: "Steam, Epic, GOG",
-    status: "preview",
-    how: "An installer places Play's graphics layer next to each game's executable and writes its profile. Unreal Engine 4 and 5 titles: engine stereo is planned, Windows first.",
+    name: "DXR Play for Windows",
+    tagline: "Windows 11, Steam games",
+    status: "available",
+    how: "An app that sets up the PC games you already own, one at a time, so they draw a second view for the other eye. For 64-bit Windows 11 and games installed through Steam.",
     steps: [
-      "Install DisplayXR for Windows.",
-      "Run the Play installer, pick your games.",
-      "Launch from your store as usual.",
+      "Set up your spatial display with DisplayXR. Play needs runtime 2.70.6 or later; its setup checks and offers to install it.",
+      "Run the DXR Play setup. It is signed by Leia, Inc., a founding member of DisplayXR.",
+      "Open DXR Play, choose a game, then Play in 3D. Start it from there each time.",
     ],
-    primary: { label: "Join the preview", href: "https://github.com/DisplayXR/displayxr-runtime/discussions" },
-    note: "Already using a ReShade side-by-side setup? Its DisplayXR backend is in review upstream.",
+    // The page swaps this for the setup's direct link and the version from
+    // lib/data/generated/play.json (synced from the repo's releases).
+    primary: { label: "Download for Windows", href: PLAY_WINDOWS_RELEASES },
+    secondary: { label: "Read the guide", href: PLAY_WINDOWS_REPO },
+    note: "Few games have a tested profile so far. Others may stay flat, show faults or not start. Games run at a lower frame rate than in 2D.",
   },
   {
     id: "android",
@@ -126,6 +119,20 @@ export const SYSTEMS: PlaySystem[] = [
     secondary: { label: "Install guide", href: PLAY_ANDROID_REPO },
     note: "First game: Minecraft Bedrock.",
     more: { text: "Also on Android: Dolphin 3D, based on the Dolphin emulator, and two emulators by AndrewGDX.", label: "Dolphin 3D", href: DOLPHIN_PAGE },
+  },
+  {
+    id: "steam",
+    name: "Play for Steam on Linux",
+    tagline: "Linux and SteamOS",
+    status: "preview",
+    how: "A Steam compatibility tool named “DisplayXR 3D”. Pick it in a game’s properties and the game starts in 3D; a detector chooses the route per title.",
+    steps: [
+      "Install DisplayXR for Linux.",
+      "Install the compatibility tool.",
+      "Game › Properties › Compatibility › DisplayXR 3D.",
+    ],
+    primary: { label: "Join the preview", href: "https://github.com/DisplayXR/displayxr-runtime/discussions" },
+    note: "Desktop mode today. Gaming Mode depends on the compositor presenting pixel-exact.",
   },
 ];
 
@@ -152,12 +159,12 @@ export const DISPLAY_MAKERS: MakerRole[] = [
   {
     who: "DisplayXR runtime",
     title: "Tracked views and the weave call",
-    text: "Takes the two eyes from the game, applies the tracked eye positions and off-axis projection, calls your plug-in at display rate, and drops to 2D on flat menus.",
+    text: "Takes the two eyes from the game, applies the tracked eye positions and off-axis projection, and calls your plug-in at display rate. When Play detects a flat screen, it asks the runtime to switch to 2D.",
   },
   {
     who: "Play",
     title: "The games",
-    text: "Graphics-layer stereo, the detector, per-game profiles and installers, maintained in the open. A title that plays on one display plays on every display with a plug-in.",
+    text: "Graphics-layer stereo, the detector, per-game profiles and installers. A title that plays on one display plays on every display with a plug-in.",
   },
 ];
 
@@ -170,12 +177,12 @@ export interface Milestone {
 export const TIMELINE: Milestone[] = [
   {
     when: "Now",
-    what: "Android lane available: the native mod core, the first game's mod, the companion app.",
+    what: "DXR Play for Windows: an app that sets up Steam games, with engine stereo and graphics-layer stereo for Direct3D 11 and 12. On Android: the native mod core, the first game's mod, the companion app.",
     status: "live",
   },
   {
     when: "Next",
-    what: "Public PC release: the Steam compatibility tool for Linux, the Windows installer, graphics-layer stereo for Direct3D 11 and 12, and profiles for the titles of the December run.",
+    what: "The Steam compatibility tool for Linux and SteamOS, now in private preview, and tested profiles for more Windows games.",
     status: "next",
   },
   {
@@ -202,9 +209,9 @@ export const ROUTES: PlayRoute[] = [
     text: "Our versions of DXVK and vkd3d-proton sit next to the game's executable and render each draw again for the second eye. Works with Direct3D 11 and 12 games on any engine; lighting and screen effects can be wrong in the second eye, and each title needs a profile.",
   },
   {
-    name: "Engine stereo (planned)",
+    name: "Engine stereo",
     slug: "engine",
-    text: "A small DisplayXR library drives the stereo mode built into the game engine, so the engine draws both eyes with its own lighting at close to native cost. For Unreal Engine 4 and 5 titles, Windows first; not in a release yet.",
+    text: "A small DisplayXR library drives the stereo mode built into the game engine, so the engine draws both eyes with its own lighting. In DXR Play for Windows, for some Unreal Engine games.",
   },
   {
     name: "Native mod",
@@ -227,14 +234,15 @@ export interface PipelineStage {
 }
 
 export const PIPELINE: PipelineStage[] = [
-  { n: "01", title: "Your game", text: "Direct3D 11 and 12 titles from any store. Unreal Engine 4 and 5 titles. Native Android games." },
-  { n: "02", title: "Stereo producer", text: "Every geometry pass rendered from two eye positions; screen-space effects carried per eye. Not a depth reprojection." },
-  { n: "03", title: "Hand-off", text: "An OpenXR session on the game’s own device, a side-by-side bridge, or the companion app on Android." },
-  { n: "04", title: "DisplayXR runtime", text: "Tracked eyes, off-axis views, late weave at display rate, automatic 2D on flat menus.", highlight: true },
+  { n: "01", title: "Your game", text: "Direct3D 11 and 12 games installed through Steam. Native Android games." },
+  { n: "02", title: "Stereo producer", text: "Each eye is drawn from its own position, by the game’s engine or by the graphics layer. Not a depth reprojection." },
+  { n: "03", title: "Hand-off", text: "An OpenXR session on the game’s own device, a side-by-side bridge, or the companion app on Android. Play also asks the runtime to switch the display to 2D on flat screens." },
+  { n: "04", title: "DisplayXR runtime", text: "Tracked eyes, off-axis views, late weave at display rate.", highlight: true },
   { n: "05", title: "Your display", text: "The display’s own plug-in weaves the pair, pixel-exact. Any vendor that ships a plug-in." },
 ];
 
-export type GameStatus = "plays" | "partial" | "refused";
+/** "tested": checked with captures and logs on one PC, not a person's play report. */
+export type GameStatus = "plays" | "tested" | "partial" | "refused";
 
 export interface GameRow {
   game: string;
@@ -259,9 +267,17 @@ export const GAMES: GameRow[] = [
     notes: "Shadows, fog, sky, hand and HUD correct in both eyes.",
   },
   {
+    game: "Steam app 414340",
+    systems: "Windows",
+    route: "Engine stereo on Direct3D 12, graphics-layer stereo on Direct3D 11",
+    status: "tested",
+    statusLabel: "Tested with v0.1.3",
+    notes: "Direct3D 12 is its normal route. Checked with captures and logs on one laptop; the release notes list its hardware.",
+  },
+  {
     game: "Unreal 4 action title",
     unnamed: true,
-    systems: "Steam on Linux · Windows",
+    systems: "Steam on Linux",
     route: "Graphics-layer stereo, Direct3D 11, in-process OpenXR",
     status: "plays",
     statusLabel: "Plays (preview)",
@@ -287,41 +303,26 @@ export const GAMES: GameRow[] = [
   },
 ];
 
+// What DXR Play for Windows v0.1.3 does. It has no in-game keys or overlay and
+// no way to share a profile (dxr-play, Dec 14, 2026): don't list those as shipped.
 export const CONTROLS = [
   {
-    key: "F1",
     title: "Depth",
-    text: "How far apart the two eyes are, as a percentage of your real eye distance. 100 % is life-size; most people settle between 60 and 120.",
+    text: "How far apart the two eyes are. Less is gentler on the eyes; more gives the scene a stronger shape.",
   },
   {
-    key: "F2",
-    title: "Screen distance",
-    text: "What sits at the glass. Auto follows the scene: the camera is converged, never the picture shifted, so edges stay put and the HUD stays on screen. Switch to manual to pin it.",
+    title: "Convergence",
+    text: "What sits at the glass. Nearer things come out of the screen, farther things go behind it.",
   },
   {
-    key: "F3",
-    title: "3D on or off",
-    text: "Flat menus and cutscenes drop to 2D on their own. One key forces 2D when you want it, or brings 3D back.",
+    title: "Play or Remove",
+    text: "Play in 3D sets the game up the first time, then starts it. Remove takes 3D out of that one game.",
   },
 ];
 
-export const PROFILE_SNIPPET = `# store app id, never a trademark
-[game]
-route        = "layer"        # layer | engine | native
-api          = "d3d11"        # d3d11 | d3d12 (graphics-layer stereo)
-render_scale = 0.5            # engine render scale for this title
-
-[stereo]
-depth        = 100            # % of eye distance, F1 in game
-convergence  = "auto"         # auto | <meters>, F2 in game
-auto_2d      = true           # flat menus and cutscenes
-
-[passes]
-ssr          = "layer-select" # fixes the reflection pass per eye`;
-
 export const RULES = [
   { title: "No depth tricks", text: "Two rendered views or nothing. No reprojection from a depth buffer, no SteamVR in the chain." },
-  { title: "No anti-cheat games", text: "Single-player titles only. The detector refuses the rest so you never risk an account." },
+  { title: "Anti-cheat stays blocked", text: "DXR Play blocks 3D for games where it finds anti-cheat. Leave that on: allowing one can get your account banned. It can miss one, so don't use it with online games that ban modified files." },
   { title: "No game assets or code", text: "You own the game and install it from its store. Play only hooks the graphics API inside the process." },
   { title: "No vendor lock", text: "Play talks to the DisplayXR runtime only. Any display with a plug-in gets the same games." },
 ];
@@ -330,15 +331,16 @@ export interface PlayRepo {
   name: string;
   text: string;
   href?: string;
-  status: "live" | "december";
+  status: "live" | "preview";
   label: string;
 }
 
 export const REPOS: PlayRepo[] = [
   { name: "displayxr-play-android", text: "Native mod core, the first game’s mod, the companion app", href: PLAY_ANDROID_REPO, status: "live", label: "v0.6.4" },
   { name: "dolphin", text: "Dolphin 3D for Android: a GPL-2.0+ fork of Dolphin with a DisplayXR output", href: DOLPHIN_PAGE, status: "live", label: DOLPHIN_VERSION },
-  { name: "displayxr-play", text: "Compatibility tool, detector, bridge, profiles, Windows installer", status: "december", label: "December" },
-  { name: "displayxr-dxvk · displayxr-vkd3d-proton", text: "Graphics-layer stereo for Direct3D 11 and 12", status: "december", label: "December" },
+  { name: "displayxr-play", text: "DXR Play for Windows: the signed setup, its guide and issues. The app's own source will follow here", href: PLAY_WINDOWS_REPO, status: "live", label: "v0.1.3" },
+  { name: "displayxr-dxvk", text: "Graphics-layer stereo for Direct3D 11", href: "https://github.com/DisplayXR/displayxr-dxvk", status: "live", label: "Source" },
+  { name: "displayxr-vkd3d-proton", text: "Graphics-layer stereo for Direct3D 12", href: "https://github.com/DisplayXR/displayxr-vkd3d-proton", status: "live", label: "Source" },
 ];
 
 // FAQ, grouped by who asks. Built Nov 11, 2026 from four persona question
@@ -361,7 +363,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     items: [
       {
         q: "Is my DirectX game now running on Vulkan?",
-        a: "Yes, with graphics-layer stereo. It uses our versions of DXVK and vkd3d-proton, the open-source layers that implement Direct3D 11 and 12 on top of Vulkan and that Proton uses on Linux. On Windows the installer puts their DLLs next to the game's executable; the game keeps calling Direct3D and the layer runs it through your GPU's Vulkan driver. That is where the second eye is rendered, and it is why the same layer works on Windows, on Linux and inside the Android container.",
+        a: "Yes, with graphics-layer stereo. It uses our versions of DXVK and vkd3d-proton, the open-source layers that implement Direct3D 11 and 12 on top of Vulkan and that Proton uses on Linux. On Windows, DXR Play puts their DLLs next to the game's executable; the game keeps calling Direct3D and the layer runs it through your GPU's Vulkan driver. That is where the second eye is rendered, and it is why the same layer works on Windows, on Linux and inside the Android container.",
       },
       {
         q: "Why a Direct3D-on-Vulkan layer instead of hooking Direct3D?",
@@ -372,48 +374,48 @@ export const FAQ_GROUPS: FaqGroup[] = [
         a: "No. Those guess a second view from one picture and a depth buffer. Play renders the second view. Objects have real sides, reflections and shadows match per eye, and nothing smears at edges.",
       },
       {
-        q: "What does the installer put in my game folder, and how do I remove it?",
-        a: "A few DLLs with Direct3D's file names, a configuration file and the game's profile. Nothing in the game's own files changes. Remove the game from the Play installer, or delete those files, and the game is back to stock; a store's file verification leaves them alone because they are extra files, not modified ones.",
+        q: "What does DXR Play put in my game folder, and how do I remove it?",
+        a: "Graphics DLLs, a small configuration file and, for most games, a folder named dxr-bridge. The game's own program files are not changed. For Unreal games it can also set the render scale in the game's user settings, and some games get a Windows compatibility flag. Remove, in DXR Play, normally takes out what it added and puts back the files and settings it replaced. Two things stay: files someone else put in the dxr-bridge folder, and a setting that was changed since. If a file cannot be put back, a log lists it. Uninstalling DXR Play does the same for every game you set up from the same Windows account. Close your games first: while one of them is running, the uninstaller removes nothing.",
       },
       {
         q: "Will it get me banned?",
-        a: "Play is for single-player titles. Before a game starts, the detector looks for anti-cheat components and turns 3D off if it finds any, so the layer is never loaded into a protected process. A game with an online mode but no anti-cheat starts normally; Play changes nothing in the game's data or memory, only how its frames are rendered.",
+        a: "It can happen with online games. DXR Play adds files next to the game, and an anti-cheat system can treat that as cheating. It blocks 3D for games where it finds a known anti-cheat system; leave that on, because allowing one can get your account banned. It can miss one, so don't use DXR Play with online games that ban modified files. Use it for single-player games.",
       },
       {
         q: "Saves, achievements, cloud sync and the store overlay?",
-        a: "Saves, achievements and cloud sync are untouched; they never go through the graphics API. Turn the store's in-game overlay off for now: it draws into the frame before the weave and shows doubled. Overlays across the weave are an open item.",
+        a: "DXR Play does not change saves. Some games start without Steam's cloud sync and overlay. On Direct3D 12 games, DXR Play for Windows turns the Steam overlay off while you play. For other games, turn it off yourself if it shows doubled.",
       },
       {
         q: "Does a game that is not in the table work?",
-        a: "Usually the detector can route it: Direct3D 11 and 12 titles get graphics-layer stereo with default settings (engine stereo for Unreal Engine 4 and 5 titles is planned, Windows first), and anything on another graphics API or with anti-cheat is turned off. Whether the result looks right is what the table records, so try it and report; a report with a captured eye pair becomes a row in the table, marked as a community report.",
+        a: "It may, but few games have a tested profile so far. You can try Direct3D 11 and 12 games from your Steam library; others may stay flat, show faults or not start. If that happens, choose Remove in DXR Play, and report it on the displayxr-play repository with the Steam app id, your graphics card and driver version.",
       },
       {
         q: "Does 3D break when the game updates?",
-        a: "Rarely. The layer carries no per-game shader fixes that a patch could break; what it recognizes is the engine's camera data, which changes with engine versions, not game patches. Your profile keeps its depth and screen-distance settings across updates. A new engine version can need a new recognition rule, which lands in the layer once for all titles on that engine.",
+        a: "Rarely. The layer carries no per-game shader fixes that a patch could break; what it recognizes is the engine's camera data, which changes with engine versions, not game patches. Your own settings for a game are kept in your Windows user profile, not in the game folder. A new engine version can need a new recognition rule, which lands in the layer once for all titles on that engine.",
       },
       {
-        q: "Can I turn it off or down while playing?",
-        a: "Yes. One key switches between 3D and 2D without leaving the game; another sets depth as a percentage of your eye distance. Depth is capped by a comfort zone by default, so the scene never asks your eyes for more than a desk-distance display is comfortable with, and flat menus and cutscenes drop to 2D on their own. The controls are keyboard keys in the preview; a controller binding is not built yet.",
+        q: "Can I change the depth?",
+        a: "Yes, in the DXR Play window: each game has its own settings, usually with depth and convergence among them. They are saved for that game. DXR Play for Windows has no in-game keys or overlay yet.",
       },
       {
         q: "Do DLSS, FSR, frame generation, ray tracing and HDR work?",
-        a: "Each eye gets its own camera, which is what temporal upscalers need, but none of them has been tested in stereo yet. Ray tracing is off by default on the Direct3D 12 route, and HDR output is not part of the preview. Report what you see and it goes in the table for that title.",
+        a: "Each eye gets its own camera, which is what temporal upscalers need, but none of them has been tested in stereo yet. Ray tracing is off by default on the Direct3D 12 route, and HDR output is not supported. Report what you see.",
       },
       {
         q: "Which stores?",
-        a: "Any store that installs the game as plain files: Steam, Epic, GOG and the like. Games installed by the Xbox app into its protected folders cannot take a file next to the executable, so they are not supported today.",
+        a: "Steam only for now. DXR Play lists the games in your Steam library.",
       },
       {
         q: "Does it work with my ReShade setup?",
-        a: "Yes on Windows once the DisplayXR backend of the side-by-side add-on is merged upstream: your existing side-by-side source then weaves through DisplayXR. For real stereo, use the Play installer.",
+        a: "Yes on Windows once the DisplayXR backend of the side-by-side add-on is merged upstream: your existing side-by-side source then weaves through DisplayXR. For real stereo, use DXR Play.",
       },
       {
         q: "Which displays?",
         a: "Any display with a DisplayXR plug-in, with or without glasses. The DisplayXR runtime and the display plug-in come from the Download page; Play adds the games on top.",
       },
       {
-        q: "What is the preview today, and is it free?",
-        a: "Nothing to download on PC yet: the PC side is in private preview, and its public release will be dated on this page. Until then, the preview is the Discussions thread where people running it on panels report results. The Android lane is free and downloadable now.",
+        q: "What can I download today, and is it free?",
+        a: "DXR Play for Windows and the Android lane, both free. The compatibility tool for Steam on Linux and SteamOS is still in private preview. DXR Play is separate from the all-in-one DisplayXR installer, so download it from this page.",
       },
     ],
   },
@@ -441,8 +443,8 @@ export const FAQ_GROUPS: FaqGroup[] = [
         a: "Those are fine. The detector reads the store's VR-only flag, not VR-supported. A game that ships flat and VR in one app starts flat and takes the normal route.",
       },
       {
-        q: "How do I make and share a profile?",
-        a: "Change the three controls in the game; they are saved into the game's profile, a plain-text file keyed by the store app id. Post it in Discussions today; once the profiles repository is public, open a pull request. A profile needs a captured eye pair or a person's report to be listed as a community report.",
+        q: "Can I share my settings for a game?",
+        a: "Not from the app yet. On Windows, your settings are in a plain-text file per game, %APPDATA%\\DisplayXR\\Play\\games\\<appid>.conf, and you can post it in Discussions.",
       },
     ],
   },
@@ -451,19 +453,19 @@ export const FAQ_GROUPS: FaqGroup[] = [
     items: [
       {
         q: "Which licenses, and may we bundle it?",
-        a: "The DisplayXR runtime and the Android lane are under the Boost Software License 1.0. Our versions of DXVK and vkd3d-proton keep their upstream licenses: zlib for DXVK (Direct3D 11) and LGPL-2.1 for vkd3d-proton (Direct3D 12). All of them permit bundling and preinstallation; the LGPL layer ships with its source offer.",
+        a: "The DisplayXR runtime, the Android lane and DXR Play's own files are under the Boost Software License 1.0. Our versions of DXVK and vkd3d-proton keep their upstream licenses: zlib for DXVK (Direct3D 11) and LGPL-2.1 for vkd3d-proton (Direct3D 12). All of them permit bundling and preinstallation; the LGPL layer ships with its source offer.",
       },
       {
         q: "Who maintains graphics-layer stereo, and what if the project stops?",
-        a: "The DisplayXR project maintains them in the open, as it does the runtime. Everything is open source under permissive licenses, so a display maker can carry them on without asking anyone.",
+        a: "The DisplayXR project maintains them in the open, as it does the runtime. Their source is public under open-source licenses, so a display maker can carry them on without asking anyone.",
       },
       {
         q: "How is a title tested, and can we curate our own list?",
-        a: "A title is listed as playing when a person has played it in stereo on a spatial display and the result is recorded with a captured eye pair; community reports are marked as such. A display maker can ship its own default profiles and its own list with a device; the project's table stays the shared one, and a title that plays on one display plays on every display with a plug-in.",
+        a: "A title is listed as playing when a person has played it in stereo on a spatial display and the result is recorded with a captured eye pair; community reports are marked as such. Tested means checked with captures and logs on one PC. A display maker can ship its own default profiles and its own list with a device; the project's table stays the shared one, and a title that plays on one display plays on every display with a plug-in.",
       },
       {
         q: "What does it cost?",
-        a: "Nothing. The software is free and open source, and the project has no membership or fee.",
+        a: "Nothing. The software is free, and the project has no membership or fee.",
       },
     ],
   },
@@ -502,10 +504,6 @@ export const FAQ_GROUPS: FaqGroup[] = [
       {
         q: "Why no titles and no performance numbers on the page?",
         a: "Titles are named only once a public release carries them, so the page never claims a compatibility a release does not deliver. Performance depends on the game, the GPU and the render scale, so it is recorded per title in the compatibility table rather than quoted as a headline.",
-      },
-      {
-        q: "Why do some repositories say December?",
-        a: "The PC side runs on the maintainers' machines and goes public with the first PC release, when its profiles and layers can be used without hand-holding. The Android lane is public today.",
       },
     ],
   },

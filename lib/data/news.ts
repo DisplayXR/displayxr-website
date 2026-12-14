@@ -107,6 +107,16 @@ export const NEWS_KIND_LABELS: Record<NewsKind, string> = {
  */
 export const NEWS: NewsItem[] = [
   {
+    id: "dxr-play-windows",
+    date: "2026-12-14",
+    kind: "product",
+    tier: "banner",
+    headline: "DXR Play for Windows: PC games you own, in 3D",
+    blurb:
+      "The first public release of DXR Play sets up games from your Steam library, one at a time, so they draw a second view for the other eye, and the DisplayXR runtime shows both on a spatial display. For 64-bit Windows 11 and Direct3D 11 and 12 games. Few games have a tested profile so far; others may stay flat, show faults or not start. Free, with a signed setup.",
+    href: "https://github.com/DisplayXR/displayxr-play/releases/tag/v0.1.3",
+  },
+  {
     id: "pelagia-made-by-asking",
     date: "2026-12-12",
     kind: "demo",

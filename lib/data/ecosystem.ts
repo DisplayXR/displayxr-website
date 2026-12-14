@@ -107,6 +107,15 @@ export const ecosystemRepos: EcosystemRepo[] = [
     status: "early",
   },
   {
+    name: "displayxr-play",
+    repo: "DisplayXR/displayxr-play",
+    description:
+      "DXR Play for Windows: an app that sets up PC games you already own, from your Steam library, so they draw a second view for the other eye. Signed setup, Windows 11.",
+    url: "https://github.com/DisplayXR/displayxr-play",
+    category: "apps",
+    status: "early",
+  },
+  {
     name: "displayxr-play-android",
     repo: "DisplayXR/displayxr-play-android",
     description:
