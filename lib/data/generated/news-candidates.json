@@ -82,15 +82,38 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-installer@v2.9.61",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.61",
+    "title": "DisplayXR v2.9.61",
+    "date": "2026-12-14",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.61",
+    "prerelease": false,
+    "featureLines": [
+      "**Hand tracking with Ultraleap.** The DisplayXR Dashboard now downloads Ultraleap's tracking software from Ultraleap, shows the progress, starts its installer and sets up hand tracking for your 3D display. There are no manual steps in a …",
+      "**Convert in DXR Browser recovers by itself.** If a conversion was refused because the converter was still starting, it now starts again on its own.",
+      "**3D Model Builder.** The Dashboard picks the right model for your PC. Research models, and models you have just built, work without a restart.",
+      "**DXR Browser 1.14.6.** Explore also works on pages opened from your PC.",
+      "**New Splat viewer 1.32.1 and Model Viewer 0.45.1**, with a better first view of the models.",
+      "**LeiaSR set up for you.** On a PC without LeiaSR, setup now installs LeiaSR 1.39.1 from GitHub.",
+      "**Full Changelog**: https://github.com/DisplayXR/displayxr-installer/compare/v2.9.60...v2.9.61"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-runtime@v2.76.4",
     "repo": "displayxr-runtime",
     "tag": "v2.76.4",
-    "title": "v2.76.4",
+    "title": "DisplayXR Runtime v2.76.4",
     "date": "2026-12-14",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.4",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "Convert to 3D in the DisplayXR Browser works on the first click again after a long idle time, and the DisplayXR Dashboard needs fewer manual steps to set up 3D models and hand tracking.",
+      "**Dashboard, 3D model builder:** where a model comes in several builds, the one that fits this PC is chosen automatically and marked \"Recommended for this PC\". The rest are under \"Other models\". A model you have just built is used withou…",
+      "**Dashboard, DXR Ultraleap Hands (Windows):** if Ultraleap's tracking software is missing, you can now download it from Ultraleap and install it from the component's row. You accept Ultraleap's licence in its own installer. DXR Ultraleap…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-unity@v2.41.0",
@@ -324,17 +347,6 @@
       "macOS: a window showing 3D can be dragged without the 3D picture stuttering. Hold Option while dragging for the normal macOS drag."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.58",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.58",
-    "title": "DisplayXR v2.9.58",
-    "date": "2026-12-10",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.58",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-leia-plugin@v2.31.3",
