@@ -81,6 +81,14 @@ with `mode: "buffer"` is posted by the site itself:
   with link facets and an `app.bsky.embed.video` embed → `reply_texts` as a thread
   (`reply.root` / `reply.parent`). The bsky.app URL lands in `posted.bluesky` and the
   history. The cron also syncs Buffer's status for scheduled posts.
+- **Retries:** a failure before `posting` (login, video fetch, upload, processing) left
+  no post, so the cron tries again with a fresh upload: 7 retries over about 4 hours
+  (`lib/social/retry.ts`), then `error`. `direct.bluesky` holds `attempts` and `retry_at`.
+- **Retry Bluesky** (admin only) shows on a post in `error` that never reached
+  `posting`. It only sets Bluesky back to `pending`; Buffer's channels are not touched.
+- **Posted by hand:** before uploading, the site looks in the account for a post with the
+  same text made since the day before the publish time. If there is one, it links that
+  post and does not post again.
 - **No double posts:** `state: "posting"` is saved before the first createRecord. A
   failure after that becomes `error` with "check Bluesky before retrying" and is never
   retried automatically. Errors show per channel (`buffer.errors.bluesky`).

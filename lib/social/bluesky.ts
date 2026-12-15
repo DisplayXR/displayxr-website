@@ -188,6 +188,21 @@ export async function createPost(
   });
 }
 
+// A post with this exact text made since `since`, read from the account's own
+// repo (no search index lag). Catches a post someone made by hand.
+export async function findPost(s: Session, text: string, since: number): Promise<StrongRef | null> {
+  const norm = (t: string) => t.replace(/\s+/g, " ").trim();
+  const r = await xrpc<{ records: { uri: string; cid: string; value: { text?: string; createdAt?: string; reply?: unknown } }[] }>(
+    s.pds,
+    "com.atproto.repo.listRecords",
+    { get: true, query: { repo: s.did, collection: "app.bsky.feed.post", limit: "50" } },
+  );
+  const hit = r.records.find(
+    (x) => !x.value.reply && norm(x.value.text ?? "") === norm(text) && Date.parse(x.value.createdAt ?? "") >= since,
+  );
+  return hit ? { uri: hit.uri, cid: hit.cid } : null;
+}
+
 export function postUrl(handle: string, uri: string): string {
   const rkey = uri.split("/").pop();
   return `https://bsky.app/profile/${handle}/post/${rkey}`;

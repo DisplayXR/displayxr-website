@@ -6,6 +6,7 @@ import { auth, isAdmin, isAllowed } from "@/lib/auth";
 import { bufferChannels, bufferConfigured, createScheduledPost } from "@/lib/social/buffer";
 import { blueskyConfigured, graphemes } from "@/lib/social/bluesky";
 import { removeBluesky } from "@/lib/social/direct";
+import { canRetryBluesky } from "@/lib/social/retry";
 import { getPackage, savePackage, seedMode } from "@/lib/social/store";
 import { pacificLocalToIso } from "@/lib/social/time";
 import { DIRECT, type Channel, type HistoryEntry, type Package } from "@/lib/social/types";
@@ -16,7 +17,7 @@ import { DIRECT, type Channel, type HistoryEntry, type Package } from "@/lib/soc
 //
 // Reviewer-allowed: saveEdits, requestChanges (and only on posts David has not
 // approved yet). Admin-only: approveAndSchedule, dropPost, markPosted,
-// removeFromBluesky, i.e. everything that schedules, publishes or removes.
+// retryBluesky, removeFromBluesky, i.e. everything that schedules, publishes or removes.
 async function requireLogin(): Promise<{ login: string; admin: boolean }> {
   const session = await auth();
   const login = session?.user?.login;
@@ -261,6 +262,20 @@ export async function markPosted(form: FormData) {
     { at: new Date().toISOString(), by: login, action: `marked posted on ${ch}`, note: url || undefined },
   );
   back(p.id, "msg", `Marked posted on ${ch}`);
+}
+
+// Put a Bluesky post that failed before anything was posted back in the cron's
+// queue. Only Bluesky's state changes: no caption, time or Buffer channel.
+export async function retryBluesky(form: FormData) {
+  const { login, p } = await load(form, "admin");
+  if (!canRetryBluesky(p)) back(p.id, "err", "Bluesky can't be retried for this post: it is not in error, or a post may already exist");
+  const errors = { ...(p.buffer.errors ?? {}) };
+  delete errors.bluesky;
+  await savePackage(
+    { ...p, direct: { ...(p.direct ?? {}), bluesky: { state: "pending" } }, buffer: { ...p.buffer, errors } },
+    { at: new Date().toISOString(), by: login, action: "retry Bluesky" },
+  );
+  back(p.id, "msg", "Bluesky will be tried again within about 5 minutes");
 }
 
 export async function removeFromBluesky(form: FormData) {

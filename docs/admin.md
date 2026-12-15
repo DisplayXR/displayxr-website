@@ -18,7 +18,7 @@ ever get a session. There are two lists and two roles:
 | **reviewer** | `REVIEWER_LOGINS` | Sign in, see `/admin` and `/admin/social`, open posts, edit captions and the publish time (`saveEdits`) and ask for changes (`requestChanges`), on posts David has not approved yet. |
 
 Admin-only, refused to reviewers on the server: `approveAndSchedule`,
-`markPosted`, `removeFromBluesky` and `dropPost`, i.e. everything that
+`markPosted`, `retryBluesky`, `removeFromBluesky` and `dropPost`, i.e. everything that
 schedules, publishes or removes a post. A login on both lists is an admin.
 The role helpers are `roleOf()`, `isAllowed()` (admin or reviewer: the
 session gate) and `isAdmin()` in `lib/auth.ts`, on top of the pure

@@ -70,6 +70,8 @@ export interface DirectState {
   reply_uris?: string[]; // at:// URIs of the thread's replies, in order
   error?: string;
   at?: string;
+  attempts?: number; // failures so far, all before "posting"
+  retry_at?: string; // pending after a failure: not before this time
 }
 
 // Channels Approve hands to the site's own poster instead of Buffer.
