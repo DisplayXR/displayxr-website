@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-modelviewer@v0.45.2",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.45.2",
+    "title": "v0.45.2",
+    "date": "2026-12-15",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.45.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.14.6",
     "repo": "displayxr-browser",
     "tag": "v1.14.6",
@@ -250,17 +261,6 @@
     "date": "2026-12-12",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.5",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-modelviewer@sample-models-v1",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "sample-models-v1",
-    "title": "Sample models v1 (build input, not an app release)",
-    "date": "2026-12-12",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/sample-models-v1",
-    "prerelease": true,
     "featureLines": [],
     "looksMechanical": true
   },
