@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.14.7",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.7",
+    "title": "DisplayXR Browser v1.14.7",
+    "date": "2026-12-15",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.7",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-marble@v0.1.0",
     "repo": "displayxr-demo-marble",
     "tag": "v0.1.0",
@@ -367,21 +378,6 @@
     "featureLines": [
       "**Camera-centric rig: depth can stay constant as the convergence distance changes (#90).** New `UDisplayXRCamera::bScaleDepthWithConvergence` (off by default, so existing levels keep their look). The camera rig's depth gain is `metersToV…",
       "**`UDisplayXREventsSubsystem`: the runtime's answer to a 2D/3D request reaches the game (#94).** `OnDisplayModeChanged(bMode3D)` fires on any rendering-mode change; `OnDisplayModeRequestDenied(bRequested3D, Reason)` fires when the runtim…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.14.3",
-    "repo": "displayxr-browser",
-    "tag": "v1.14.3",
-    "title": "DisplayXR Browser v1.14.3",
-    "date": "2026-12-10",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.3",
-    "prerelease": false,
-    "featureLines": [
-      "On macOS, the browser now behaves like it does on the other platforms: the 3D keyboard shortcuts work, automatic 3D stays on, and windows showing 3D can be moved smoothly.",
-      "macOS: the Ctrl+Shift+3 / 2 / 1 / 4 shortcuts now work.",
-      "macOS: a window showing 3D can be dragged without the 3D picture stuttering. Hold Option while dragging for the normal macOS drag."
     ],
     "looksMechanical": false
   },
@@ -995,7 +991,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.62",
+    "title": "Android tablet bundle (latest) — v2.9.63",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,
