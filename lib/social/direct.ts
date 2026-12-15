@@ -1,13 +1,19 @@
 import "server-only";
-import { blueskyConfigured, blueskySession, createPost, deletePost, postUrl, uploadVideo, type StrongRef } from "./bluesky";
+import { blueskyConfigured, blueskySession, createPost, deletePost, findPost, postUrl, uploadVideo, type StrongRef } from "./bluesky";
+import { nextRetryAt, POSTING_ACTION } from "./retry";
 import { savePackage } from "./store";
 import type { Channel, DirectState, Package } from "./types";
 
 // The cron's job: post the direct channels (Bluesky) of every scheduled
 // package whose time has come. Each step is saved before the next, so the
 // state on the board is always what Bluesky has.
+//
+// A failure before "posting" (login, video fetch, upload, processing) left no
+// post, so later runs try again (lib/social/retry.ts). One at or after
+// "posting" is never retried: a post may exist.
 
 const VIDEO_WAIT_MS = 120_000;
+const DAY_MS = 86_400_000;
 
 function allOut(p: Package): boolean {
   return (Object.keys(p.channels) as Channel[]).every((ch) => p.posted[ch]);
@@ -32,25 +38,36 @@ export async function postDueBluesky(p0: Package): Promise<Package> {
   if (!c || !st || p.status !== "scheduled") return p;
   if (st.state !== "pending" && st.state !== "processing") return p;
   if (Date.parse(p.publish_at) > Date.now()) return p;
+  if (st.retry_at && Date.parse(st.retry_at) > Date.now()) return p;
   if (!blueskyConfigured()) {
     return save(withState(p, ch, { ...st, state: "error", error: "not connected" }, "Bluesky is not connected"), "Bluesky failed: not connected");
   }
 
   try {
     const s = await blueskySession();
+
+    // Someone may have posted it by hand while the site was failing.
+    const existing = await findPost(s, c.text, Date.parse(p.publish_at) - DAY_MS);
+    if (existing) {
+      const url = postUrl(s.handle, existing.uri);
+      const at = new Date().toISOString();
+      const next = withState({ ...p, posted: { ...p.posted, [ch]: { at, url, by: "hand" } } }, ch, { state: "posted", uri: existing.uri, at });
+      return save({ ...next, status: allOut(next) ? "posted" : next.status }, "already on Bluesky: not posted again", url);
+    }
+
     const m = c.media ? p.media[c.media] : undefined;
     let video;
     if (m) {
       const step = await uploadVideo(s, { url: m.url, name: m.file, jobId: st.video_job }, VIDEO_WAIT_MS);
       if (step.state === "processing") {
-        if (st.video_job !== step.jobId) p = await save(withState(p, ch, { state: "processing", video_job: step.jobId }), "Bluesky video uploading");
+        if (st.video_job !== step.jobId) p = await save(withState(p, ch, { state: "processing", video_job: step.jobId, attempts: st.attempts }), "Bluesky video uploading");
         return p; // the next cron run picks it up
       }
       video = step.blob;
     }
 
     // From here on a retry could double-post, so mark it first.
-    p = await save(withState(p, ch, { state: "posting", video_job: st.video_job, at: new Date().toISOString() }), "posting to Bluesky");
+    p = await save(withState(p, ch, { state: "posting", video_job: st.video_job, at: new Date().toISOString() }), POSTING_ACTION);
     const first = await createPost(s, { text: c.text, video, aspect: m?.aspect });
     let parent: StrongRef = first;
     const reply_uris: string[] = [];
@@ -66,8 +83,16 @@ export async function postDueBluesky(p0: Package): Promise<Package> {
     const msg = (e as Error).message;
     const cur = p.direct?.[ch];
     // A failure after "posting" may or may not have left a post: never retry.
-    const note = cur?.state === "posting" ? `${msg} (check Bluesky before retrying: a post may exist)` : msg;
-    return save(withState(p, ch, { ...(cur ?? st), state: "error", error: note }, note), "Bluesky failed", note);
+    if (cur?.state === "posting") {
+      const note = `${msg} (check Bluesky before retrying: a post may exist)`;
+      return save(withState(p, ch, { ...cur, state: "error", error: note }, note), "Bluesky failed", note);
+    }
+    // Nothing was posted. The video job is dropped, so a retry uploads afresh.
+    const attempts = (st.attempts ?? 0) + 1;
+    const retry_at = nextRetryAt(attempts, Date.now());
+    if (retry_at)
+      return save(withState(p, ch, { state: "pending", attempts, retry_at, error: msg }, msg), `Bluesky failed (try ${attempts}); the site will try again`, msg);
+    return save(withState(p, ch, { state: "error", attempts, error: msg }, msg), `Bluesky failed ${attempts} times; stopped trying`, msg);
   }
 }
 

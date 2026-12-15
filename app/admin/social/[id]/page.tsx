@@ -2,11 +2,12 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { auth, isAllowed, roleOf } from "@/lib/auth";
 import { bufferConfigured } from "@/lib/social/buffer";
+import { canRetryBluesky } from "@/lib/social/retry";
 import { getPackage, seedMode } from "@/lib/social/store";
 import { syncFromBuffer } from "@/lib/social/sync";
 import { formatPacific, isoToPacificLocal } from "@/lib/social/time";
 import { CHANNEL_LABEL, DIRECT, type Channel } from "@/lib/social/types";
-import { approveAndSchedule, dropPost, markPosted, removeFromBluesky, requestChanges, saveEdits } from "../actions";
+import { approveAndSchedule, dropPost, markPosted, removeFromBluesky, requestChanges, retryBluesky, saveEdits } from "../actions";
 import { Banner, CheckBadge, SocialNav, StatusPill } from "../ui";
 import { CaptionField, CopyButton, UnsavedEditsGuard } from "./client";
 
@@ -174,7 +175,7 @@ export default async function ReviewPost({
                   {p.buffer.post_ids[ch] && !done && <p className="mt-2 text-xs text-accent-hover">Scheduled in Buffer</p>}
                   {p.direct?.[ch] && !done && p.direct[ch]!.state !== "error" && p.direct[ch]!.state !== "removed" && (
                     <p className="mt-2 text-xs text-accent-hover">
-                      {p.direct[ch]!.state === "pending" ? "Scheduled: the site posts it at the time above" : p.direct[ch]!.state === "processing" ? "Uploading the video to Bluesky" : "Posting now"}
+                      {p.direct[ch]!.state === "pending" ? (p.direct[ch]!.retry_at ? `Failed ${p.direct[ch]!.attempts} time(s), nothing was posted. Next try after ${formatPacific(p.direct[ch]!.retry_at!)}` : Date.parse(p.publish_at) > Date.now() ? "Scheduled: the site posts it at the time above" : "Waiting for the site to post it (checked every 5 minutes)") : p.direct[ch]!.state === "processing" ? "Uploading the video to Bluesky" : "Posting now"}
                     </p>
                   )}
                   {done && (
@@ -236,6 +237,15 @@ export default async function ReviewPost({
               </p>
             )}
           </form>
+
+          {/* Failed before anything was posted: put it back in the cron's queue. */}
+          {admin && canRetryBluesky(p) && (
+            <form action={retryBluesky} className="mt-4 flex flex-wrap items-center gap-3 rounded-xl border border-dashed border-border p-4">
+              <input type="hidden" name="id" value={p.id} />
+              <p className="flex-1 text-sm text-text-secondary">Bluesky failed before anything was posted. Try again now, with the caption and video shown here. The other channels are not sent again.</p>
+              <button className={`${btn} border border-border text-text-primary hover:bg-surface-hover`}>Retry Bluesky</button>
+            </form>
+          )}
 
           {/* Take a site-posted Bluesky post (and its thread) back down. */}
           {admin && p.direct?.bluesky?.state === "posted" && (
