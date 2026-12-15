@@ -1,7 +1,9 @@
 // DisplayXR Play: the games program page (/play). Hand-authored, like
 // lib/data/browser.ts. Game titles appear only once a public release carries
-// them (site rule). DXR Play for Windows (v0.1.3, Dec 14, 2026) names only a Steam
-// app id in its notes, so the table does too.
+// them (site rule). DXR Play for Windows names only Steam app ids in its notes,
+// so the table does too.
+
+import playData from "@/lib/data/generated/play.json";
 
 export type SystemStatus = "available" | "preview";
 
@@ -241,7 +243,7 @@ export const PIPELINE: PipelineStage[] = [
   { n: "05", title: "Your display", text: "The display’s own plug-in weaves the pair, pixel-exact. Any vendor that ships a plug-in." },
 ];
 
-/** "tested": checked with captures and logs on one PC, not a person's play report. */
+/** "tested": listed under "Tested on" in the release notes, which say how and on what PC. */
 export type GameStatus = "plays" | "tested" | "partial" | "refused";
 
 export interface GameRow {
@@ -271,8 +273,24 @@ export const GAMES: GameRow[] = [
     systems: "Windows",
     route: "Engine stereo on Direct3D 12, graphics-layer stereo on Direct3D 11",
     status: "tested",
-    statusLabel: "Tested with v0.1.3",
-    notes: "Direct3D 12 is its normal route. Checked with captures and logs on one laptop; the release notes list its hardware.",
+    statusLabel: "Tested with v0.1.4",
+    notes: "Direct3D 12 is its normal route. Checked by a person at a spatial display. May start below the display's full resolution; set that in the game.",
+  },
+  {
+    game: "Steam app 2461850",
+    systems: "Windows",
+    route: "Engine stereo on Direct3D 12",
+    status: "tested",
+    statusLabel: "Tested with v0.1.4",
+    notes: "Checked by a person at a spatial display. No DLSS in 3D; pick another upscaler in the game's graphics settings.",
+  },
+  {
+    game: "Steam app 1332010",
+    systems: "Windows",
+    route: "Engine stereo on Direct3D 11",
+    status: "tested",
+    statusLabel: "Tested with v0.1.4",
+    notes: "Checked by a person at a spatial display. Start it from DXR Play; started another way it stays flat.",
   },
   {
     game: "Unreal 4 action title",
@@ -303,7 +321,7 @@ export const GAMES: GameRow[] = [
   },
 ];
 
-// What DXR Play for Windows v0.1.3 does. It has no in-game keys or overlay and
+// What DXR Play for Windows does (as of v0.1.4). It has no in-game keys or overlay and
 // no way to share a profile (dxr-play, Dec 14, 2026): don't list those as shipped.
 export const CONTROLS = [
   {
@@ -338,7 +356,7 @@ export interface PlayRepo {
 export const REPOS: PlayRepo[] = [
   { name: "displayxr-play-android", text: "Native mod core, the first game’s mod, the companion app", href: PLAY_ANDROID_REPO, status: "live", label: "v0.6.4" },
   { name: "dolphin", text: "Dolphin 3D for Android: a GPL-2.0+ fork of Dolphin with a DisplayXR output", href: DOLPHIN_PAGE, status: "live", label: DOLPHIN_VERSION },
-  { name: "displayxr-play", text: "DXR Play for Windows: the signed setup, its guide and issues. The app's own source will follow here", href: PLAY_WINDOWS_REPO, status: "live", label: "v0.1.3" },
+  { name: "displayxr-play", text: "DXR Play for Windows: the signed setup, its guide and issues. The app's own source will follow here", href: PLAY_WINDOWS_REPO, status: "live", label: playData.windows.version },
   { name: "displayxr-dxvk", text: "Graphics-layer stereo for Direct3D 11", href: "https://github.com/DisplayXR/displayxr-dxvk", status: "live", label: "Source" },
   { name: "displayxr-vkd3d-proton", text: "Graphics-layer stereo for Direct3D 12", href: "https://github.com/DisplayXR/displayxr-vkd3d-proton", status: "live", label: "Source" },
 ];
