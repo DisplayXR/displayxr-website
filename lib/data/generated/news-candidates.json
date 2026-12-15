@@ -7,8 +7,16 @@
     "date": "2026-12-15",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.7",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "MP4 videos with AAC sound now play, with sound, on Android. Before, such a video did not play at all.",
+      "Windows, macOS and Linux: no functional changes in this version.",
+      "Auto-published from displayxr-browser-pvt @ 3ab68d4dc182f6185f701a59d6598d2b62ae504c.",
+      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
+      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…",
+      "Linux (.deb, x64): sudo apt install ./displayxr-browser_1.14.7-1_amd64.deb - needs displayxr-runtime (>= 2.62.0) from DisplayXR/displayxr-runtime releases. A newer .deb upgrades in place; there is no apt repository.",
+      "macOS (.dmg, Apple silicon): open DisplayXR-Browser-1.14.7-mac-arm64.dmg and drag the browser to Applications. Developer ID signed and notarized. Glasses-free 3D needs the DisplayXR runtime 2.53.0 or newer (DisplayXR-Installer-*.pkg from…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-marble@v0.1.0",
@@ -44,6 +52,23 @@
       "**Windows setup page.** The component descriptions are shorter, so that they are not cut off.",
       "**DXR Model Viewer 0.45.2.** On Windows, F11 now switches to full screen while the Library is open.",
       "**DXR Marble 0.1.0 on Android.** The Android package now includes DXR Marble, and DXR Dashboard installs it by default."
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-play@v0.1.4",
+    "repo": "displayxr-play",
+    "tag": "v0.1.4",
+    "title": "DXR Play v0.1.4 (Windows)",
+    "date": "2026-12-15",
+    "url": "https://github.com/DisplayXR/displayxr-play/releases/tag/v0.1.4",
+    "prerelease": false,
+    "featureLines": [
+      "Steam apps 414340 and 2461850 froze or crashed on GeForce RTX 50 cards. That is fixed.",
+      "now fills the display. Before, it could open in a small window.",
+      "Steam app 414340 now has a frame rate limit, which keeps the PC cooler. It starts after the opening logos.",
+      "3D no longer stops when a game takes longer than 30 seconds to load.",
+      "**Updating from an earlier version:** install over it, then press **Set up again** on each game. Until you do, the game keeps running on the old files."
     ],
     "looksMechanical": false
   },

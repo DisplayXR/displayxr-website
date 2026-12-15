@@ -204,6 +204,17 @@
     "archived": false
   },
   {
+    "name": "displayxr-host",
+    "description": "Shared host library: 3D inside a desktop app's own viewport on glasses-free 3D displays (OpenXR, Windows)",
+    "url": "https://github.com/DisplayXR/displayxr-host",
+    "topics": [
+      "displayxr",
+      "glasses-free-3d",
+      "openxr"
+    ],
+    "archived": false
+  },
+  {
     "name": "displayxr-input-template",
     "description": "Vendor-neutral, SDK-free starter kit for a DisplayXR input-provider plug-in (6-DoF stylus reference)",
     "url": "https://github.com/DisplayXR/displayxr-input-template",

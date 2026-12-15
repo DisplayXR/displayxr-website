@@ -100,6 +100,7 @@
       "displayxr-extensions",
       "displayxr-glasses-plugin",
       "displayxr-godot",
+      "displayxr-host",
       "displayxr-input-template",
       "displayxr-installer",
       "displayxr-leia-conversion",
