@@ -29,7 +29,7 @@ export default function AboutPage() {
   return (
     <>
       <PageLayout
-        title="About DisplayXR"
+        title="About DisplayXR™"
         description="An open-source OpenXR runtime and the extensions OpenXR needs for spatial displays: one way to build spatial content for every display, from every vendor."
       >
         <div className="max-w-3xl space-y-20">
