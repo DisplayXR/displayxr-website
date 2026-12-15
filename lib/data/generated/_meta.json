@@ -75,6 +75,7 @@
       "displayxr-demo-avatar",
       "displayxr-demo-earthview",
       "displayxr-demo-gaussiansplat",
+      "displayxr-demo-marble",
       "displayxr-demo-mediaplayer",
       "displayxr-demo-modelviewer"
     ],
@@ -90,6 +91,7 @@
       "displayxr-demo-avatar",
       "displayxr-demo-earthview",
       "displayxr-demo-gaussiansplat",
+      "displayxr-demo-marble",
       "displayxr-demo-mediaplayer",
       "displayxr-demo-modelviewer",
       "displayxr-dxbc-spirv",

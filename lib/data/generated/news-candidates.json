@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-marble@v0.1.0",
+    "repo": "displayxr-demo-marble",
+    "tag": "v0.1.0",
+    "title": "v0.1.0",
+    "date": "2026-12-15",
+    "url": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.1.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.45.2",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.45.2",
@@ -9,6 +20,21 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
+  },
+  {
+    "id": "displayxr-installer@v2.9.63",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.63",
+    "title": "DisplayXR v2.9.63",
+    "date": "2026-12-15",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.63",
+    "prerelease": false,
+    "featureLines": [
+      "**Windows setup page.** The component descriptions are shorter, so that they are not cut off.",
+      "**DXR Model Viewer 0.45.2.** On Windows, F11 now switches to full screen while the Library is open.",
+      "**DXR Marble 0.1.0 on Android.** The Android package now includes DXR Marble, and DXR Dashboard installs it by default."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.6",
@@ -189,17 +215,6 @@
     "date": "2026-12-13",
     "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/sample-splats-v1",
     "prerelease": true,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-installer@v2.9.60",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.60",
-    "title": "DisplayXR v2.9.60",
-    "date": "2026-12-13",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.60",
-    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },

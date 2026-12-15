@@ -105,6 +105,20 @@
     "archived": false
   },
   {
+    "name": "displayxr-demo-marble",
+    "description": "DXR Marble: a tilt labyrinth for glasses-free 3D displays (OpenXR + native Vulkan, Android)",
+    "url": "https://github.com/DisplayXR/displayxr-demo-marble",
+    "topics": [
+      "3d-display",
+      "android",
+      "displayxr",
+      "game",
+      "openxr",
+      "vulkan"
+    ],
+    "archived": false
+  },
+  {
     "name": "displayxr-demo-mediaplayer",
     "description": "Lightweight cross-platform stereo image & video player for the DisplayXR runtime — OpenXR client, Vulkan, FFmpeg decode. The minimal counterpart to LeiaPlayerWin.",
     "url": "https://github.com/DisplayXR/displayxr-demo-mediaplayer",
