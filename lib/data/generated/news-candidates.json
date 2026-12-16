@@ -7,8 +7,16 @@
     "date": "2026-12-16",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.8",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "On Android, 3D pages with elements drawn over the 3D picture, and pages with frosted (blurred) elements over 3D, now take less work per frame. Video calls take less work per frame too.",
+      "On all platforms, round frosted elements over 3D are now cut out round, not square.",
+      "Auto-published from displayxr-browser-pvt @ ab3bfef19a57af2b4a2bee0914633cce1185f954.",
+      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
+      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…",
+      "Linux (.deb, x64): sudo apt install ./displayxr-browser_1.14.8-1_amd64.deb - needs displayxr-runtime (>= 2.62.0) from DisplayXR/displayxr-runtime releases. A newer .deb upgrades in place; there is no apt repository.",
+      "macOS (.dmg, Apple silicon): open DisplayXR-Browser-1.14.8-mac-arm64.dmg and drag the browser to Applications. Developer ID signed and notarized. Glasses-free 3D needs the DisplayXR runtime 2.53.0 or newer (DisplayXR-Installer-*.pkg from…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-plugin@v2.31.7",
