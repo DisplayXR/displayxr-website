@@ -29,7 +29,7 @@ export async function POST(req: Request) {
 
   const incoming = sanitizeUpload(body as Package);
   const prior = await getPackage(incoming.id);
-  // Once David has approved a post, the planner can't change it underneath him.
+  // Once an admin has approved a post, the planner can't change it underneath them.
   if (prior && !["drafted", "needs_review", "changes_requested", "dropped"].includes(prior.status)) {
     return NextResponse.json({ error: `post is ${prior.status}; uploads are refused` }, { status: 409 });
   }

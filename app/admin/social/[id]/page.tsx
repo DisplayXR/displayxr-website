@@ -1,3 +1,4 @@
+import { APPROVERS_START } from "@/lib/roles";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { auth, isAllowed, roleOf } from "@/lib/auth";
@@ -33,7 +34,7 @@ export default async function ReviewPost({
   if (!loaded) notFound();
   const p = await syncFromBuffer(loaded);
 
-  // Reviewers can edit and send back only what David has not approved yet; the
+  // Reviewers can edit and send back only what no admin has approved yet; the
   // server actions enforce the same rules (requireAdmin, reviewerGuard).
   const editable = EDITABLE.has(p.status) && (admin || p.status !== "approved");
   const canApprove = admin && ["needs_review", "changes_requested", "approved"].includes(p.status);
@@ -60,7 +61,7 @@ export default async function ReviewPost({
       {sp.err && <Banner tone="err">{sp.err}</Banner>}
       {!admin && (
         <p className="mb-6 text-sm text-text-secondary">
-          You are a reviewer: you can edit captions and ask for changes. David approves and publishes.
+          You are a reviewer: you can edit captions and ask for changes. {APPROVERS_START} approves and publishes.
         </p>
       )}
 
