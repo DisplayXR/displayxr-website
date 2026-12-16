@@ -15,7 +15,7 @@ ever get a session. There are two lists and two roles:
 | Role | Env var | Can |
 |------|---------|-----|
 | **admin** | `ADMIN_LOGINS` | Everything: the dashboard, the social board, and every action on it. |
-| **reviewer** | `REVIEWER_LOGINS` | Sign in, see `/admin` and `/admin/social`, open posts, edit captions and the publish time (`saveEdits`) and ask for changes (`requestChanges`), on posts David has not approved yet. |
+| **reviewer** | `REVIEWER_LOGINS` | Sign in, see `/admin` and `/admin/social`, open posts, edit captions and the publish time (`saveEdits`) and ask for changes (`requestChanges`), on posts no admin has approved yet. |
 
 Admin-only, refused to reviewers on the server: `approveAndSchedule`,
 `markPosted`, `retryBluesky`, `removeFromBluesky` and `dropPost`, i.e. everything that
@@ -46,7 +46,7 @@ The allowlists are checked in these places:
   call `requireLogin()`, admin-only ones `requireAdmin()`, which refuses a
   reviewer before any work starts. Both read the env lists, not the token's
   role. The UI also hides the admin-only buttons from reviewers and says that
-  David approves and publishes, but the server check is what enforces it.
+  an admin (David or Nichole) approves and publishes, but the server check is what enforces it.
 
 The other write routes under `/api/social` are not session routes at all:
 `packages` and `media-token` take the planner's `SOCIAL_PLANNER_TOKEN`, and

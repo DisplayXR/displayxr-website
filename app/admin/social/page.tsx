@@ -1,3 +1,4 @@
+import { APPROVERS_START } from "@/lib/roles";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { auth, isAllowed, roleOf } from "@/lib/auth";
@@ -59,7 +60,7 @@ export default async function SocialQueue({ searchParams }: { searchParams: Prom
         Posts the planner has built for the DisplayXR channels.{" "}
         {role === "admin"
           ? "Nothing goes out until you approve it here, one post at a time."
-          : "You can edit captions and ask for changes. David approves and publishes each post."}
+          : `You can edit captions and ask for changes. ${APPROVERS_START} approves and publishes each post.`}
       </p>
 
       {seedMode() && <Banner tone="info">Seed mode: three fake posts, kept in memory. Nothing is stored and nothing is sent to Buffer.</Banner>}

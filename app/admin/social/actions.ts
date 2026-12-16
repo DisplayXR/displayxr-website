@@ -3,6 +3,7 @@
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { auth, isAdmin, isAllowed } from "@/lib/auth";
+import { APPROVERS } from "@/lib/roles";
 import { bufferChannels, bufferConfigured, createScheduledPost } from "@/lib/social/buffer";
 import { blueskyConfigured, graphemes } from "@/lib/social/bluesky";
 import { removeBluesky } from "@/lib/social/direct";
@@ -15,7 +16,7 @@ import { DIRECT, type Channel, type HistoryEntry, type Package } from "@/lib/soc
 // a server action is a POST that can be called directly. Roles come from the
 // env lists on every call (isAllowed / isAdmin), not from the session token.
 //
-// Reviewer-allowed: saveEdits, requestChanges (and only on posts David has not
+// Reviewer-allowed: saveEdits, requestChanges (and only on posts no admin has
 // approved yet). Admin-only: approveAndSchedule, dropPost, markPosted,
 // retryBluesky, removeFromBluesky, i.e. everything that schedules, publishes or removes.
 async function requireLogin(): Promise<{ login: string; admin: boolean }> {
@@ -25,7 +26,7 @@ async function requireLogin(): Promise<{ login: string; admin: boolean }> {
   return { login: login as string, admin: isAdmin(login) };
 }
 
-const ADMIN_ONLY = "Only an admin can schedule, publish, drop or remove a post. David approves and publishes.";
+const ADMIN_ONLY = `Only ${APPROVERS} can schedule, publish, drop or remove a post.`;
 
 // Refuses reviewers (and anyone else) before any admin-only work starts.
 async function requireAdmin(id: string): Promise<string> {
@@ -84,10 +85,10 @@ async function load(form: FormData, need: "admin" | "reviewer"): Promise<{ login
   return { login, admin, p };
 }
 
-// Once David has approved a post, a reviewer can't edit it or send it back:
-// either would quietly undo his approval.
+// Once an admin has approved a post, a reviewer can't edit it or send it back:
+// either would quietly undo that approval.
 function reviewerGuard(p: Package, admin: boolean) {
-  if (!admin && p.status === "approved") back(p.id, "err", "David has approved this post; only an admin can change it now");
+  if (!admin && p.status === "approved") back(p.id, "err", `This post is approved; only ${APPROVERS} can change it now`);
 }
 
 // Every button on the post page submits the whole form, so every action keeps
@@ -118,7 +119,7 @@ export async function saveEdits(form: FormData) {
   back(p.id, "msg", "Saved");
 }
 
-// One click = David's go for this one post (D3). Never called in bulk, never
+// One click = an admin's go for this one post (D3). Never called in bulk, never
 // automatically: only from the Approve button on a single post's page.
 export async function approveAndSchedule(form: FormData) {
   const { login, p } = await load(form, "admin");

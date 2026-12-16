@@ -1,13 +1,13 @@
 # Social review board (/admin/social)
 
 The KB's social planner builds posts for the DisplayXR channels; this board is
-where David reviews them and approves each one. Approval schedules that one post
+where an admin (David or Nichole) reviews them and approves each one. Approval schedules that one post
 in Buffer. Built 2026-11-22 from the marketing session's brief.
 
 ## Rules it enforces
 
 - **One click, one post.** "Approve and schedule" on a single post's page is
-  David's go for that post (D3). There is no bulk approve and no auto-approve.
+  an admin's go for that post (D3). There is no bulk approve and no auto-approve.
   Every server action re-checks the login: approve, drop, mark posted and remove
   from Bluesky need `isAdmin()` (`ADMIN_LOGINS`); saving edits and asking for
   changes also accept a reviewer (`REVIEWER_LOGINS`), on posts not yet
