@@ -37,12 +37,18 @@
     "id": "displayxr-runtime@v2.76.5",
     "repo": "displayxr-runtime",
     "tag": "v2.76.5",
-    "title": "v2.76.5",
+    "title": "DisplayXR Runtime v2.76.5",
     "date": "2026-12-16",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.5",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "2D-to-3D conversion recovers by itself after a failed model load or download, 3D from a USB stereo camera keeps its pace during long video calls, and inline 3D on Android is timed more accurately to the screen.",
+      "**USB stereo cameras (Windows):** the two pictures are now aligned on the GPU instead of the CPU, so the camera no longer slows down during a long call. Set `DXR_STEREO_CAMERA_GPU_REMAP=0` to go back to the CPU path. (#3044)",
+      "**Inline 3D on Android:** the runtime now takes the caller's queue of waiting frames into account when it predicts when a frame reaches the screen. `debug.dxr.weave_pf_queue=0` switches this off.",
+      "**Catalog:** DXR Play is available as an optional Windows component. (#3018, #3025)",
+      "**Atlas capture for developers:** a capture trigger can name one process (`displayxr_atlas_trigger.<exe>.<pid>`), so two copies of the same app no longer write the same file. (#3037)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.7",

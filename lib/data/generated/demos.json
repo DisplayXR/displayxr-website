@@ -12,6 +12,18 @@
     "tag": "v0.15.2"
   },
   {
+    "id": "marble",
+    "repo": "displayxr-demo-marble",
+    "name": "DXR Marble",
+    "description": "A two-deck tilt labyrinth: steer a chrome ball through a brass-framed box behind the screen. Mouse tilts the board, left click thumps, right button sees through the upper deck.",
+    "category": "game",
+    "type": "3d",
+    "icon": "/demos/displayxr-demo-marble/icon.png",
+    "repoUrl": "https://github.com/DisplayXR/displayxr-demo-marble",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.1.0",
+    "tag": "v0.1.0"
+  },
+  {
     "id": "earthview",
     "repo": "displayxr-demo-earthview",
     "name": "EarthView",
