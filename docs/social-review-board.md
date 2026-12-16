@@ -18,6 +18,8 @@ in Buffer. Built 2026-11-22 from the marketing session's brief.
   overwrite a post once it is approved, scheduled or posted.
 - Every action is appended to the package's `history` (who, when, what, and a
   diff for caption and time edits).
+- Captions are stored, compared and sent with `\n` line breaks (`lib/social/text.ts`):
+  browsers submit `\r\n`, which the networks keep. Paragraph spacing stays as typed.
 
 ## Environment
 

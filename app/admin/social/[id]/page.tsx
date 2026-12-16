@@ -1,4 +1,5 @@
 import { APPROVERS_START } from "@/lib/roles";
+import { lf } from "@/lib/social/text";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { auth, isAllowed, roleOf } from "@/lib/auth";
@@ -191,7 +192,7 @@ export default async function ReviewPost({
                   {err && <p className="mt-2 text-xs text-red-400">{err}</p>}
                   {c.mode === "manual" && !done && (
                     <div className="mt-3 flex flex-wrap items-center gap-2">
-                      <CopyButton text={c.title ? `${c.title}\n\n${c.text}` : c.text} />
+                      <CopyButton text={lf(c.title ? `${c.title}\n\n${c.text}` : c.text)} />
                     </div>
                   )}
                 </fieldset>

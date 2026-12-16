@@ -9,6 +9,7 @@ import { blueskyConfigured, graphemes } from "@/lib/social/bluesky";
 import { removeBluesky } from "@/lib/social/direct";
 import { canRetryBluesky } from "@/lib/social/retry";
 import { getPackage, savePackage, seedMode } from "@/lib/social/store";
+import { lf, lfChannels } from "@/lib/social/text";
 import { pacificLocalToIso } from "@/lib/social/time";
 import { DIRECT, type Channel, type HistoryEntry, type Package } from "@/lib/social/types";
 
@@ -49,16 +50,18 @@ const EDITABLE = new Set(["drafted", "needs_review", "changes_requested", "appro
 // Fold the form's caption and time fields into the package; returns the diff.
 function applyEdits(p: Package, form: FormData): { next: Package; diff: NonNullable<HistoryEntry["diff"]> } {
   const diff: NonNullable<HistoryEntry["diff"]> = [];
-  const channels = structuredClone(p.channels);
+  const channels = lfChannels(p.channels);
   for (const ch of Object.keys(channels) as Channel[]) {
     const c = channels[ch]!;
-    const text = form.get(`text__${ch}`);
-    if (typeof text === "string" && text !== c.text) {
+    const rawText = form.get(`text__${ch}`);
+    const text = typeof rawText === "string" ? lf(rawText) : undefined;
+    if (text !== undefined && text !== c.text) {
       diff.push({ channel: ch, field: "text", from: c.text, to: text });
       c.text = text;
     }
-    const title = form.get(`title__${ch}`);
-    if (typeof title === "string" && c.title !== undefined && title !== c.title) {
+    const rawTitle = form.get(`title__${ch}`);
+    const title = typeof rawTitle === "string" ? lf(rawTitle) : undefined;
+    if (title !== undefined && c.title !== undefined && title !== c.title) {
       diff.push({ channel: ch, field: "title", from: c.title, to: title });
       c.title = title;
     }

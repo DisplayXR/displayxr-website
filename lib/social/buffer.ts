@@ -1,4 +1,5 @@
 import "server-only";
+import { lf } from "./text";
 import type { Channel } from "./types";
 
 // Buffer's public GraphQL API (developers.buffer.com): POST https://api.buffer.com
@@ -78,6 +79,7 @@ export async function createScheduledPost(input: {
   youtube?: YoutubeMeta;
   xReplies?: string[]; // X only: sent as a thread after the main post
 }): Promise<string> {
+  const text = lf(input.text);
   const assets = input.videoUrl
     ? [{ video: { url: input.videoUrl } }] // Buffer rejects thumbnailUrl on video ("social networks do not accept custom video thumbnail images"); poster_url is for the board only
     : [];
@@ -88,7 +90,7 @@ export async function createScheduledPost(input: {
   const metadata = input.youtube
     ? {
         youtube: {
-          title: input.youtube.title,
+          title: lf(input.youtube.title),
           privacy: "public",
           madeForKids: false,
           categoryId: "28", // Science & Technology
@@ -98,8 +100,8 @@ export async function createScheduledPost(input: {
       ? {
           twitter: {
             thread: [
-              { text: input.text, assets },
-              ...input.xReplies.map((text) => ({ text, assets: [] })),
+              { text, assets },
+              ...input.xReplies.map((t) => ({ text: lf(t), assets: [] })),
             ],
           },
         }
@@ -114,7 +116,7 @@ export async function createScheduledPost(input: {
     {
       input: {
         channelId: input.channelId,
-        text: input.text,
+        text,
         schedulingType: "automatic",
         mode: "customScheduled",
         dueAt: input.dueAt,
