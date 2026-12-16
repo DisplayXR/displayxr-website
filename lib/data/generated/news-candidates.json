@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-leia-plugin@v2.31.7",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.31.7",
+    "title": "v2.31.7",
+    "date": "2026-12-16",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.7",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.14.7",
     "repo": "displayxr-browser",
     "tag": "v1.14.7",
@@ -403,19 +414,6 @@
     "featureLines": [
       "**Camera-centric rig: depth can stay constant as the convergence distance changes (#90).** New `UDisplayXRCamera::bScaleDepthWithConvergence` (off by default, so existing levels keep their look). The camera rig's depth gain is `metersToV…",
       "**`UDisplayXREventsSubsystem`: the runtime's answer to a 2D/3D request reaches the game (#94).** `OnDisplayModeChanged(bMode3D)` fires on any rendering-mode change; `OnDisplayModeRequestDenied(bRequested3D, Reason)` fires when the runtim…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.31.3",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.31.3",
-    "title": "v2.31.3",
-    "date": "2026-12-10",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.3",
-    "prerelease": false,
-    "featureLines": [
-      "macOS: the release now carries `DisplayXRLeiaSRPlugin-<version>.pkg`, an Apple-silicon installer for the Leia SR plug-in (`DisplayXR-LeiaSR.dylib` + its display-processor manifest), Developer ID signed, notarized and stapled. It is built…"
     ],
     "looksMechanical": false
   },

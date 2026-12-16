@@ -91,22 +91,22 @@
     {
       "id": "leia_plugin",
       "repo": "displayxr-leia-plugin",
-      "version": "2.31.6",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.6",
+      "version": "2.31.7",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.7",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaSRSetup-2.31.6.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.6/DisplayXRLeiaSRSetup-2.31.6.exe",
-          "size": 1010424
+          "file": "DisplayXRLeiaSRSetup-2.31.7.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.7/DisplayXRLeiaSRSetup-2.31.7.exe",
+          "size": 882170
         },
         "macOS": {
-          "file": "DisplayXRLeiaSRPlugin-2.31.6.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.6/DisplayXRLeiaSRPlugin-2.31.6.pkg",
-          "size": 213694
+          "file": "DisplayXRLeiaSRPlugin-2.31.7.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.7/DisplayXRLeiaSRPlugin-2.31.7.pkg",
+          "size": 213698
         },
         "Linux": {
-          "file": "displayxr-leia-sr_2.31.6_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.6/displayxr-leia-sr_2.31.6_amd64.deb",
+          "file": "displayxr-leia-sr_2.31.7_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.7/displayxr-leia-sr_2.31.7_amd64.deb",
           "size": 497958
         }
       }
