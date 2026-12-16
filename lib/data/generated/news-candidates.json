@@ -19,6 +19,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-browser@v1.14.9",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.9",
+    "title": "DisplayXR Browser v1.14.9",
+    "date": "2026-12-16",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.9",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-marble@v0.2.0",
     "repo": "displayxr-demo-marble",
     "tag": "v0.2.0",
@@ -365,17 +376,6 @@
     "title": "v0.2.3",
     "date": "2026-12-13",
     "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.3",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-browser@v1.14.5",
-    "repo": "displayxr-browser",
-    "tag": "v1.14.5",
-    "title": "DisplayXR Browser v1.14.5",
-    "date": "2026-12-12",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.5",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
