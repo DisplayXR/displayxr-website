@@ -1,4 +1,5 @@
 import "server-only";
+import { lf } from "./text";
 
 // Direct posting to Bluesky over the AT Protocol. Bluesky is not in Buffer (the
 // free plan holds three channels), so the board posts it itself: Approve marks
@@ -166,13 +167,14 @@ export async function createPost(
   s: Session,
   input: { text: string; video?: VideoBlob; aspect?: string; reply?: { root: StrongRef; parent: StrongRef } },
 ): Promise<StrongRef> {
+  const text = lf(input.text);
   const record: Record<string, unknown> = {
     $type: "app.bsky.feed.post",
-    text: input.text,
+    text,
     createdAt: new Date().toISOString(),
     langs: ["en"],
   };
-  const facets = linkFacets(input.text);
+  const facets = linkFacets(text);
   if (facets.length) record.facets = facets;
   if (input.video) {
     record.embed = {

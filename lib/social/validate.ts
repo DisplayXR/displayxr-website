@@ -1,3 +1,4 @@
+import { lfChannels } from "./text";
 import { CHANNELS, MANUAL_ONLY, POST_STATUSES, type Channel, type Package } from "./types";
 
 // Hand-written validation for the planner's upload (no schema library in this
@@ -74,7 +75,7 @@ export function sanitizeUpload(p: Package): Package {
     title: p.title,
     status: p.status,
     publish_at: new Date(p.publish_at).toISOString(),
-    channels: p.channels,
+    channels: lfChannels(p.channels),
     media: p.media,
     clips: Array.isArray(p.clips) ? p.clips : [],
     checks: Array.isArray(p.checks) ? p.checks : [],
