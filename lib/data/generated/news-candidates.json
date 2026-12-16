@@ -19,6 +19,20 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-demo-marble@v0.2.0",
+    "repo": "displayxr-demo-marble",
+    "tag": "v0.2.0",
+    "title": "DXR Marble v0.2.0",
+    "date": "2026-12-16",
+    "url": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.2.0",
+    "prerelease": false,
+    "featureLines": [
+      "**DXR Marble now runs on Windows.** Tilt the board with the mouse, click to thump the ball, and hold the right button to see through the upper deck. A gamepad works too.",
+      "**Android:** in touch-tilt mode, holding a finger down while the next board loads no longer changes which way is level."
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-leia-plugin@v2.31.7",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.31.7",
