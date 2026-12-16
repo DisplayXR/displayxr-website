@@ -1,11 +1,37 @@
 [
   {
+    "id": "displayxr-browser@v1.14.8",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.8",
+    "title": "DisplayXR Browser v1.14.8",
+    "date": "2026-12-16",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.8",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.31.7",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.31.7",
     "title": "v2.31.7",
     "date": "2026-12-16",
     "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.7",
+    "prerelease": false,
+    "featureLines": [
+      "Android: on supported tablets, the two front lenses are now opened as separate camera sessions, so each image carries its own capture time and left and right are paired by when they were really taken. If the separate sessions cannot be o…",
+      "Android: separate capture sessions for the front camera pair, with matched exposure, aligned frame starts, and automatic fallback to the combined camera (#692)",
+      "Android: on the same tablets, eye tracking that starts while the front cameras are already in use now works from the camera's own images, instead of taking a lens away from the camera (#692)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.76.5",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.5",
+    "title": "v2.76.5",
+    "date": "2026-12-16",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.5",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -341,32 +367,6 @@
       "D3D11: lazy transparency slot. While a transparency-capable session is not actually see-through, compose-under and the alpha gate are skipped and the weave reads the app's atlas directly (#684).",
       "Android: build against CNSDK v0.10.123 (#689).",
       "Leia logomark icon for the plug-in (#683)."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.76.1",
-    "repo": "displayxr-runtime",
-    "tag": "v2.76.1",
-    "title": "DisplayXR Runtime v2.76.1",
-    "date": "2026-12-12",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.1",
-    "prerelease": false,
-    "featureLines": [
-      "The Android runtime APK now carries the CNSDK v0.10.123 loader, paired with leia-plugin v2.31.5 (updated crosstalk compensation with a built-in profile per device model). On Windows, the D3D11 service routes now give the display processo…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.14.4",
-    "repo": "displayxr-browser",
-    "tag": "v1.14.4",
-    "title": "DisplayXR Browser v1.14.4",
-    "date": "2026-12-11",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.4",
-    "prerelease": false,
-    "featureLines": [
-      "The Convert to 3D button no longer covers a video player's own controls: it re-checks its corner when the pointer moves and moves aside when every corner holds a control (for example the Feedback button on Bilibili's player)."
     ],
     "looksMechanical": false
   },
