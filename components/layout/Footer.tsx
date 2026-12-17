@@ -37,6 +37,7 @@ const footerLinks = {
     { label: "Platform Support", href: "/platform-support" },
     { label: "Common Library ↗", href: REPO_URLS.common },
     { label: "About DisplayXR", href: "/about" },
+    { label: "Logos", href: "/logos" },
   ],
 };
 

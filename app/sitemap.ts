@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/privacy",
     "/terms",
     "/news",
+    "/logos",
   ];
 
   return routes.map((route) => ({
