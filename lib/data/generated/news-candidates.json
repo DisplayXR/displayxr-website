@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-leia-plugin@v2.31.8",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.31.8",
+    "title": "v2.31.8",
+    "date": "2026-12-17",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.8",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.14.8",
     "repo": "displayxr-browser",
     "tag": "v1.14.8",
@@ -451,21 +462,6 @@
     "featureLines": [
       "**Camera-centric rig: depth can stay constant as the convergence distance changes (#90).** New `UDisplayXRCamera::bScaleDepthWithConvergence` (off by default, so existing levels keep their look). The camera rig's depth gain is `metersToV…",
       "**`UDisplayXREventsSubsystem`: the runtime's answer to a 2D/3D request reaches the game (#94).** `OnDisplayModeChanged(bMode3D)` fires on any rendering-mode change; `OnDisplayModeRequestDenied(bRequested3D, Reason)` fires when the runtim…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.31.4",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.31.4",
-    "title": "v2.31.4",
-    "date": "2026-12-10",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.4",
-    "prerelease": false,
-    "featureLines": [
-      "The DisplayXR installer and catalog now recognise a Leia SR panel by its display controller on USB, not only by its EDID, so a panel whose EDID is not yet in the table (prototypes, reworks) gets the Leia plug-in and its prerequisites on …",
-      "`displayxr-detect.json` gains two high-confidence `usb` detect rules for the SR display FPC (`04D8:EB50` and `354B:0100`-`01FF`), the same test SR Service uses to recognise an SR display (#678)",
-      "Recognise the Acer + BOE 27\" and Odyssey G8 32\" 6K prototype reworks by EDID (ACR `0x7204`/`0x123C`; Samsung `0x2D4C`/`0x7C5F` and `0x7C5C`, one per input), in both the catalog's detect rules and the plug-in's panel table (#678)"
     ],
     "looksMechanical": false
   },
