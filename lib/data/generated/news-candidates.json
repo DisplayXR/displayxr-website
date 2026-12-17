@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.15.0",
+    "repo": "displayxr-browser",
+    "tag": "v1.15.0",
+    "title": "DisplayXR Browser v1.15.0",
+    "date": "2026-12-17",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.31.8",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.31.8",
@@ -14,12 +25,16 @@
     "id": "displayxr-runtime@v2.76.6",
     "repo": "displayxr-runtime",
     "tag": "v2.76.6",
-    "title": "v2.76.6",
+    "title": "DisplayXR Runtime v2.76.6",
     "date": "2026-12-17",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.6",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "On Android, face tracking and its camera now stop when the last 3D content is gone. On Windows, 2D-to-3D conversion handles letterboxed video better.",
+      "**Windows catalog:** DisplayXR Marble is now listed. (#3055)",
+      "**Android stereo camera:** the rectification of the two pictures can run on the GPU. This is off by default. (#3062)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.8",
@@ -176,26 +191,6 @@
       "Steam app 414340 now has a frame rate limit, which keeps the PC cooler. It starts after the opening logos.",
       "3D no longer stops when a game takes longer than 30 seconds to load.",
       "**Updating from an earlier version:** install over it, then press **Set up again** on each game. Until you do, the game keeps running on the old files."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.14.6",
-    "repo": "displayxr-browser",
-    "tag": "v1.14.6",
-    "title": "DisplayXR Browser v1.14.6",
-    "date": "2026-12-14",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.6",
-    "prerelease": false,
-    "featureLines": [
-      "Explore (turn a photo into a 3D scene) now works for pictures on pages opened from disk and for cross-origin pictures.",
-      "The Explore button is shown only when its converter can run.",
-      "While the converter is starting, the button shows \"Starting 3D...\" and waits instead of failing.",
-      "Windows and Linux. No change on macOS and Android.",
-      "Auto-published from displayxr-browser-pvt @ 7ca14b5cf6ef7c0e388787677812210cfe279c25.",
-      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
-      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…",
-      "Linux (.deb, x64): sudo apt install ./displayxr-browser_1.14.6-1_amd64.deb - needs displayxr-runtime (>= 2.62.0) from DisplayXR/displayxr-runtime releases. A newer .deb upgrades in place; there is no apt repository."
     ],
     "looksMechanical": false
   },
