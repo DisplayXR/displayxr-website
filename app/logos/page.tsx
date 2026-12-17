@@ -34,7 +34,7 @@ const link = "text-accent hover:text-accent-hover underline underline-offset-2";
 export default function LogosPage() {
   return (
     <PageLayout
-      title="DisplayXR logos"
+      title="DisplayXR™ logos"
       description="Download the DisplayXR logo for articles, presentations, websites and products that work with DisplayXR."
     >
       <div className="space-y-16">
