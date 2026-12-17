@@ -26,8 +26,17 @@
     "date": "2026-12-16",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.9",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "On Android, the browser no longer crashes at every start after it was closed while a page was using the camera. If yours is stuck, installing this update fixes it without clearing data.",
+      "When 3D pictures overlap on a page, the one underneath no longer drops out of 3D.",
+      "On Windows and Linux, 3D content that stops changing, such as a still 3D picture, no longer falls back to 2D after a few seconds: the display stays in 3D while it is on screen.",
+      "Automatic 3D is updated to version 0.9.9.",
+      "Auto-published from displayxr-browser-pvt @ 039786ff8b33d927a41f384a633521a982a83196.",
+      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
+      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…",
+      "Linux (.deb, x64): sudo apt install ./displayxr-browser_1.14.9-1_amd64.deb - needs displayxr-runtime (>= 2.62.0) from DisplayXR/displayxr-runtime releases. A newer .deb upgrades in place; there is no apt repository."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-marble@v0.2.0",
