@@ -42,6 +42,11 @@ export const roadmapSections: RoadmapSection[] = [
           "Initial release of the Unreal plugin for UE 5.7 on Windows, macOS, and Android — eye-tracked Kooima stereo, camera- and display-centric rigs, Blueprint components, material expressions, and zero-copy atlas handoff",
       },
       {
+        title: "Godot plugin (preview)",
+        description:
+          "First release of the Godot plugin for Godot 4.8 and later on Windows — eye-tracked stereo through Godot's own XR path, camera- and display-centric rig nodes, 2D/3D switching, and a sample project",
+      },
+      {
         title: "Standard OpenXR app compatibility",
         description:
           "Apps built against the standard OpenXR API work with DisplayXR without modification",

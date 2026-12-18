@@ -62,6 +62,15 @@ export const ecosystemRepos: EcosystemRepo[] = [
     status: "shipping",
   },
   {
+    name: "displayxr-godot",
+    repo: "DisplayXR/displayxr-godot",
+    description:
+      "Godot plugin (Godot 4.8+) with eye-tracked stereo, camera- and display-centric rig nodes, 2D/3D switching, and a sample project. A preview on Windows.",
+    url: "https://github.com/DisplayXR/displayxr-godot",
+    category: "engines",
+    status: "preview",
+  },
+  {
     name: "displayxr-conversion-open",
     repo: "DisplayXR/displayxr-conversion-open",
     description:

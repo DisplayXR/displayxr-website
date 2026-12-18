@@ -14,7 +14,7 @@ import { AppWindow, FileCode2, HelpCircle, Layers, LifeBuoy, MessagesSquare, Pla
 export const metadata: Metadata = {
   title: "Developers",
   description:
-    "Build for spatial displays: 3D web pages in a few lines of JavaScript, native OpenXR apps on Windows, macOS, Linux and Android, or Unity and Unreal. No spatial display needed to start.",
+    "Build for spatial displays: 3D web pages in a few lines of JavaScript, native OpenXR apps on Windows, macOS, Linux and Android, or Unity, Unreal and Godot. No spatial display needed to start.",
 };
 
 const link = "text-accent hover:text-accent-hover underline underline-offset-2";
@@ -36,6 +36,7 @@ const ANY_MCP_CLIENT = "npx -y @displayxr/inline3d-tools mcp";
 const ENGINE_FACTS: Record<string, { platforms: string; samplesLabel: string }> = {
   unity: { platforms: "Windows and macOS", samplesLabel: "Unity samples" },
   unreal: { platforms: "Windows, macOS and Android", samplesLabel: "Unreal test project" },
+  godot: { platforms: "Windows", samplesLabel: "Sample project" },
 };
 
 const docs = [
@@ -232,11 +233,11 @@ export default function DevelopersPage() {
         </section>
 
         <section>
-          <h2 className="mb-4 text-2xl font-semibold text-text-primary">Unity and Unreal</h2>
+          <h2 className="mb-4 text-2xl font-semibold text-text-primary">Unity, Unreal and Godot</h2>
           <p className="mb-6 max-w-2xl text-text-secondary leading-relaxed">
             Engine plug-ins with standard engine workflows, no custom forks.
           </p>
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {engines.map((e) => {
               const facts = ENGINE_FACTS[e.id];
               const status = enginePlugins.find((p) => p.engine === e.name)?.status;

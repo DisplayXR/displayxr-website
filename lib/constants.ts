@@ -105,6 +105,7 @@ export const REPO_URLS = {
   unityTest: "https://github.com/DisplayXR/displayxr-unity-samples",
   unreal: "https://github.com/DisplayXR/displayxr-unreal",
   unrealTest: "https://github.com/DisplayXR/displayxr-unreal-test",
+  godot: "https://github.com/DisplayXR/displayxr-godot",
   demoGaussiansplat: "https://github.com/DisplayXR/displayxr-demo-gaussiansplat",
   demoModelviewer: "https://github.com/DisplayXR/displayxr-demo-modelviewer",
   demoMediaplayer: "https://github.com/DisplayXR/displayxr-demo-mediaplayer",

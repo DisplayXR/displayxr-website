@@ -171,7 +171,7 @@ export default function DemosPage() {
             Engine demos
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {engines.map((engine) => {
+            {engines.filter((e) => e.id in engineEditorial).map((engine) => {
               const overlay = engineEditorial[engine.id] ?? {
                 status: "active" as Status,
                 tags: [],

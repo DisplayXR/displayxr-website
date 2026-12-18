@@ -38,7 +38,7 @@ export function Hero() {
               Write once. Run on any spatial display.
             </span>{" "}
             DisplayXR™ is the OpenXR extensions spatial displays need, an
-            open-source reference runtime, Unity and Unreal plug-ins, and a
+            open-source reference runtime, Unity, Unreal and Godot plug-ins, and a
             browser for 3D on the web. Portable across engines, graphics APIs
             and display makers, and agent-ready, with MCP built into the
             runtime.

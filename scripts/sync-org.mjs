@@ -225,6 +225,16 @@ const ENGINES = [
     // a PNG export of the 2D logo alongside them, mirroring displayxr-unity-test.
     logo2d: { repo: "displayxr-unreal-test", path: "Content/Icons/DisplayXRTest_logo_2d_512x512.png" },
   },
+  {
+    id: "godot",
+    name: "Godot",
+    repo: "displayxr-godot",
+    // No separate test repo: the sample scene lives in the plug-in repo's project/.
+    testRepo: "displayxr-godot",
+    // A plain VERSION file; the minimum engine is in the README, not a manifest.
+    versionFrom: { kind: "version-file", path: "VERSION", engineVersion: "Godot 4.8+" },
+    logo2d: { repo: "displayxr-godot", path: "project/icon.png" },
+  },
 ];
 
 const ADR_SOURCES = [
@@ -559,6 +569,10 @@ async function buildEngines() {
         const up = await rawJson(e.repo, e.versionFrom.path);
         version = up.VersionName ? `v${up.VersionName}` : null;
         engineVersion = up.EngineVersion ? `UE ${up.EngineVersion}` : null;
+      } else if (e.versionFrom.kind === "version-file") {
+        const v = (await raw(e.repo, e.versionFrom.path)).trim();
+        version = v ? `v${v}` : null;
+        engineVersion = e.versionFrom.engineVersion ?? null;
       }
       const repoMeta = await api(`/repos/${ORG}/${e.repo}`);
       const rel = await latestRelease(e.repo);

@@ -125,8 +125,8 @@ export const FAQ_GROUPS: FaqGroup[] = [
         a: "It is a standard OpenXR binary, so check which extensions are offered before enabling the XR_DXR ones; on a headset runtime they are absent. With no OpenXR runtime installed, your app needs its own 2D path, as with any OpenXR app.",
       },
       {
-        q: "Which Unity and Unreal versions are supported?",
-        a: "The Unity plug-in supports Unity 2022.3 LTS and later, including Unity 6, on Windows, macOS, Linux and Android. The Unreal plug-in supports Unreal Engine 5.7 on Windows, macOS and Android and is in beta. Both use the DisplayXR runtime's ready-to-render views, so neither does its own projection math.",
+        q: "Which Unity, Unreal and Godot versions are supported?",
+        a: "The Unity plug-in supports Unity 2022.3 LTS and later, including Unity 6, on Windows, macOS, Linux and Android. The Unreal plug-in supports Unreal Engine 5.7 on Windows, macOS and Android and is in beta. The Godot plug-in supports Godot 4.8 and later on Windows and is a preview. All three use the DisplayXR runtime's ready-to-render views, so none does its own projection math.",
       },
       {
         q: "Do my users have to install DisplayXR first?",

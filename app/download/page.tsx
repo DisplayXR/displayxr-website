@@ -17,9 +17,11 @@ const EXT = (f: string) => (f.match(/\.(tar\.gz|[a-z]+)$/i)?.[0] ?? "").toLowerC
 export default function DownloadPage() {
   const unity = engines.find((e) => e.id === "unity");
   const unreal = engines.find((e) => e.id === "unreal");
+  const godot = engines.find((e) => e.id === "godot");
   const devkits = [
     { name: "Unity plug-in", desc: unity?.version ? `Version ${unity.version.replace(/^v/, "")}` : "UPM package", href: `${REPO_URLS.unity}/releases` },
     { name: "Unreal plug-in", desc: unreal?.version ? `Version ${unreal.version.replace(/^v/, "")}` : "Unreal Engine plug-in", href: `${REPO_URLS.unreal}/releases` },
+    { name: "Godot plug-in", desc: godot?.version ? `Version ${godot.version.replace(/^v/, "")}, preview` : "Godot plug-in, preview", href: `${REPO_URLS.godot}/releases` },
     { name: "Unity samples", desc: "Built sample apps", href: `${REPO_URLS.unitySamples}/releases` },
     { name: "Input plug-in kit", desc: "Build support for a stylus or controller", href: REPO_URLS.inputTemplate },
   ];

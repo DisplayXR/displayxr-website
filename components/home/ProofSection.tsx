@@ -22,7 +22,7 @@ const receipts = [
   },
 ];
 
-const PLATFORMS = ["Windows", "macOS", "Linux", "Android", "Unity", "Unreal", "The web"];
+const PLATFORMS = ["Windows", "macOS", "Linux", "Android", "Unity", "Unreal", "Godot", "The web"];
 
 export function ProofSection() {
   // Banner-tier only, with the feed's aging, so the strip never shows stale news.

@@ -107,6 +107,16 @@ export const NEWS_KIND_LABELS: Record<NewsKind, string> = {
  */
 export const NEWS: NewsItem[] = [
   {
+    id: "godot-plugin-preview",
+    date: "2026-12-18",
+    kind: "engine",
+    tier: "banner",
+    headline: "Godot joins Unity and Unreal: plug-in preview",
+    blurb:
+      "A Godot 4.8 plug-in for Windows renders eye-tracked stereo through Godot's own XR path, with camera- and display-centric rig nodes, 2D/3D switching and a sample project.",
+    href: "https://github.com/DisplayXR/displayxr-godot/releases/tag/v0.1.0",
+  },
+  {
     id: "dxr-play-windows",
     date: "2026-12-14",
     kind: "product",

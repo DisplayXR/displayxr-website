@@ -208,7 +208,7 @@ export default function PlatformSupportPage() {
             Engine Plugins
           </h2>
           <p className="text-sm text-text-secondary mb-6">
-            Standard engine integrations for Unity and Unreal.
+            Standard engine integrations for Unity, Unreal and Godot.
           </p>
           <Table headers={["Engine", "Status", "Notes"]}>
             {enginePlugins.map((row) => (
