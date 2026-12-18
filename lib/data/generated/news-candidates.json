@@ -27,6 +27,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-runtime@v2.76.7",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.7",
+    "title": "v2.76.7",
+    "date": "2026-12-18",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.7",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.15.0",
     "repo": "displayxr-browser",
     "tag": "v1.15.0",
@@ -413,20 +424,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.76.3",
-    "repo": "displayxr-runtime",
-    "tag": "v2.76.3",
-    "title": "DisplayXR Runtime v2.76.3",
-    "date": "2026-12-13",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.3",
-    "prerelease": false,
-    "featureLines": [
-      "A declared view rig may now follow navigation (`XR_DXR_view_rig` spec 6), and the macOS service no longer leaks its weave output surface. The Android runtime APK now embeds Leia plug-in v2.31.6.",
-      "feat(view_rig): spec 6 - a declared view rig may follow navigation (ADR-034 Amendment 9) (#2973)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-ultraleap@v0.2.3",
