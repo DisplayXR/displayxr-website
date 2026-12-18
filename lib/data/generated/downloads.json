@@ -69,7 +69,7 @@
         "Windows": {
           "file": "DisplayXRSetup-2.76.7.exe",
           "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.76.7/DisplayXRSetup-2.76.7.exe",
-          "size": 50660610
+          "size": 50928696
         },
         "macOS": {
           "file": "DisplayXR-Installer-2.76.7.pkg",
