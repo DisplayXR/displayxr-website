@@ -114,18 +114,23 @@
     {
       "id": "conversion_open",
       "repo": "displayxr-conversion-open",
-      "version": "0.3.1",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.3.1",
+      "version": "0.4.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.4.0",
       "files": {
         "Windows": {
-          "file": "DisplayXROpenConversionSetup-0.3.1.exe",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.1/DisplayXROpenConversionSetup-0.3.1.exe",
-          "size": 51220728
+          "file": "DisplayXROpenConversionSetup-0.4.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.4.0/DisplayXROpenConversionSetup-0.4.0.exe",
+          "size": 51126211
+        },
+        "macOS": {
+          "file": "DisplayXROpenConversion-0.4.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.4.0/DisplayXROpenConversion-0.4.0.pkg",
+          "size": 10078614
         },
         "Linux": {
-          "file": "displayxr-open-conversion_0.3.1_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.1/displayxr-open-conversion_0.3.1_amd64.deb",
-          "size": 36919374
+          "file": "displayxr-open-conversion_0.4.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.4.0/displayxr-open-conversion_0.4.0_amd64.deb",
+          "size": 36922844
         }
       }
     },
@@ -261,7 +266,7 @@
         "Windows": {
           "file": "DisplayXRAvatarSetup-0.15.3.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.3/DisplayXRAvatarSetup-0.15.3.exe",
-          "size": 8741528
+          "size": 8856344
         },
         "macOS": {
           "file": "DisplayXRAvatar-0.15.3.pkg",

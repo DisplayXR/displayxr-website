@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-conversion-open@v0.4.0",
+    "repo": "displayxr-conversion-open",
+    "tag": "v0.4.0",
+    "title": "v0.4.0",
+    "date": "2026-12-18",
+    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.4.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.15.0",
     "repo": "displayxr-browser",
     "tag": "v1.15.0",
@@ -767,20 +778,6 @@
       "EarthView now always has something to show. The bundled keyless Paris sample works fully offline, and if a Google key is configured but Google's servers can't be reached (no network, firewall, timeout), EarthView falls back to the Paris …",
       "Keyless Paris sample is offline by construction: it never touches the network, and a Google session that cannot fetch its tileset falls back to the bundled sample automatically (#101)",
       "The keyless sample is now described as a coarse preview in the app, the installers and the docs, with a pointer to adding a Google key for full detail (#102)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-conversion-open@v0.3.0",
-    "repo": "displayxr-conversion-open",
-    "tag": "v0.3.0",
-    "title": "v0.3.0",
-    "date": "2026-12-01",
-    "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.3.0",
-    "prerelease": false,
-    "featureLines": [
-      "New DisplayXR v3 app icon and installer artwork. The provider is now named **DXR Open Conversion** (it was DisplayXR Open Conversion), in Apps & Features, the installer, the Linux package, `displayxr-cli conv list` and the DXR Dashboard.",
-      "Unchanged: install folders, registry keys, the uninstall entry and file names. An existing install upgrades in place."
     ],
     "looksMechanical": false
   },
