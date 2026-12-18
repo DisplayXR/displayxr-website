@@ -33,27 +33,22 @@
   },
   "runtimeVersion": "2.76.8",
   "browser": {
-    "version": "1.15.0",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.0",
+    "version": "1.15.1",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.1",
     "files": {
       "Windows": {
-        "file": "DisplayXR-Browser-Setup-1.15.0.exe",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.0/DisplayXR-Browser-Setup-1.15.0.exe",
-        "size": 226607248
-      },
-      "macOS": {
-        "file": "DisplayXR-Browser-1.15.0-mac-arm64.dmg",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.0/DisplayXR-Browser-1.15.0-mac-arm64.dmg",
-        "size": 232020078
+        "file": "DisplayXR-Browser-Setup-1.15.1.exe",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-Setup-1.15.1.exe",
+        "size": 226652920
       },
       "Linux": {
-        "file": "displayxr-browser_1.15.0-1_amd64.deb",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.0/displayxr-browser_1.15.0-1_amd64.deb",
-        "size": 140288416
+        "file": "displayxr-browser_1.15.1-1_amd64.deb",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/displayxr-browser_1.15.1-1_amd64.deb",
+        "size": 140283276
       },
       "Android": {
-        "file": "DisplayXR-Browser-1.15.0-android-arm64.apk",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.0/DisplayXR-Browser-1.15.0-android-arm64.apk",
+        "file": "DisplayXR-Browser-1.15.1-android-arm64.apk",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-1.15.1-android-arm64.apk",
         "size": 357433954
       }
     }
@@ -69,7 +64,7 @@
         "Windows": {
           "file": "DisplayXRSetup-2.76.8.exe",
           "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.76.8/DisplayXRSetup-2.76.8.exe",
-          "size": 50660849
+          "size": 50928880
         },
         "macOS": {
           "file": "DisplayXR-Installer-2.76.8.pkg",

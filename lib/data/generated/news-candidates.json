@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.15.1",
+    "repo": "displayxr-browser",
+    "tag": "v1.15.1",
+    "title": "DisplayXR Browser v1.15.1",
+    "date": "2026-12-18",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-conversion-open@v0.4.0",
     "repo": "displayxr-conversion-open",
     "tag": "v0.4.0",
@@ -50,12 +61,14 @@
     "id": "displayxr-runtime@v2.76.8",
     "repo": "displayxr-runtime",
     "tag": "v2.76.8",
-    "title": "v2.76.8",
+    "title": "DisplayXR Runtime v2.76.8",
     "date": "2026-12-18",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.8",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "On Android, an app whose session runs in the runtime service now receives `XrEventDataRenderingModeChangedDXR` for its own 2D/3D request. Before, a 2D/3D switch from such an app worked once, and the app kept the wrong idea of the mode af…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.15.0",
@@ -196,25 +209,6 @@
       "**Inline 3D on Android:** the runtime now takes the caller's queue of waiting frames into account when it predicts when a frame reaches the screen. `debug.dxr.weave_pf_queue=0` switches this off.",
       "**Catalog:** DXR Play is available as an optional Windows component. (#3018, #3025)",
       "**Atlas capture for developers:** a capture trigger can name one process (`displayxr_atlas_trigger.<exe>.<pid>`), so two copies of the same app no longer write the same file. (#3037)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.14.7",
-    "repo": "displayxr-browser",
-    "tag": "v1.14.7",
-    "title": "DisplayXR Browser v1.14.7",
-    "date": "2026-12-15",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.7",
-    "prerelease": false,
-    "featureLines": [
-      "MP4 videos with AAC sound now play, with sound, on Android. Before, such a video did not play at all.",
-      "Windows, macOS and Linux: no functional changes in this version.",
-      "Auto-published from displayxr-browser-pvt @ 3ab68d4dc182f6185f701a59d6598d2b62ae504c.",
-      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
-      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…",
-      "Linux (.deb, x64): sudo apt install ./displayxr-browser_1.14.7-1_amd64.deb - needs displayxr-runtime (>= 2.62.0) from DisplayXR/displayxr-runtime releases. A newer .deb upgrades in place; there is no apt repository.",
-      "macOS (.dmg, Apple silicon): open DisplayXR-Browser-1.14.7-mac-arm64.dmg and drag the browser to Applications. Developer ID signed and notarized. Glasses-free 3D needs the DisplayXR runtime 2.53.0 or newer (DisplayXR-Installer-*.pkg from…"
     ],
     "looksMechanical": false
   },
