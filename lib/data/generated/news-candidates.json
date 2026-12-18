@@ -7,6 +7,22 @@
     "date": "2026-12-18",
     "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/tag/v0.4.0",
     "prerelease": false,
+    "featureLines": [
+      "**2D-to-3D conversion on a Mac.** A new signed and notarized macOS installer for Apple silicon (macOS 14 or newer), `DisplayXROpenConversion-0.4.0.pkg`, lets DisplayXR Browser 1.15.0 convert 2D videos and photos to 3D on a Mac.",
+      "On a Mac, video depth runs on Core ML with two new models made for it.",
+      "macOS installer: signed, notarized `.pkg` for Apple silicon (macOS 14 or newer). It refuses to install over a DisplayXR runtime older than 2.47.1, and its uninstaller keeps your downloaded models",
+      "Core ML: video depth uses two models made for Core ML on a Mac; every other execution provider keeps its models, and a fallback from Core ML to the CPU uses the original model again (#28)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-godot@v0.1.0",
+    "repo": "displayxr-godot",
+    "tag": "v0.1.0",
+    "title": "DisplayXR Godot plugin v0.1.0",
+    "date": "2026-12-18",
+    "url": "https://github.com/DisplayXR/displayxr-godot/releases/tag/v0.1.0",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -20,7 +36,7 @@
     "prerelease": false,
     "featureLines": [
       "The browser now builds on Chromium 160 (before: 158), with the fixes and security updates that come with it.",
-      "On a Mac, the browser is ready for converting 2D videos and photos to 3D. This also needs DisplayXR runtime 2.76.1 or newer and a converter for macOS. No converter for macOS has been published yet, so the menu items stay hidden until one…",
+      "On a Mac, the browser can now convert 2D videos and photos to 3D, as on Windows. It needs DisplayXR runtime 2.76.1 or newer and a converter for macOS, such as DXR Open Conversion 0.4.0 or newer (DisplayXROpenConversion-0.4.0.pkg, https:/…",
       "On a Mac, this release also brings what the other platforms got in 1.14.9: overlapping 3D pictures keep their 3D, and automatic 3D is updated to version 0.9.9.",
       "Known limits:",
       "If the DisplayXR service restarts while the browser is open, 3D may not come back until you restart the browser.",

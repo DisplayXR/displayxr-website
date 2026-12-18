@@ -20,5 +20,16 @@
     "testRepoUrl": "https://github.com/DisplayXR/displayxr-unreal-test",
     "releaseUrl": "https://github.com/DisplayXR/displayxr-unreal/releases/tag/v0.13.2",
     "logo": "/engines/unreal/DisplayXRTest_logo_2d_512x512.png"
+  },
+  {
+    "id": "godot",
+    "name": "Godot",
+    "version": "v0.1.0",
+    "engineVersion": "Godot 4.8+",
+    "description": "Godot Engine plugin for DisplayXR",
+    "repoUrl": "https://github.com/DisplayXR/displayxr-godot",
+    "testRepoUrl": "https://github.com/DisplayXR/displayxr-godot",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-godot/releases/tag/v0.1.0",
+    "logo": "/engines/godot/icon.png"
   }
 ]

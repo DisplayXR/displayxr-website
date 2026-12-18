@@ -120,7 +120,7 @@
         "Windows": {
           "file": "DisplayXROpenConversionSetup-0.4.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.4.0/DisplayXROpenConversionSetup-0.4.0.exe",
-          "size": 51126211
+          "size": 51222032
         },
         "macOS": {
           "file": "DisplayXROpenConversion-0.4.0.pkg",
