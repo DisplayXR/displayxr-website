@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-installer@v2.9.64",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.64",
+    "title": "DisplayXR v2.9.64",
+    "date": "2026-12-19",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.64",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.15.1",
     "repo": "displayxr-browser",
     "tag": "v1.15.1",
@@ -327,25 +338,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-installer@v2.9.61",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.61",
-    "title": "DisplayXR v2.9.61",
-    "date": "2026-12-14",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.61",
-    "prerelease": false,
-    "featureLines": [
-      "**Hand tracking with Ultraleap.** The DisplayXR Dashboard now downloads Ultraleap's tracking software from Ultraleap, shows the progress, starts its installer and sets up hand tracking for your 3D display. There are no manual steps in a …",
-      "**Convert in DXR Browser recovers by itself.** If a conversion was refused because the converter was still starting, it now starts again on its own.",
-      "**3D Model Builder.** The Dashboard picks the right model for your PC. Research models, and models you have just built, work without a restart.",
-      "**DXR Browser 1.14.6.** Explore also works on pages opened from your PC.",
-      "**New Splat viewer 1.32.1 and Model Viewer 0.45.1**, with a better first view of the models.",
-      "**LeiaSR set up for you.** On a PC without LeiaSR, setup now installs LeiaSR 1.39.1 from GitHub.",
-      "**Full Changelog**: https://github.com/DisplayXR/displayxr-installer/compare/v2.9.60...v2.9.61"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-installer@v2.9.62",
