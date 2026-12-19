@@ -3,12 +3,14 @@
     "id": "displayxr-demo-marble@v0.2.1",
     "repo": "displayxr-demo-marble",
     "tag": "v0.2.1",
-    "title": "v0.2.1",
+    "title": "DXR Marble v0.2.1",
     "date": "2026-12-19",
     "url": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.2.1",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Windows:** the app, its Start-menu shortcut and the installer now use the rounded DisplayXR icon."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-installer@v2.9.64",
@@ -17,6 +19,17 @@
     "title": "DisplayXR v2.9.64",
     "date": "2026-12-19",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.64",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-ultraleap@v0.2.4",
+    "repo": "displayxr-ultraleap",
+    "tag": "v0.2.4",
+    "title": "v0.2.4",
+    "date": "2026-12-19",
+    "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.4",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -868,20 +881,6 @@
       "feat(pack): hand landmarker models in the pack, per-role requirements",
       "feat(capture): one shared stream per camera per process",
       "feat(capture): Windows webcam capture with Media Foundation"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-ultraleap@v0.2.0",
-    "repo": "displayxr-ultraleap",
-    "tag": "v0.2.0",
-    "title": "v0.2.0",
-    "date": "2026-12-01",
-    "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.0",
-    "prerelease": false,
-    "featureLines": [
-      "New DisplayXR v3 app icon and installer artwork. The provider is now named **DXR Ultraleap Hands** (it was DisplayXR Ultraleap Hands), in Apps & Features, the installer, `displayxr-cli input list` and the DXR Dashboard.",
-      "Unchanged: install folder, registry keys, the uninstall entry and file names. An existing install upgrades in place. Built at DisplayXR Runtime v2.70.12; the verified runtime range is in `ultraleap-hands.catalog.json` (currently 2.70.12 …"
     ],
     "looksMechanical": false
   },
