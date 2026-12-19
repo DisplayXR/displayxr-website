@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-marble@v0.2.1",
+    "repo": "displayxr-demo-marble",
+    "tag": "v0.2.1",
+    "title": "v0.2.1",
+    "date": "2026-12-19",
+    "url": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.2.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-installer@v2.9.64",
     "repo": "displayxr-installer",
     "tag": "v2.9.64",
@@ -1047,7 +1058,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.63",
+    "title": "Android tablet bundle (latest) — v2.9.64",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,
