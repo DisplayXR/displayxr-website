@@ -3,9 +3,23 @@
     "id": "displayxr-demo-marble@v0.3.0",
     "repo": "displayxr-demo-marble",
     "tag": "v0.3.0",
-    "title": "v0.3.0",
+    "title": "DXR Marble v0.3.0",
     "date": "2026-12-20",
     "url": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.3.0",
+    "prerelease": false,
+    "featureLines": [
+      "**Android: real gravity.** The board is level when the device lies flat, and the ball rolls the way you tilt it, in landscape and portrait. The game no longer takes the pose you hold as level, and the double tap is gone.",
+      "**Windows:** no change to the game."
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.76.9",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.9",
+    "title": "v2.76.9",
+    "date": "2026-12-20",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.9",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -238,23 +252,6 @@
       "Android: on supported tablets, the two front lenses are now opened as separate camera sessions, so each image carries its own capture time and left and right are paired by when they were really taken. If the separate sessions cannot be o…",
       "Android: separate capture sessions for the front camera pair, with matched exposure, aligned frame starts, and automatic fallback to the combined camera (#692)",
       "Android: on the same tablets, eye tracking that starts while the front cameras are already in use now works from the camera's own images, instead of taking a lens away from the camera (#692)"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-runtime@v2.76.5",
-    "repo": "displayxr-runtime",
-    "tag": "v2.76.5",
-    "title": "DisplayXR Runtime v2.76.5",
-    "date": "2026-12-16",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.5",
-    "prerelease": false,
-    "featureLines": [
-      "2D-to-3D conversion recovers by itself after a failed model load or download, 3D from a USB stereo camera keeps its pace during long video calls, and inline 3D on Android is timed more accurately to the screen.",
-      "**USB stereo cameras (Windows):** the two pictures are now aligned on the GPU instead of the CPU, so the camera no longer slows down during a long call. Set `DXR_STEREO_CAMERA_GPU_REMAP=0` to go back to the CPU path. (#3044)",
-      "**Inline 3D on Android:** the runtime now takes the caller's queue of waiting frames into account when it predicts when a frame reaches the screen. `debug.dxr.weave_pf_queue=0` switches this off.",
-      "**Catalog:** DXR Play is available as an optional Windows component. (#3018, #3025)",
-      "**Atlas capture for developers:** a capture trigger can name one process (`displayxr_atlas_trigger.<exe>.<pid>`), so two copies of the same app no longer write the same file. (#3037)"
     ],
     "looksMechanical": false
   },
