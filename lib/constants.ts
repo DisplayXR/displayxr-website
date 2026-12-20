@@ -125,4 +125,4 @@ export const REPO_URLS = {
 
 // The DisplayXR Gallery is a hosted site published directly from a private
 // repo — there is no public source or feedback repo for it.
-export const GALLERY_URL = "https://displayxr-gallery.vercel.app";
+export const GALLERY_URL = "https://gallery.displayxr.org";
