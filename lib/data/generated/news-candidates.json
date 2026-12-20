@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-marble@v0.3.0",
+    "repo": "displayxr-demo-marble",
+    "tag": "v0.3.0",
+    "title": "v0.3.0",
+    "date": "2026-12-20",
+    "url": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.3.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-marble@v0.2.1",
     "repo": "displayxr-demo-marble",
     "tag": "v0.2.1",

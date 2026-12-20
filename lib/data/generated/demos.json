@@ -20,8 +20,8 @@
     "type": "3d",
     "icon": "/demos/displayxr-demo-marble/icon.png",
     "repoUrl": "https://github.com/DisplayXR/displayxr-demo-marble",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.2.1",
-    "tag": "v0.2.1"
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.3.0",
+    "tag": "v0.3.0"
   },
   {
     "id": "earthview",
