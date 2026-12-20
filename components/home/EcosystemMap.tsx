@@ -55,11 +55,14 @@ export function EcosystemMap() {
             <img src="/icons/gallery.png" alt="" width={20} height={20} className="mr-1.5 inline-block h-5 w-5 rounded-md align-[-0.2em]" />
             DisplayXR Gallery
           </a>{" "}
-          is a live gallery of 3D photography: a curated set of stereo
-          captures, woven natively in the DisplayXR Browser and degrading to a
-          cursor-driven parallax preview in any other browser. It doubles as
-          the reference for how an inline-3D page should behave &mdash; the
-          same page serves both, with no separate 3D build.
+          is a home for real stereo photography: captures from stereo
+          cameras, phones that take spatial photos and dedicated 3D cameras,
+          posted by stereo-photography enthusiasts. Pictures from cameras the
+          Gallery can check carry a Verified capture badge. The same page
+          weaves natively on a spatial display in the DisplayXR Browser and
+          falls back to a parallax preview in any other browser, with no
+          separate 3D build, so it also serves as the reference for how an
+          inline-3D page should behave.
         </p>
         <p className="text-text-secondary leading-relaxed mb-12 max-w-2xl">
           Every photo carries per-eye depth, so a Depth view can turn any shot

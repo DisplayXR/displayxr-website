@@ -29,7 +29,7 @@ export const FLAGSHIPS: Flagship[] = [
     id: "gallery",
     name: "DisplayXR Gallery",
     url: GALLERY_URL,
-    story: "A social feed of 3D photos and short 3D videos, shared by link.",
+    story: "A gallery of real stereo captures: photos and short videos from stereo cameras, phones that take spatial photos and 3D cameras, shared by link.",
     uses: ["addImage", "addVideo", "lazy walls", "share by URL"],
     image: "/art/browser/uc-photos.webp",
     icon: "/icons/gallery.png",
