@@ -51,6 +51,8 @@ export function EcosystemMap() {
             rel="noopener noreferrer"
             className="text-accent hover:text-accent-hover underline underline-offset-2"
           >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/icons/gallery.png" alt="" width={20} height={20} className="mr-1.5 inline-block h-5 w-5 rounded-md align-[-0.2em]" />
             DisplayXR Gallery
           </a>{" "}
           is a live gallery of 3D photography: a curated set of stereo

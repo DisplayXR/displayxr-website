@@ -13,6 +13,8 @@ export type Flagship = {
   story: string;
   uses: string[];
   image: string;
+  /** Optional brand app tile (public/icons/<name>.png), shown beside the name. */
+  icon?: string;
   /**
    * Pre-launch status (see the design spec §7). "cleared": final. "pending":
    * the card's media is a concept illustration and its copy is draft until
@@ -30,6 +32,7 @@ export const FLAGSHIPS: Flagship[] = [
     story: "A social feed of 3D photos and short 3D videos, shared by link.",
     uses: ["addImage", "addVideo", "lazy walls", "share by URL"],
     image: "/art/browser/uc-photos.webp",
+    icon: "/icons/gallery.png",
     status: "pending",
     pendingNote: "Media: use only cleared feed content in captures.",
   },

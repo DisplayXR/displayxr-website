@@ -169,7 +169,10 @@ export default function BrowserPage() {
                   <Image src={f.image} alt="" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
                 </div>
                 <div className="flex flex-1 flex-col p-6">
-                  <h3 className="mb-2 text-xl font-semibold text-text-primary">{f.name}</h3>
+                  <h3 className="mb-2 flex items-center gap-2.5 text-xl font-semibold text-text-primary">
+                    {f.icon && <Image src={f.icon} alt="" width={32} height={32} className="h-8 w-8 flex-none rounded-lg" />}
+                    {f.name}
+                  </h3>
                   <p className="mb-4 text-sm leading-relaxed text-text-secondary">{f.story}</p>
                   <ul className="mb-5 flex flex-wrap gap-1.5">
                     {f.uses.map((u) => (
