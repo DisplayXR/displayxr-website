@@ -87,8 +87,16 @@ function Steps({ os, data }: { os: Platform; data: DownloadsData }) {
         {browser ? (
           <Dl f={browser} label={`Download the Browser for ${os}`} />
         ) : os === "macOS" ? (
-          // No Mac asset on the browser release; /download's macOS steps send people to the Dashboard.
-          <p className="text-sm text-text-secondary">On a Mac, add it from the Dashboard&apos;s Extras page after installing DisplayXR.</p>
+          // The newest browser release can lack the Mac .dmg (v1.15.1 did); the releases page has the latest that carries one.
+          browserRel && (
+            <p className="text-sm text-text-secondary">
+              On the{" "}
+              <a href={browserRel.replace(/\/tag\/[^/]+$/, "")} className={link}>
+                Browser releases
+              </a>{" "}
+              page, download the newest <span className="font-mono">mac-arm64.dmg</span> (Apple silicon Macs).
+            </p>
+          )
         ) : (
           browserRel && (
             <a href={browserRel} className={link}>
