@@ -14,12 +14,18 @@
     "id": "displayxr-runtime@v2.76.10",
     "repo": "displayxr-runtime",
     "tag": "v2.76.10",
-    "title": "v2.76.10",
+    "title": "DisplayXR Runtime v2.76.10",
     "date": "2026-12-21",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.10",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Android: CNSDK 0.10.129.** The Leia runtime APK bundles the CNSDK 0.10.129 loader, and the pinned CNSDK service APKs move to 0.10.129, matching Leia plug-in v2.31.9. The face landmark model now runs on the device's AI chip (NPU) by def…",
+      "**Windows: D3D11 camera textures and a fenced weave input ring (#3066)** — off by default. `XR_DXR_stereo_camera` v10 can deliver camera frames as shared D3D11 textures with ready/release fences; `XR_DXR_weave` v24 adds a fenced input ri…",
+      "**Windows installer: updating through `dxr-get` works again.** The installer's client sweep no longer ends the program that started it, so `dxr-get install runtime` finishes and starts the service afterwards.",
+      "feat(stereo-camera, weave): D3D11 camera textures and a fenced weave input ring (Windows), off by default (`DXR_STEREO_CAMERA_D3D11`). The camera's reported `maxFrameRate` is now the higher of its advertised and measured rate. (#3066)",
+      "feat(drift-audit): `drift_audit.py spec-floor --scan FILE --declared X.Y.Z`, so a consumer's release can refuse an understated minimum runtime; the browser's floor is now read from its own required-specs header. (#3077)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-marble@v0.3.0",

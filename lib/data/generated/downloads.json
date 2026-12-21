@@ -69,7 +69,7 @@
         "Windows": {
           "file": "DisplayXRSetup-2.76.10.exe",
           "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.76.10/DisplayXRSetup-2.76.10.exe",
-          "size": 50675449
+          "size": 50943680
         },
         "macOS": {
           "file": "DisplayXR-Installer-2.76.10.pkg",
@@ -348,7 +348,7 @@
         "Windows": {
           "file": "DisplayXROpenTrackingSetup-0.2.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-tracking-open/releases/download/v0.2.0/DisplayXROpenTrackingSetup-0.2.0.exe",
-          "size": 17346245
+          "size": 17356824
         },
         "macOS": {
           "file": "DisplayXR-OpenTracking-0.2.0.pkg",
