@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-runtime@v2.76.10",
+    "repo": "displayxr-runtime",
+    "tag": "v2.76.10",
+    "title": "v2.76.10",
+    "date": "2026-12-21",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.10",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-marble@v0.3.0",
     "repo": "displayxr-demo-marble",
     "tag": "v0.3.0",
@@ -195,21 +206,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.76.6",
-    "repo": "displayxr-runtime",
-    "tag": "v2.76.6",
-    "title": "DisplayXR Runtime v2.76.6",
-    "date": "2026-12-17",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.6",
-    "prerelease": false,
-    "featureLines": [
-      "On Android, face tracking and its camera now stop when the last 3D content is gone. On Windows, 2D-to-3D conversion handles letterboxed video better.",
-      "**Windows catalog:** DisplayXR Marble is now listed. (#3055)",
-      "**Android stereo camera:** the rectification of the two pictures can run on the GPU. This is off by default. (#3062)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.14.8",
