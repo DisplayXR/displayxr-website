@@ -39,7 +39,12 @@
       "Windows": {
         "file": "DisplayXR-Browser-Setup-1.15.1.exe",
         "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-Setup-1.15.1.exe",
-        "size": 226652920
+        "size": 226652928
+      },
+      "macOS": {
+        "file": "DisplayXR-Browser-1.15.1-mac-arm64.dmg",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-1.15.1-mac-arm64.dmg",
+        "size": 232032097
       },
       "Linux": {
         "file": "displayxr-browser_1.15.1-1_amd64.deb",
@@ -86,23 +91,23 @@
     {
       "id": "leia_plugin",
       "repo": "displayxr-leia-plugin",
-      "version": "2.31.8",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.8",
+      "version": "2.31.9",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.9",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaSRSetup-2.31.8.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.8/DisplayXRLeiaSRSetup-2.31.8.exe",
-          "size": 1010424
+          "file": "DisplayXRLeiaSRSetup-2.31.9.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.9/DisplayXRLeiaSRSetup-2.31.9.exe",
+          "size": 882175
         },
         "macOS": {
-          "file": "DisplayXRLeiaSRPlugin-2.31.8.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.8/DisplayXRLeiaSRPlugin-2.31.8.pkg",
-          "size": 213711
+          "file": "DisplayXRLeiaSRPlugin-2.31.9.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.9/DisplayXRLeiaSRPlugin-2.31.9.pkg",
+          "size": 213690
         },
         "Linux": {
-          "file": "displayxr-leia-sr_2.31.8_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.8/displayxr-leia-sr_2.31.8_amd64.deb",
-          "size": 497990
+          "file": "displayxr-leia-sr_2.31.9_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.9/displayxr-leia-sr_2.31.9_amd64.deb",
+          "size": 497950
         }
       }
     },
