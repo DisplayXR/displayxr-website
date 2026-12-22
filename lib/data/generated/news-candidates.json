@@ -14,6 +14,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-ultraleap@v0.2.5",
+    "repo": "displayxr-ultraleap",
+    "tag": "v0.2.5",
+    "title": "v0.2.5",
+    "date": "2026-12-22",
+    "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.5",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.46.0",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.46.0",
@@ -713,17 +724,6 @@
       "View: a reconverged picture is shown through the common window of both eyes, replacing the mirror-filled edge (#302)"
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-ultraleap@v0.2.1",
-    "repo": "displayxr-ultraleap",
-    "tag": "v0.2.1",
-    "title": "v0.2.1",
-    "date": "2026-12-04",
-    "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-ultraleap@v0.2.2",
