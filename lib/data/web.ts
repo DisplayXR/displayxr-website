@@ -29,7 +29,7 @@ export type SdkModule = {
 };
 
 // Subpath exports of @displayxr/inline3d, checked against the published
-// package's `exports` (1.51.1). Modules marked preview can change their
+// package's `exports` (1.72.0; /lift pending web-sdk text). Modules marked preview can change their
 // options in a minor release (SDK docs/sdk-stability.md); tiers follow that doc.
 export const SDK_MODULES: SdkModule[] = [
   { path: "@displayxr/inline3d", what: "The core: 3D photos (addImage), 3D video (addVideo) and live WebGL scenes (addScene). Dependency-free." },
