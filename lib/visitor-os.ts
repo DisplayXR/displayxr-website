@@ -18,8 +18,10 @@ export function useVisitorOS(): VisitorOS | null {
     const ua = `${nav.userAgentData?.platform ?? ""} ${navigator.userAgent}`;
     // iPadOS reports itself as a Mac; a touch screen gives it away.
     const touchMac = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+    // An Android tablet asking for desktop sites says "X11; Linux x86_64"; a touch screen gives it away.
+    const touchLinux = /Linux|X11/.test(ua) && !/CrOS/.test(ua) && navigator.maxTouchPoints > 0;
     if (/iPhone|iPad|iPod/.test(ua) || touchMac) setOS("iOS");
-    else if (/Android/i.test(ua)) setOS("Android");
+    else if (/Android/i.test(ua) || touchLinux) setOS("Android");
     else if (/Win/.test(ua)) setOS("Windows");
     else if (/Mac/.test(ua)) setOS("macOS");
     else if (/Linux|X11|CrOS/.test(ua)) setOS("Linux");
