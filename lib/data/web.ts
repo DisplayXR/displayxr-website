@@ -29,7 +29,9 @@ export type SdkModule = {
 };
 
 // Subpath exports of @displayxr/inline3d, checked against the published
-// package's `exports` (1.72.0; /lift pending web-sdk text). Modules marked preview can change their
+// package's `exports` (1.72.0). Advanced entry points (model/three, splat/playcanvas, splat/rig,
+// call/full) are left out. Tiers per web-sdk 2026-12-21: stable = root + /three;
+// /cursor-depth and /undock unconfirmed, so shown as preview. Modules marked preview can change their
 // options in a minor release (SDK docs/sdk-stability.md); tiers follow that doc.
 export const SDK_MODULES: SdkModule[] = [
   { path: "@displayxr/inline3d", what: "The core: 3D photos (addImage), 3D video (addVideo) and live WebGL scenes (addScene). Dependency-free." },
@@ -38,12 +40,13 @@ export const SDK_MODULES: SdkModule[] = [
   { path: "/player", what: "A 3D movie player with transport controls: side-by-side, top-bottom or mono.", preview: true },
   { path: "/call", what: "A drop-in video-call element for up to four people, with no accounts. openTabShare() shares a browser tab in 3D.", preview: true },
   { path: "/camera", what: "The stereo camera as a primitive: open the 3D camera, show it in a tile, capture side-by-side photos and video.", preview: true },
+  { path: "/lift", what: "Convert to 3D: turns an ordinary video or image on your page into 3D in place, using the converter installed with DisplayXR. With no converter, the page keeps its 2D element.", preview: true },
   { path: "/splat", what: "Gaussian splats: captured places and objects as a 3D tile.", preview: true },
   { path: "/viewer", what: "Framing, orbit and idle turntable for scene viewers.", preview: true },
   { path: "/hands", what: "Tracked hands, and pinch to orbit in the model, splat and scene viewers.", preview: true },
-  { path: "/depth", what: "Depth measurements: how far a subject sits in front of or behind the glass, in units that hold on any panel." },
-  { path: "/cursor-depth", what: "The depth-aware cursor's placement maths, so a pointer sits just in front of the 3D content it hovers." },
-  { path: "/undock", what: "Lift a window's model or splat into a floating viewer over the desktop." },
+  { path: "/depth", what: "Depth measurements: how far a subject sits in front of or behind the glass, in units that hold on any panel.", preview: true },
+  { path: "/cursor-depth", what: "The depth-aware cursor's placement maths, so a pointer sits just in front of the 3D content it hovers.", preview: true },
+  { path: "/undock", what: "Lift a window's model or splat into a floating viewer over the desktop.", preview: true },
 ];
 
 export type UseCase = {

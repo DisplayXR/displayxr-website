@@ -96,6 +96,14 @@ export default function DevelopersPage() {
             other browser it is the same page in 2D.
           </p>
           <CodeSnippet code={HELLO_WORLD} label="index.html" />
+          {/* Text from web-sdk, 2026-12-21: installHint() shipped in 1.71.0 (offset/zIndex in 1.72.0). */}
+          <p className="mt-4 max-w-2xl text-sm text-text-secondary leading-relaxed">
+            Optional: call <code className="font-mono text-xs">installHint()</code> (
+            <code className="font-mono text-xs">import {"{ installHint }"} from &apos;@displayxr/inline3d&apos;</code>) to show
+            visitors on an ordinary browser a small, dismissible &ldquo;View in 3D&rdquo; chip that links to{" "}
+            <a href="/get" className="text-accent hover:text-accent-hover underline underline-offset-2">displayxr.org/get</a>.
+            It is off unless you add it, and never shows where 3D already works.
+          </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Button href="/browser#build">Full guide</Button>
           </div>

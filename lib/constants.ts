@@ -75,7 +75,7 @@ export const DISCUSSIONS_URL = "https://github.com/DisplayXR/displayxr-runtime/d
 // Live inline-3D samples, served from displayxr-web via GitHub Pages.
 export const WEB_SAMPLES_URL = "https://displayxr.github.io/displayxr-web/";
 
-// Pinned SDK version shown in snippets. Bump with the browser's SDK pin policy.
+// SDK version shown in snippets: npm latest (web-sdk, 2026-12-21).
 export const INLINE3D_VERSION = "1.72.0";
 
 export const DOWNLOAD_HREF = "/download";
