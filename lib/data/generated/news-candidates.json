@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-runtime@v2.77.0",
+    "repo": "displayxr-runtime",
+    "tag": "v2.77.0",
+    "title": "v2.77.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.77.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.46.0",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.46.0",
@@ -7,8 +18,17 @@
     "date": "2026-12-21",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.46.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Animated models hold still.** They no longer auto-rotate by default, so the animation is what moves.",
+      "**A Library for your own models.** Add a folder and browse its models; each one gets a thumbnail made for you, in 3D, without having to open it first. On Android the Library also keeps a Recent list.",
+      "**Cut-outs and see-through materials.** glTF `alphaMode` MASK and BLEND are now supported: leaves, fences and decals cut out cleanly, and transparent surfaces are sorted so they layer correctly.",
+      "**Ollo, a new animated character, in the Samples.**",
+      "**Heavy models render much faster.** Dense, heavily shaded scenes now shade each pixel once, use a shader tailored to each material, and limit glass effects to the part of the screen the glass covers.",
+      "Library: \"Add folder...\" lists the folder's models with thumbnails made automatically, including for models never opened (#231, #232)",
+      "Android: Recent in the Library, folder access handed back when its last Recent entry is removed (#231)",
+      "Models load in the background, so the viewer stays responsive while a model opens (#232)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-plugin@v2.31.9",
@@ -148,26 +168,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.76.7",
-    "repo": "displayxr-runtime",
-    "tag": "v2.76.7",
-    "title": "DisplayXR Runtime v2.76.7",
-    "date": "2026-12-18",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.7",
-    "prerelease": false,
-    "featureLines": [
-      "**Android stereo camera:** image alignment (rectification) of the stereo camera's frames now runs on the GPU by default instead of the CPU, so long calls are no longer stopped by the system for CPU use. Any GPU failure falls back to the …",
-      "**Windows weave timing:** the Windows service now acts on weave present feedback (`XR_DXR_weave` v22), and `XR_DXR_weave` v23 adds `XrWeaveOutputDisplayTimeDXR`: the submit reply returns the predicted display time of this frame and the n…",
-      "**Catalog:** signed release assets list a `dl.displayxr.org` mirror copy first, and only after the mirror copy's hash has been checked against the release (#3067).",
-      "**Conversion:** an app's task warm (`xrRequestLiftTaskWarmDXR`) now retries a task that failed with a retryable error (for example a network failure), instead of leaving it failed until the backoff timer (#3070).",
-      "feat(service): rectify stereo camera NV12 frames on the GPU by default on Android (#3064)",
-      "feat(weave): XR_DXR_weave v23 - XrWeaveOutputDisplayTimeDXR",
-      "feat(ipc,oxr): return the predicted display time in the weave_submit reply",
-      "feat(weave): Windows and Android engines keep the published display time"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.76.8",
