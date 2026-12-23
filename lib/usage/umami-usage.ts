@@ -46,7 +46,7 @@ async function get<T>(
   );
   const r = await fetch(`${BASE}/websites/${WEBSITE_ID}${path}?${qs}`, {
     headers: { "x-umami-api-key": API_KEY, accept: "application/json" },
-    next: { revalidate: 3600 },
+    cache: "no-store", // the finished report is stored instead (report.ts)
   });
   if (!r.ok) throw new Error(`Umami ${r.status}`);
   return r.json() as Promise<T>;
@@ -78,7 +78,8 @@ export async function getUmamiUsage(days: number): Promise<UmamiUsage> {
       unclassified: 0,
       error: "Umami not configured.",
     };
-  const endAt = Date.now();
+  // Rounded to the hour, so the same hour asks the same URLs.
+  const endAt = Math.floor(Date.now() / 3600000) * 3600000;
   const range = { startAt: endAt - days * 86400000, endAt };
   try {
     const visitors = await get<{ x: string | null; y: number }[]>("/metrics", {

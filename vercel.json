@@ -6,8 +6,8 @@
       "schedule": "*/5 * * * *"
     },
     {
-      "path": "/api/usage/snapshot",
-      "schedule": "15 7 * * *"
+      "path": "/api/usage/refresh",
+      "schedule": "5 * * * *"
     }
   ]
 }

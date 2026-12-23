@@ -1,11 +1,9 @@
 import "server-only";
 import { list, put } from "@vercel/blob";
-import {
-  classify,
-  USAGE_REPOS,
-  type UsageComponent,
-  type UsagePlatform,
-} from "./classify";
+import { classify, USAGE_REPOS } from "./classify";
+import type { Cells, Snapshot } from "./cells";
+
+export { cell, type Cells, type Snapshot } from "./cells";
 
 // GitHub release file downloads per component and platform. GitHub keeps only a
 // running total per file (no dates, no country), so a daily cron stores one
@@ -17,17 +15,6 @@ const TOKEN =
   process.env.GITHUB_DASHBOARD_TOKEN || process.env.GITHUB_TOKEN || "";
 const PREFIX = "usage/gh-downloads/";
 
-export type Cells = Partial<
-  Record<UsageComponent, Partial<Record<UsagePlatform, number>>>
->;
-
-export interface Snapshot {
-  day: string; // YYYY-MM-DD (UTC)
-  at: string; // ISO time taken
-  cells: Cells;
-  skipped: number; // downloads of files left out (checksums, SDK artifacts, ...)
-}
-
 interface GhRelease {
   tag_name: string;
   draft: boolean;
@@ -35,10 +22,7 @@ interface GhRelease {
   assets: { name: string; download_count: number }[];
 }
 
-async function releases(
-  repo: string,
-  revalidate: number,
-): Promise<GhRelease[]> {
+async function releases(repo: string): Promise<GhRelease[]> {
   const out: GhRelease[] = [];
   for (let page = 1; page <= 10; page++) {
     const r = await fetch(
@@ -48,7 +32,8 @@ async function releases(
           accept: "application/vnd.github+json",
           ...(TOKEN ? { authorization: `Bearer ${TOKEN}` } : {}),
         },
-        next: { revalidate },
+        // A page of 100 releases can pass Next's 2 MB fetch-cache limit; the finished report is stored instead.
+        cache: "no-store",
       },
     );
     if (!r.ok) throw new Error(`GitHub ${repo} ${r.status}`);
@@ -60,11 +45,14 @@ async function releases(
 }
 
 /** Current running totals, straight from GitHub. */
-export async function currentTotals(revalidate = 3600): Promise<Snapshot> {
+export async function currentTotals(): Promise<Snapshot> {
   const cells: Cells = {};
   let skipped = 0;
-  for (const { repo, component } of USAGE_REPOS) {
-    for (const rel of await releases(repo, revalidate)) {
+  const all = await Promise.all(
+    USAGE_REPOS.map(async (r) => ({ ...r, rels: await releases(r.repo) })),
+  );
+  for (const { component, rels } of all) {
+    for (const rel of rels) {
       if (rel.draft || !rel.published_at) continue;
       // Automated service-APK releases in the browser repo (~1,000 downloads per file).
       if (/^cnsdk-services/i.test(rel.tag_name)) {
@@ -117,14 +105,4 @@ export async function listSnapshots(): Promise<Snapshot[]> {
     }),
   );
   return snaps.filter((s): s is Snapshot => !!s);
-}
-
-export function cell(
-  c: Cells,
-  comp: UsageComponent,
-  plat?: UsagePlatform,
-): number {
-  const row = c[comp] ?? {};
-  if (plat) return row[plat] ?? 0;
-  return Object.values(row).reduce((s, n) => s + (n ?? 0), 0);
 }
