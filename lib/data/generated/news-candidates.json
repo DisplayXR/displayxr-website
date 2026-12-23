@@ -7,6 +7,20 @@
     "date": "2026-12-23",
     "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.46.1",
     "prerelease": false,
+    "featureLines": [
+      "**Ollo is now a furry character.** The animated sample is a new model with fur and a face that moves, and it plays five animations: Idle, Wave, Talk, Happy and Boop. It replaces the earlier toy robot in the Samples.",
+      "New furry Ollo sample, with a new Library thumbnail in 2D and 3D (#244)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-runtime@v2.77.1",
+    "repo": "displayxr-runtime",
+    "tag": "v2.77.1",
+    "title": "v2.77.1",
+    "date": "2026-12-23",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.77.1",
+    "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -193,19 +207,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.76.8",
-    "repo": "displayxr-runtime",
-    "tag": "v2.76.8",
-    "title": "DisplayXR Runtime v2.76.8",
-    "date": "2026-12-18",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.76.8",
-    "prerelease": false,
-    "featureLines": [
-      "On Android, an app whose session runs in the runtime service now receives `XrEventDataRenderingModeChangedDXR` for its own 2D/3D request. Before, a 2D/3D switch from such an app worked once, and the app kept the wrong idea of the mode af…"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-browser@v1.15.0",
