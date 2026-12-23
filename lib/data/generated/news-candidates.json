@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-modelviewer@v0.46.1",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.46.1",
+    "title": "v0.46.1",
+    "date": "2026-12-23",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.46.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-runtime@v2.77.0",
     "repo": "displayxr-runtime",
     "tag": "v2.77.0",
@@ -390,26 +401,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.45.0",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.45.0",
-    "title": "v0.45.0",
-    "date": "2026-12-14",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.45.0",
-    "prerelease": false,
-    "featureLines": [
-      "**The Library is now the home screen.** The viewer opens on the in-app Library of samples and your models. Launching with a model path, or with `DXR_MODELVIEWER_BROWSER=model`, still opens straight on the model.",
-      "**New viewer chrome, shared with the splat viewer:** a dock, top and bottom bars that hide on their own, a side rail in landscape windows, and a chip that shows the current setting. The model is framed inside the area the chrome leaves f…",
-      "**New bundled samples**, each with a thumbnail rendered by the viewer itself: Sentinel Robot, Bronze Horse, Roman Bust, Sneaker, Jetpack Cat and Sea Turtle. Monster Hunter is fixed.",
-      "The in-app Library is the home screen; a model path or `DXR_MODELVIEWER_BROWSER=model` opens directly on the model (47aa20b).",
-      "Viewer chrome from the shared DisplayXR UI kit on every platform: dock, auto-hiding bars, landscape rail and the setting chip, with chrome-aware framing (7305614).",
-      "Sample thumbnails are rendered by the viewer, looking down on each model and filling the tile (a27caee, a5fbf15, bde4ac3).",
-      "New samples Sentinel Robot, Bronze Horse, Roman Bust, Sneaker, Jetpack Cat and Sea Turtle; Sneaker and Sea Turtle open at a hero angle facing the viewer (bed60df, c28e285, 0b2da32, d05f3de, b93b325).",
-      "The material test scenes and a few older samples (Fox, Box Animated, Animated Morph Cube, Tree Cascade) are no longer listed in the Library (98964af, 97f5e32, 8c6f715)."
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-modelviewer@v0.45.1",
