@@ -175,8 +175,13 @@ export function GetDisplayXR({ data }: { data: DownloadsData }) {
               </p>
               {os === "Android" && (
                 <p className="text-xs leading-relaxed text-text-secondary">
-                  Open this page on the tablet: the app installs everything over Wi-Fi, no computer needed. No store listing,
-                  so Android asks you to allow the install.
+                  Open this page on the tablet: the app installs everything over Wi-Fi, no computer needed. In{" "}
+                  <strong>DXR Dashboard</strong>, tick <strong>Include in Update all</strong> on the DXR Browser row of the
+                  Components tab before you tap <strong>Install and update</strong>, then restart when it says so.{" "}
+                  <a href="/get" className={link}>
+                    Step by step, with a test photo
+                  </a>
+                  .
                   {zip && (
                     <>
                       {" "}For developers and testers:{" "}
@@ -234,8 +239,9 @@ export function GetDisplayXR({ data }: { data: DownloadsData }) {
             <h2 id="have-h" className="text-xs font-semibold uppercase tracking-wider text-text-secondary">Already have DisplayXR?</h2>
             {os === "Android" ? (
               <p className="text-sm leading-relaxed text-text-primary">
-                Open <strong>DXR Installer</strong> on the tablet and tap <strong>Install / Update</strong>. It updates what
-                you have and keeps your settings.
+                Open <strong>DXR Dashboard</strong> on the tablet, go to the <strong>Components</strong> tab and tap{" "}
+                <strong>Update all</strong>. It updates what you have and keeps your settings. To add the browser, tick{" "}
+                <strong>Include in Update all</strong> on its row first.
               </p>
             ) : os === "Windows" ? (
               <>

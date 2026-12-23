@@ -81,7 +81,7 @@ export const RERUN_NOTE: Record<Platform, string> = {
   Windows: "You can untick anything but DisplayXR itself during install. Avatar and EarthView start unticked: tick them to download them during install. Running the installer again later updates what you have and keeps your settings.",
   macOS: "Choose Customize during install to leave out any demo, or to add Avatar and EarthView, which start unticked. Running the installer again later updates what you have and keeps your settings.",
   Linux: "Avatar and EarthView are separate downloads, below. Running ./install.sh again later updates what you have and keeps your settings.",
-  Android: "Tick Avatar or EarthView in DXR Installer to add them. Open it again later and tap Install / Update: it updates what you have and keeps your settings.",
+  Android: "To add Avatar or EarthView, tick Include in Update all on their row in DXR Dashboard's Components tab. Open it again later and tap Update all: it updates what you have and keeps your settings.",
 };
 
 export type Step = { title: string; body: string };
@@ -102,11 +102,11 @@ export const STEPS: Record<Platform, Step[]> = {
     { title: "Open a demo", body: "Start Media Player or Model Viewer from your apps." },
     { title: "Open the Dashboard", body: "Check your display is found and in 3D, and add the extras below if you want them." },
   ],
-  // From displayxr-installer android-installer/README.md (installer app 0.4.2).
+  // Labels from DXR Dashboard 0.7.0 (bundle v2.9.65), checked by phone-install 2026-12-22.
   Android: [
     { title: "Install the installer app", body: "Download it on the tablet and open it. Android asks to allow installs from this source: allow it, then tap Install." },
-    { title: "Install DisplayXR", body: "Open DXR Installer, allow it to install apps, tick the Browser if you want it, then tap Install / Update and confirm each package." },
-    { title: "Restart the tablet", body: "When the installer says so. It is not optional: without it the screen can stay in 2D. Then open a demo from the app list." },
+    { title: "Install DisplayXR", body: "Open DXR Dashboard. On Home, tap Allow this app to install apps and switch it on. On the Components tab, tick Include in Update all on the DXR Browser row, then tap Install and update and tap Install for each app." },
+    { title: "Restart the tablet", body: "When the installer says so. It is not optional: without it the screen can stay in 2D. Then open DXR Browser from the home screen to see 3D web pages." },
   ],
 };
 
@@ -175,7 +175,7 @@ export const ADDONS: Addon[] = [
     descOn: {
       Windows: "A see-through 3D avatar over your live screen. Tick it in the DisplayXR installer to download it during install, or add it later.",
       macOS: "A see-through 3D avatar over your live screen. In the DisplayXR installer, choose Customize and tick it, or download it here.",
-      Android: "A see-through 3D avatar over your live screen. Tick it in DXR Installer, or download it here.",
+      Android: "A see-through 3D avatar over your live screen. Tick it in DXR Dashboard's Components tab, or download it here.",
     },
     facts: [{ k: "Needs", v: "DisplayXR, from the installer above." }],
     ways: {
@@ -195,7 +195,7 @@ export const ADDONS: Addon[] = [
     descOn: {
       Windows: "Fly over 3D cities streamed from Google Photorealistic 3D Tiles. Tick it in the DisplayXR installer to download it during install, or add it later.",
       macOS: "Fly over 3D cities streamed from Google Photorealistic 3D Tiles. In the DisplayXR installer, choose Customize and tick it, or download it here.",
-      Android: "Fly over 3D cities streamed from Google Photorealistic 3D Tiles. Tick it in DXR Installer, or download it here.",
+      Android: "Fly over 3D cities streamed from Google Photorealistic 3D Tiles. Tick it in DXR Dashboard's Components tab, or download it here.",
     },
     facts: [{ k: "Needs", v: "DisplayXR, from the installer above, and your own Google Map Tiles API key." }],
     ways: {

@@ -32,6 +32,10 @@ function parseFrom(raw: string | null): URL | null {
 // The Android Browser keeps Chromium's package id (displayxr-browser-pvt docs/release-and-distribution.md).
 const ANDROID_BROWSER_PACKAGE = "org.chromium.chrome";
 
+// A stereo photo with no people (LEGO House), for checking 3D after an install.
+export const TEST_PHOTO =
+  "https://gallery.displayxr.org/p/9e0e2b14-35d9-5746-b631-54000f1ee7ba";
+
 /** An Android link that opens the page in the DXR Browser; if it is missing, the page opens where it is. */
 function androidOpenIn(u: URL): string {
   return `intent://${u.host}${u.pathname}${u.search}${u.hash}#Intent;scheme=${u.protocol.replace(":", "")};package=${ANDROID_BROWSER_PACKAGE};S.browser_fallback_url=${encodeURIComponent(u.href)};end`;
@@ -94,12 +98,7 @@ function Steps({ os, data }: { os: Platform; data: DownloadsData }) {
     const app = data.installer?.androidApp;
     return (
       <ol className="flex flex-col gap-8">
-        <Step n={1} title="Install DisplayXR and the Browser">
-          <p className="text-sm text-text-secondary">
-            On the tablet, download the installer app and open it. Allow
-            installs from this source, tick the Browser, then tap Install /
-            Update. Restart the tablet when it says so.
-          </p>
+        <Step n={1} title="Install DisplayXR and the DXR Browser">
           {app ? (
             <Dl f={app} label="Download the installer app" primary />
           ) : (
@@ -107,15 +106,70 @@ function Steps({ os, data }: { os: Platform; data: DownloadsData }) {
               Get DisplayXR
             </a>
           )}
-        </Step>
-        {browser && (
-          <Step n={2} title="Already have DisplayXR?">
-            <p className="text-sm text-text-secondary">
-              Install only the Browser.
+          <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm text-text-secondary">
+            <li>
+              Open the download on the tablet. When Android asks, allow installs
+              from this source. Then open{" "}
+              <strong className="text-text-primary">DXR Dashboard</strong>.
+            </li>
+            <li>
+              On Home, tap{" "}
+              <strong className="text-text-primary">
+                Allow this app to install apps
+              </strong>
+              , switch it on, and go back.
+            </li>
+            <li>
+              Open the <strong className="text-text-primary">Components</strong>{" "}
+              tab. On the DXR Browser row, tick
+              <strong className="text-text-primary">
+                Include in Update all
+              </strong>{" "}
+              (about 330 MB).
+            </li>
+            <li>
+              Tap{" "}
+              <strong className="text-text-primary">Install and update</strong>{" "}
+              at the bottom. Android asks you to confirm each app: tap Install
+              every time (about 10 times). If it shows &ldquo;App
+              installed&rdquo;, tap Done, not Open.
+            </li>
+            <li>When DisplayXR asks about notifications, tap Allow.</li>
+            <li>
+              Restart the tablet when the red card says so, then unlock it.
+            </li>
+          </ol>
+          {browser && (
+            <p className="text-xs text-text-secondary">
+              Already have DisplayXR?{" "}
+              <a
+                href={browser.url}
+                className={link}
+                data-umami-event="get-download"
+                data-umami-event-file={browser.file}
+              >
+                Download only the Browser
+              </a>
+              .
             </p>
-            <Dl f={browser} label="Download the Browser" />
-          </Step>
-        )}
+          )}
+        </Step>
+        <Step n={2} title="Check that 3D works">
+          <p className="text-sm text-text-secondary">
+            Open <strong className="text-text-primary">DXR Browser</strong> from
+            the home screen. On its first start, tap Stay signed out, then No
+            thanks. A link tapped in an email or chat opens your usual browser
+            instead, which shows only 2D. In DXR Browser, open{" "}
+            <a href={TEST_PHOTO} className={link}>
+              this test photo
+            </a>
+            : it should show in 3D.
+          </p>
+          <p className="text-xs text-text-secondary">
+            Viewing 3D needs no permission. The camera is only asked for if you
+            take 3D photos yourself.
+          </p>
+        </Step>
       </ol>
     );
   }
