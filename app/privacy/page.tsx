@@ -54,10 +54,12 @@ export default function PrivacyPage() {
 
         <H2>DisplayXR Browser</H2>
         <P>
-          The DisplayXR Browser is built on Chromium. It has no account, no sync and no usage or crash
-          reporting. Its start page, hosted on GitHub Pages, checks updates.displayxr.org for a newer
+          The DisplayXR Browser is built on Chromium. It has no account, no sync and no crash
+          reporting. Its start page, hosted on GitHub Pages, checks feed.displayxr.org for a newer
           version with a plain request that carries no identifier, and nothing installs by itself.
-          Like any Chromium-based browser, it still contacts Google for Safe Browsing,
+          The first check each day adds one to a daily count of active browsers by country and
+          operating system. We keep only those totals, not your IP address or anything that
+          identifies you or your browser. Like any Chromium-based browser, it still contacts Google for Safe Browsing,
           certificate-revocation and component updates, and for search suggestions if Google is your
           search engine.
         </P>
