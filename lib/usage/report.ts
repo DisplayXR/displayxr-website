@@ -6,6 +6,7 @@ import {
   storeSnapshot,
   type Snapshot,
 } from "./github-downloads";
+import { getActiveBrowsers } from "./active-browsers";
 import { getUmamiUsage, type UmamiUsage } from "./umami-usage";
 
 // The finished /admin/usage numbers, built by an hourly cron (api/usage/refresh)
@@ -33,9 +34,10 @@ export async function readReport(): Promise<UsageReport | null> {
 export async function buildReport(
   prev: UsageReport | null,
 ): Promise<UsageReport> {
-  const [gh, snaps] = await Promise.all([
+  const [gh, snaps, browsers] = await Promise.all([
     currentTotals().catch((e: Error) => e),
     listSnapshots().catch(() => [] as Snapshot[]),
+    getActiveBrowsers().catch((e: Error) => e),
   ]);
   // Start or continue the daily history: one stored snapshot per UTC day.
   if (!(gh instanceof Error) && snaps.at(-1)?.day !== gh.day) {
@@ -55,6 +57,9 @@ export async function buildReport(
     gh: gh instanceof Error ? (prev?.gh ?? null) : gh,
     ghError: gh instanceof Error ? gh.message : null,
     snaps: snaps.slice(-120),
+    browsers:
+      browsers instanceof Error ? (prev?.browsers ?? null) : browsers,
+    browsersError: browsers instanceof Error ? browsers.message : null,
   };
 }
 

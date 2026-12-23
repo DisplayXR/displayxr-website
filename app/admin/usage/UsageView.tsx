@@ -6,6 +6,11 @@ import {
   PLATFORMS,
   type UsageComponent,
 } from "@/lib/usage/classify";
+import {
+  BROWSER_PLATFORMS,
+  BROWSER_PLATFORM_LABEL,
+  type ActiveBrowsers,
+} from "@/lib/usage/browser-types";
 import { cell, type Snapshot } from "@/lib/usage/cells";
 import type { Range, UsageReport } from "@/lib/usage/report-types";
 import { WorldMap } from "./WorldMap";
@@ -27,9 +32,62 @@ const countryName = (a2: string) => {
 const LAYERS = {
   visitors: "site visitors",
   clicks: "download clicks",
+  browsers: "active browsers",
 } as const;
 export type Layer = keyof typeof LAYERS;
 const RANGES: Range[] = [7, 30, 90];
+
+const avgFmt = (n: number) =>
+  n ? (n >= 10 ? nf.format(Math.round(n)) : n.toFixed(1)) : "–";
+const dayAdd = (day: string, n: number) =>
+  new Date(new Date(`${day}T00:00:00Z`).getTime() + n * 86400000)
+    .toISOString()
+    .slice(0, 10);
+
+interface BrowserCountry {
+  country: string;
+  avg: number;
+  byPlatform: Record<string, number>;
+  latest: number;
+}
+
+/** Average active browsers per day over the last `days` complete UTC days. */
+function browserStats(b: ActiveBrowsers, at: string, days: number) {
+  const today = at.slice(0, 10);
+  const latestDay = dayAdd(today, -1);
+  let start = dayAdd(today, -days);
+  if (b.since && b.since > start) start = b.since;
+  const n =
+    start > latestDay
+      ? 0
+      : Math.round(
+          (new Date(`${latestDay}T00:00:00Z`).getTime() -
+            new Date(`${start}T00:00:00Z`).getTime()) /
+            86400000,
+        ) + 1;
+  const by = new Map<string, BrowserCountry>();
+  for (const r of b.rows) {
+    if (r.day < start || r.day > latestDay) continue;
+    const c = by.get(r.country) ?? {
+      country: r.country,
+      avg: 0,
+      byPlatform: {},
+      latest: 0,
+    };
+    c.avg += r.count;
+    c.byPlatform[r.platform] = (c.byPlatform[r.platform] ?? 0) + r.count;
+    if (r.day === latestDay) c.latest += r.count;
+    by.set(r.country, c);
+  }
+  const rows = [...by.values()];
+  if (n > 0)
+    for (const c of rows) {
+      c.avg /= n;
+      for (const k of Object.keys(c.byPlatform)) c.byPlatform[k] /= n;
+    }
+  rows.sort((a, b) => b.avg - a.avg || b.latest - a.latest);
+  return { rows, n, start, latestDay };
+}
 
 function diff(a: Snapshot, b: Snapshot, comp: UsageComponent): number {
   return Math.max(0, cell(b.cells, comp) - cell(a.cells, comp));
@@ -62,9 +120,17 @@ export function UsageView({
   const gh = report.gh;
   const snaps = report.snaps;
 
+  const browsers = report.browsers ?? null;
+  const bs =
+    layer === "browsers" && browsers
+      ? browserStats(browsers, report.at, days)
+      : null;
+
   const values: Record<string, number> = {};
-  for (const c of umami.countries)
-    values[c.country] = layer === "visitors" ? c.visitors : c.clicks;
+  if (bs) for (const c of bs.rows) values[c.country] = c.avg;
+  else
+    for (const c of umami.countries)
+      values[c.country] = layer === "visitors" ? c.visitors : c.clicks;
   const rows = [...umami.countries].sort(
     (a, b) => b.clicks - a.clicks || b.visitors - a.visitors,
   );
@@ -86,7 +152,7 @@ export function UsageView({
       <section className="flex flex-col gap-4">
         <div className="flex flex-wrap items-center gap-2">
           <h2 className="mr-4 text-lg font-semibold text-text-primary">
-            By country (displayxr.org)
+            By country
           </h2>
           {(Object.keys(LAYERS) as Layer[]).map((l) => (
             <button
@@ -110,7 +176,62 @@ export function UsageView({
             </button>
           ))}
         </div>
-        {umami.error ? (
+        {layer === "browsers" ? (
+          !browsers || !bs ? (
+            <p className="text-sm text-text-secondary">
+              No browser counts yet
+              {report.browsersError ? ` (${report.browsersError})` : ""}. They
+              come from feed.displayxr.org once counting has started.
+            </p>
+          ) : (
+            <>
+              <WorldMap values={values} label="active browsers per day" />
+              <p className="text-xs text-text-secondary">
+                {bs.n > 0
+                  ? `Average active DisplayXR Browsers per day over ${bs.n} complete UTC day${bs.n === 1 ? "" : "s"} (${bs.start} to ${bs.latestDay}), about ${avgFmt(bs.rows.reduce((s, c) => s + c.avg, 0))} a day; ${fmt(bs.rows.reduce((s, c) => s + c.latest, 0))} on ${bs.latestDay}.`
+                  : "No complete day counted yet."}{" "}
+                A browser counts once a day, at its first update check, so days
+                are never added up. Counting started on {browsers.since || "–"}
+                ; country from the request&apos;s IP, which is not stored.
+                Windows on Arm counts as Windows.
+              </p>
+              <div className="overflow-x-auto rounded-lg border border-border">
+                <table className="w-full text-sm">
+                  <thead className="bg-surface">
+                    <tr>
+                      <th className={th}>Country</th>
+                      <th className={th}>Per day</th>
+                      {BROWSER_PLATFORMS.map((p) => (
+                        <th key={p} className={th}>
+                          {BROWSER_PLATFORM_LABEL[p]}
+                        </th>
+                      ))}
+                      <th className={th}>{bs.latestDay}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {bs.rows.slice(0, 60).map((c) => (
+                      <tr key={c.country} className="border-t border-border">
+                        <td className={`${td} text-text-primary`}>
+                          {c.country === "XX"
+                            ? "Unknown"
+                            : countryName(c.country)}
+                        </td>
+                        <td className={td}>{avgFmt(c.avg)}</td>
+                        {BROWSER_PLATFORMS.map((p) => (
+                          <td key={p} className={td}>
+                            {avgFmt(c.byPlatform[p] ?? 0)}
+                          </td>
+                        ))}
+                        <td className={td}>{fmt(c.latest)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
+          )
+        ) : umami.error ? (
           <p className="text-sm text-red-400">Umami: {umami.error}</p>
         ) : (
           <>

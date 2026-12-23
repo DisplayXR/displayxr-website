@@ -15,9 +15,8 @@ import { UsageView, type Layer } from "./UsageView";
 // Download and visitor numbers for /admin. Step 1: only data we already have
 // (Umami site analytics + GitHub release download totals). An hourly cron builds
 // the report (lib/usage/report.ts); this page only reads it, so it loads at once.
-// A later layer for installed/running copies would need a runtime counter, which
-// the privacy page currently rules out; the map takes a values-by-country map,
-// so a layer can be added without changing it.
+// Step 2 adds "active browsers": daily counts from the feed.displayxr.org Worker
+// (lib/usage/active-browsers.ts), described on the privacy page.
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 300;
@@ -35,7 +34,8 @@ export default async function UsagePage({
   const days: Range = RANGES.includes(Number(sp.days) as Range)
     ? (Number(sp.days) as Range)
     : 30;
-  const layer: Layer = sp.layer === "visitors" ? "visitors" : "clicks";
+  const layer: Layer =
+    sp.layer === "visitors" || sp.layer === "browsers" ? sp.layer : "clicks";
 
   let report = await readReport().catch(() => null);
   if (!report) {
@@ -65,8 +65,8 @@ export default async function UsagePage({
           Downloads and visitors
         </h1>
         <p className="mt-1 max-w-3xl text-sm text-text-secondary">
-          File downloads, not users or installs. Nothing here counts installed
-          or running copies. Updated {updated} (refreshed every hour).
+          Downloads and visits, plus active DisplayXR Browsers per day. Updated{" "}
+          {updated} (refreshed every hour).
         </p>
       </div>
 
