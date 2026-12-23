@@ -1,35 +1,35 @@
 {
   "installer": {
-    "version": "2.9.65",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.65",
+    "version": "2.9.66",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.66",
     "files": {
       "Windows": {
-        "file": "DisplayXRBundle-2.9.65.exe",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/DisplayXRBundle-2.9.65.exe",
-        "size": 273524376
+        "file": "DisplayXRBundle-2.9.66.exe",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66.exe",
+        "size": 285414269
       },
       "macOS": {
-        "file": "DisplayXRBundle-2.9.65.pkg",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/DisplayXRBundle-2.9.65.pkg",
-        "size": 279032443
+        "file": "DisplayXRBundle-2.9.66.pkg",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66.pkg",
+        "size": 291135865
       },
       "Linux": {
-        "file": "DisplayXRBundle-2.9.65-linux-amd64.tar.gz",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/DisplayXRBundle-2.9.65-linux-amd64.tar.gz",
-        "size": 191766115
+        "file": "DisplayXRBundle-2.9.66-linux-amd64.tar.gz",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66-linux-amd64.tar.gz",
+        "size": 202487396
       },
       "Android": {
-        "file": "DisplayXRBundle-2.9.65-android-arm64.zip",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/DisplayXRBundle-2.9.65-android-arm64.zip",
-        "size": 419465822
+        "file": "DisplayXRBundle-2.9.66-android-arm64.zip",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66-android-arm64.zip",
+        "size": 431430490
       }
     },
     "androidApp": {
-      "file": "DisplayXR-Installer-0.7.0.apk",
-      "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/DisplayXR-Installer-0.7.0.apk",
-      "size": 6985300
+      "file": "DisplayXR-Installer-0.7.2.apk",
+      "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXR-Installer-0.7.2.apk",
+      "size": 6995800
     },
-    "checksumsUrl": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/SHA256SUMS"
+    "checksumsUrl": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/SHA256SUMS"
   },
   "runtimeVersion": "2.76.10",
   "browser": {

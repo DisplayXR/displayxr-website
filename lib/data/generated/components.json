@@ -142,30 +142,30 @@
   {
     "id": "installer",
     "name": "All-in-one Installer",
-    "version": "v2.9.65",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.65",
-    "releaseDate": "2026-12-20",
+    "version": "v2.9.66",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.66",
+    "releaseDate": "2026-12-23",
     "platforms": "Windows · macOS · Linux · Android",
     "downloads": [
       {
         "platform": "Windows",
-        "file": "DisplayXRBundle-2.9.65.exe",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/DisplayXRBundle-2.9.65.exe"
+        "file": "DisplayXRBundle-2.9.66.exe",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66.exe"
       },
       {
         "platform": "macOS",
-        "file": "DisplayXRBundle-2.9.65.pkg",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/DisplayXRBundle-2.9.65.pkg"
+        "file": "DisplayXRBundle-2.9.66.pkg",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66.pkg"
       },
       {
         "platform": "Linux",
-        "file": "DisplayXRBundle-2.9.65-linux-amd64.tar.gz",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/DisplayXRBundle-2.9.65-linux-amd64.tar.gz"
+        "file": "DisplayXRBundle-2.9.66-linux-amd64.tar.gz",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66-linux-amd64.tar.gz"
       },
       {
         "platform": "Android",
-        "file": "DisplayXR-Installer-0.7.0.apk",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.65/DisplayXR-Installer-0.7.0.apk"
+        "file": "DisplayXR-Installer-0.7.2.apk",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXR-Installer-0.7.2.apk"
       }
     ],
     "repoUrl": "https://github.com/DisplayXR/displayxr-installer"

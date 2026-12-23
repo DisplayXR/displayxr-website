@@ -14,6 +14,25 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-installer@v2.9.66",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.66",
+    "title": "DisplayXR v2.9.66",
+    "date": "2026-12-23",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.66",
+    "prerelease": false,
+    "featureLines": [
+      "**Uninstalling the Windows bundle frees about 1 GB.** It now also deletes the component installers it downloaded. The record of accepted licenses stays, so a later install does not ask again. (#160)",
+      "**DisplayXR Runtime 2.76.10** (was 2.76.9), with fixes for updating the runtime from inside DisplayXR on Windows.",
+      "**DXR Model Viewer 0.46.1** (was 0.45.2): a Library for your own models, cut-out and see-through materials, faster heavy models, and the new furry Ollo sample.",
+      "**DXR Leia SR Plug-in 2.31.9** (was 2.31.8) and Android display services 0.10.129 (was 0.10.126): on Android, face tracking runs on the device's AI chip by default.",
+      "**Ultraleap hands 0.2.5** (was 0.2.4), for runtime 2.76.10 and newer.",
+      "**Android: DXR Dashboard** has the browser ticked by default and says Ready when only a 3D app is missing. (#158, #159)",
+      "**Known issue:** a 3D web page can stay flat, or go flat for a while, while DXR Shell is running. Leave the Shell (Ctrl+Shift+Space) to get 3D back. Opening the browser before the Shell may also help (DisplayXR/displayxr-runtime#3100)."
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-runtime@v2.77.1",
     "repo": "displayxr-runtime",
     "tag": "v2.77.1",
@@ -341,21 +360,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-installer@v2.9.63",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.63",
-    "title": "DisplayXR v2.9.63",
-    "date": "2026-12-15",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.63",
-    "prerelease": false,
-    "featureLines": [
-      "**Windows setup page.** The component descriptions are shorter, so that they are not cut off.",
-      "**DXR Model Viewer 0.45.2.** On Windows, F11 now switches to full screen while the Library is open.",
-      "**DXR Marble 0.1.0 on Android.** The Android package now includes DXR Marble, and DXR Dashboard installs it by default."
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-play@v0.1.4",
