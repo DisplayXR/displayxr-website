@@ -17,12 +17,14 @@
     "id": "displayxr-runtime@v2.77.1",
     "repo": "displayxr-runtime",
     "tag": "v2.77.1",
-    "title": "v2.77.1",
+    "title": "DisplayXR Runtime v2.77.1",
     "date": "2026-12-23",
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.77.1",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "Fixes a possible black flash about two seconds after see-through (transparent background) is turned off, seen on some two-GPU laptops with v2.77.0. The lazy present chain introduced in v2.77.0 is now off by default (`DXR_LAZY_PRESENT_CHA…"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-runtime@v2.77.0",
