@@ -121,6 +121,10 @@ export default async function AdminPage() {
             Site analytics &amp; DisplayXR org activity ·{" "}
             <Link href="/admin/social" className="text-accent hover:text-accent-hover">
               Social queue
+            </Link>{" "}
+            ·{" "}
+            <Link href="/admin/usage" className="text-accent hover:text-accent-hover">
+              Downloads map
             </Link>
           </p>
         </div>
