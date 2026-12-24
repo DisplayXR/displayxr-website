@@ -418,6 +418,9 @@ export default function PlayPage() {
                     <td className="px-4 py-4 font-medium text-text-primary">
                       {g.game}
                       {g.unnamed && <span className="font-normal text-text-secondary"> (named at release)</span>}
+                      {g.steamAppId && (
+                        <span className="mt-1 block text-xs font-normal text-text-secondary">Steam app {g.steamAppId}</span>
+                      )}
                       {(() => {
                         const a = gameAsset(g.slug);
                         return a ? (

@@ -1,7 +1,8 @@
 // DisplayXR Play: the games program page (/play). Hand-authored, like
 // lib/data/browser.ts. Game titles appear only once a public release carries
-// them (site rule). DXR Play for Windows names only Steam app ids in its notes,
-// so the table does too.
+// them (site rule). DXR Play's own notes name Steam app ids only; the site names
+// the titles a public release supports, with the app id beside them (David,
+// 2026-12-23). Names as on the Steam store.
 
 import playData from "@/lib/data/generated/play.json";
 
@@ -251,6 +252,8 @@ export interface GameRow {
   /** Matches the `<slug>-mod-<version>.zip` asset in the Android lane's release. */
   slug?: string;
   unnamed?: boolean;
+  /** Steam app id, shown under the title. */
+  steamAppId?: string;
   systems: string;
   route: string;
   status: GameStatus;
@@ -269,7 +272,8 @@ export const GAMES: GameRow[] = [
     notes: "Shadows, fog, sky, hand and HUD correct in both eyes.",
   },
   {
-    game: "Steam app 414340",
+    game: "Hellblade: Senua's Sacrifice",
+    steamAppId: "414340",
     systems: "Windows",
     route: "Engine stereo on Direct3D 12, graphics-layer stereo on Direct3D 11",
     status: "tested",
@@ -277,7 +281,8 @@ export const GAMES: GameRow[] = [
     notes: "Direct3D 12 is its normal route. Checked by a person at a spatial display. May start below the display's full resolution; set that in the game.",
   },
   {
-    game: "Steam app 2461850",
+    game: "Hellblade II: Senua's Saga",
+    steamAppId: "2461850",
     systems: "Windows",
     route: "Engine stereo on Direct3D 12",
     status: "tested",
@@ -285,7 +290,8 @@ export const GAMES: GameRow[] = [
     notes: "Checked by a person at a spatial display. No DLSS in 3D; pick another upscaler in the game's graphics settings.",
   },
   {
-    game: "Steam app 1332010",
+    game: "Stray",
+    steamAppId: "1332010",
     systems: "Windows",
     route: "Engine stereo on Direct3D 11",
     status: "tested",
