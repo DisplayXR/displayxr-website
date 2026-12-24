@@ -1,13 +1,8 @@
-import { Metadata } from "next";
 import { Button } from "@/components/ui/Button";
 import { DexiModel } from "@/components/dexi/DexiModel";
 
-export const metadata: Metadata = {
-  title: "Page not found",
-  robots: { index: false },
-};
-
-export default function NotFound() {
+/** The 404 page's body: Dexi in 3D beside the "not here" text. */
+export function DexiNotFoundView() {
   return (
     <section className="px-6 md:px-12 pt-28 pb-20 md:pt-36 md:pb-28">
       <div className="mx-auto grid max-w-[1100px] items-center gap-10 md:grid-cols-[1fr_minmax(0,440px)]">
