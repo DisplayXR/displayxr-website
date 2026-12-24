@@ -108,9 +108,12 @@ function Steps({ os, data }: { os: Platform; data: DownloadsData }) {
           )}
           <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm text-text-secondary">
             <li>
-              Open the download on the tablet. When Android asks, allow installs
-              from this source. Then open{" "}
-              <strong className="text-text-primary">DXR Dashboard</strong>.
+              Open the downloaded file,{" "}
+              <strong className="text-text-primary">DisplayXR-Installer</strong>,
+              on the tablet. When Android asks, allow installs from this source.
+              It installs an app called{" "}
+              <strong className="text-text-primary">DXR Dashboard</strong>: open
+              it.
             </li>
             <li>
               On Home, tap{" "}
@@ -121,22 +124,28 @@ function Steps({ os, data }: { os: Platform; data: DownloadsData }) {
             </li>
             <li>
               Open the <strong className="text-text-primary">Components</strong>{" "}
-              tab. On the DXR Browser row, tick
+              tab. On the DXR Browser row, tick{" "}
               <strong className="text-text-primary">
                 Include in Update all
               </strong>{" "}
-              (about 330 MB).
+              (about 360 MB).
             </li>
             <li>
               Tap{" "}
               <strong className="text-text-primary">Install and update</strong>{" "}
               at the bottom. Android asks you to confirm each app: tap Install
               every time (about 10 times). If it shows &ldquo;App
-              installed&rdquo;, tap Done, not Open.
+              installed&rdquo;, tap Done, not Open. If an item fails, tap{" "}
+              <strong className="text-text-primary">
+                Retry download + install
+              </strong>
+              .
             </li>
             <li>When DisplayXR asks about notifications, tap Allow.</li>
             <li>
-              Restart the tablet when the red card says so, then unlock it.
+              Go back to the <strong className="text-text-primary">Home</strong>{" "}
+              tab: when its red &ldquo;Restart needed&rdquo; card appears, restart
+              the tablet, then unlock it.
             </li>
           </ol>
           {browser && (
