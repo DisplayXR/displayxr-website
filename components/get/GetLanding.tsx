@@ -106,6 +106,18 @@ function Steps({ os, data }: { os: Platform; data: DownloadsData }) {
               Get DisplayXR
             </a>
           )}
+          {/* Play Protect / Chrome warning text: David approved 2026-12-24
+              (Interlace #3724). Wording from phone-install; no version number. */}
+          <p className="text-sm text-text-secondary">
+            Android and Chrome may warn about the installer because it does not
+            come from Google Play. In Chrome, &ldquo;File might be
+            harmful&rdquo;: tap{" "}
+            <strong className="text-text-primary">Download anyway</strong>. Play
+            Protect, &ldquo;Harmful app blocked: DXR Dashboard&rdquo;: tap{" "}
+            <strong className="text-text-primary">Install anyway</strong>. Only
+            do this for the file you just downloaded from displayxr.org. Play
+            Protect may offer to scan an app first. You can let it.
+          </p>
           <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm text-text-secondary">
             <li>
               Open the downloaded file,{" "}

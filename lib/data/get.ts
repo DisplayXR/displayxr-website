@@ -104,7 +104,7 @@ export const STEPS: Record<Platform, Step[]> = {
   ],
   // Labels from DXR Dashboard 0.7.0 (bundle v2.9.65), checked by phone-install 2026-12-22.
   Android: [
-    { title: "Install the installer app", body: "Download DisplayXR-Installer on the tablet and open it. Android asks to allow installs from this source: allow it, then tap Install. The app is called DXR Dashboard." },
+    { title: "Install the installer app", body: "Download DisplayXR-Installer on the tablet and open it. Android and Chrome may warn about it because it does not come from Google Play: in Chrome tap Download anyway, and if Play Protect says Harmful app blocked: DXR Dashboard, tap Install anyway. Only do this for the file you just downloaded from displayxr.org. Play Protect may offer to scan an app first. You can let it. Android asks to allow installs from this source: allow it, then tap Install. The app is called DXR Dashboard." },
     { title: "Install DisplayXR", body: "Open DXR Dashboard. On Home, tap Allow this app to install apps and switch it on. On the Components tab, tick Include in Update all on the DXR Browser row, then tap Install and update and tap Install for each app. If an item fails, tap Retry download + install." },
     { title: "Restart the tablet", body: "When the red Restart needed card appears on DXR Dashboard's Home tab. It is not optional: without it the screen can stay in 2D. Then open DXR Browser from the home screen to see 3D web pages." },
   ],
