@@ -364,6 +364,16 @@ async function buildDownloads(versions) {
   const inst = await releaseFull("displayxr-installer", null);
   if (!inst) warn("displayxr-installer: no release");
   const bundle = inst ? pickPerOs(inst.files, { Android: /\.zip$/ }) : {};
+  // files.Android is the USB bundle ZIP, never the on-device installer app
+  // (that is androidApp). A vX.Y.Z installer release may carry no Android zip:
+  // the zip then ships as its own android-bundle-<date> release, so fall back
+  // to the rolling android-bundle-latest asset (ANDROID_BUNDLE in lib/constants.ts).
+  if (bundle.Android && !/\.zip$/i.test(bundle.Android.file)) delete bundle.Android;
+  if (inst && !bundle.Android) {
+    const rolling = await releaseFull("displayxr-installer", "android-bundle-latest");
+    const z = rolling?.files.find((f) => f.name === "displayxr-tablet-bundle.zip");
+    if (z) bundle.Android = { file: z.name, url: z.url, size: z.size };
+  }
   for (const os of PLATFORM_ORDER) if (inst && !bundle[os]) warn(`installer ${inst.tag}: no ${os} bundle asset`);
   const androidApp = inst?.files.find((f) => /^DisplayXR-Installer-.*\.apk$/.test(f.name)) || null;
   const sums = inst?.files.find((f) => f.name === "SHA256SUMS") || null;
