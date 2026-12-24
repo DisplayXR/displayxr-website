@@ -1,5 +1,25 @@
 [
   {
+    "id": "displayxr-demo-modelviewer@v0.47.0",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.47.0",
+    "title": "v0.47.0",
+    "date": "2026-12-24",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.47.0",
+    "prerelease": false,
+    "featureLines": [
+      "**Animated models now play by themselves.** A model with two or more animations opens in the new Auto mode: it plays a random action once, returns to its idle animation, then plays another. A model without an idle animation plays its ani…",
+      "**Meet Dexi, the DisplayXR mascot.** The furry sample character, called Ollo until now, has a new name.",
+      "Auto animation mode, on by default for models with two or more animations (#246)",
+      "\"Auto\" is the first entry in the animation picker. Pick any other entry to loop that animation instead.",
+      "The `N` key steps through Auto and then each animation. Play/pause (`K`) also pauses the Auto sequence.",
+      "Changes from one animation to the next blend over a quarter of a second instead of jumping.",
+      "The `play_animation` MCP tool accepts `auto`, and the reported state says whether Auto is on.",
+      "The furry sample is now Dexi, and its file is `Dexi.glb`. The Windows installer removes the old `Ollo.glb` when you update (#245)"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.46.1",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.46.1",
@@ -427,17 +447,6 @@
     "title": "v1.32.1",
     "date": "2026-12-14",
     "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.45.1",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.45.1",
-    "title": "v0.45.1",
-    "date": "2026-12-14",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.45.1",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
