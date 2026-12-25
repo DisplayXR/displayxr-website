@@ -137,18 +137,18 @@
     {
       "id": "leia_conversion",
       "repo": "displayxr-leia-conversion",
-      "version": "0.4.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.4.0",
+      "version": "0.4.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/tag/v0.4.1",
       "files": {
         "Windows": {
-          "file": "DisplayXRLeiaConversionSetup-0.4.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.4.0/DisplayXRLeiaConversionSetup-0.4.0.exe",
-          "size": 662416
+          "file": "DisplayXRLeiaConversionSetup-0.4.1.exe",
+          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.4.1/DisplayXRLeiaConversionSetup-0.4.1.exe",
+          "size": 557902
         },
         "Linux": {
-          "file": "displayxr-leia-conversion_0.4.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.4.0/displayxr-leia-conversion_0.4.0_amd64.deb",
-          "size": 476284
+          "file": "displayxr-leia-conversion_0.4.1_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.4.1/displayxr-leia-conversion_0.4.1_amd64.deb",
+          "size": 436018
         }
       }
     },
@@ -207,7 +207,7 @@
         "Windows": {
           "file": "DisplayXRModelViewerSetup-0.47.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.47.0/DisplayXRModelViewerSetup-0.47.0.exe",
-          "size": 70110412
+          "size": 70228480
         },
         "macOS": {
           "file": "DisplayXRModelViewer-0.47.0.pkg",
