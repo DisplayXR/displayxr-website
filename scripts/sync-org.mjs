@@ -76,8 +76,26 @@ const isNotFound = (e) => e instanceof HttpError && e.status === 404;
 const report = (m, e) =>
   (isNotFound(e) || e instanceof SyntaxError ? warn : fail)(`${m} — ${e.message}`);
 
+// GitHub sometimes answers 5xx for a few minutes, for some files and not others.
+// Without a retry one such answer among ~100 requests drops the whole refresh.
+async function get(url, init) {
+  for (let i = 0; ; i++) {
+    let res, err;
+    try {
+      res = await fetch(url, init);
+    } catch (e) {
+      err = e;
+    }
+    if (i === 5 || (res && res.status < 500)) {
+      if (err) throw err;
+      return res;
+    }
+    await new Promise((done) => setTimeout(done, 1000 * 2 ** i));
+  }
+}
+
 async function api(path) {
-  const res = await fetch("https://api.github.com" + path, {
+  const res = await get("https://api.github.com" + path, {
     headers: {
       Authorization: `Bearer ${TOKEN}`,
       Accept: "application/vnd.github+json",
@@ -101,7 +119,7 @@ async function apiAllPages(path) {
 }
 
 async function raw(repo, path, ref = "main") {
-  const res = await fetch(
+  const res = await get(
     `https://raw.githubusercontent.com/${ORG}/${repo}/${ref}/${path}`,
   );
   if (!res.ok) throw new HttpError(`raw ${repo}/${path}`, res.status);
@@ -159,7 +177,7 @@ async function releaseByTag(repo, tag) {
 // live at once the stage is swapped into public/.
 async function fetchAsset(repo, repoPath, destDir) {
   const url = `https://raw.githubusercontent.com/${ORG}/${repo}/main/${repoPath}`;
-  const res = await fetch(url);
+  const res = await get(url);
   if (!res.ok) throw new HttpError(`asset ${repo}/${repoPath}`, res.status);
   const buf = Buffer.from(await res.arrayBuffer());
   const file = basename(repoPath);
@@ -315,6 +333,29 @@ function pickPerOs(files = [], prefer = {}) {
   return out;
 }
 
+// A browser release may leave out an OS whose build is not ready (v1.15.2 has no
+// Linux package). The browser's update feed names the current version per OS, so
+// that OS keeps its older download instead of losing it. `version` is set only on
+// such a file: it differs from the release's own version.
+const BROWSER_FEED = "https://updates.displayxr.org/feed.json";
+const FEED_OS = { windows: "Windows", macos: "macOS", linux: "Linux", android: "Android" };
+let browserFeed;
+async function olderBrowserFiles(have) {
+  browserFeed ??= (async () => {
+    const res = await get(BROWSER_FEED);
+    if (!res.ok) throw new Error(`${BROWSER_FEED} -> ${res.status}`);
+    return (await res.json()).platforms || {};
+  })();
+  const out = {};
+  for (const [key, p] of Object.entries(await browserFeed)) {
+    const os = FEED_OS[key];
+    if (!os || have.includes(os) || !p?.url || !p?.version) continue;
+    if (!p.url.startsWith(`https://github.com/${ORG}/displayxr-browser/releases/download/`)) continue;
+    out[os] = { file: basename(new URL(p.url).pathname), url: p.url, size: p.size, version: p.version };
+  }
+  return out;
+}
+
 const PARTS = [
   { id: "runtime", vkey: "runtime", repo: "displayxr-runtime", prefer: { Android: /-Leia-/ } },
   { id: "leia_plugin", vkey: "leia_plugin", repo: "displayxr-leia-plugin" },
@@ -342,7 +383,7 @@ const ADDONS = [
 async function buildDownloads(versions) {
   let feed = null;
   try {
-    const res = await fetch(CATALOG_FEED);
+    const res = await get(CATALOG_FEED);
     if (!res.ok) throw new Error(String(res.status));
     feed = await res.json();
   } catch (e) {
@@ -379,6 +420,8 @@ async function buildDownloads(versions) {
   const sums = inst?.files.find((f) => f.name === "SHA256SUMS") || null;
 
   const br = await resolve("displayxr-browser", versions.browser);
+  const brFiles = br ? withFeed(pickPerOs(br.files)) : {};
+  if (br) Object.assign(brFiles, await olderBrowserFiles(Object.keys(brFiles)));
   const parts = [];
   for (const p of PARTS) {
     const rel = await resolve(p.repo, versions[p.vkey]);
@@ -412,7 +455,7 @@ async function buildDownloads(versions) {
   return {
     installer: inst ? { version: inst.version, releaseUrl: inst.releaseUrl, files: withFeed(bundle), androidApp: androidApp && { file: androidApp.name, url: androidApp.url, size: androidApp.size }, checksumsUrl: sums?.url || null } : null,
     runtimeVersion: (versions.runtime || "").replace(/^v/, "") || null,
-    browser: br ? { version: br.version, releaseUrl: br.releaseUrl, files: withFeed(pickPerOs(br.files)) } : null,
+    browser: br ? { version: br.version, releaseUrl: br.releaseUrl, files: brFiles } : null,
     windowsSigner: signer,
     parts,
     addons,
@@ -443,7 +486,14 @@ async function buildComponent(c, versions) {
   const rel = (pinned && (await releaseByTag(c.repo, pinned))) || (await latestRelease(c.repo));
   const version = pinned || rel?.tag || null;
   if (!version) warn(`no version for component ${c.id}`);
-  const downloads = downloadsOf(rel?.assetFiles);
+  let downloads = downloadsOf(rel?.assetFiles);
+  if (c.id === "browser") {
+    const older = await olderBrowserFiles(downloads.map((d) => d.platform));
+    downloads = PLATFORM_ORDER.flatMap((os) => {
+      const own = downloads.find((d) => d.platform === os);
+      return own ? [own] : older[os] ? [{ platform: os, file: older[os].file, url: older[os].url }] : [];
+    });
+  }
   if (rel && downloads.length === 0) warn(`${c.repo}: no installable assets — platforms fall back to config`);
   return {
     id: c.id,

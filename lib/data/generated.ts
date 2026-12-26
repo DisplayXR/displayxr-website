@@ -125,6 +125,8 @@ export interface ReleaseFile {
   file: string;
   url: string;
   size: number;
+  /** Set only when the file comes from an older release than the entry's own version. */
+  version?: string;
 }
 export type FilesByOs = Partial<Record<Platform, ReleaseFile>>;
 

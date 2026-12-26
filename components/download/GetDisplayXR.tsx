@@ -277,7 +277,7 @@ export function GetDisplayXR({ data }: { data: DownloadsData }) {
                 <>
                   <DlLink f={browser} label={`Download Browser for ${os}`} primary={false} />
                   <p className="text-xs text-text-secondary">
-                    <span className="font-mono">{browser.file}</span> · {formatSize(browser.size)} · version {data.browser.version}
+                    <span className="font-mono">{browser.file}</span> · {formatSize(browser.size)} · version {browser.version ?? data.browser.version}
                   </p>
                 </>
               ) : (

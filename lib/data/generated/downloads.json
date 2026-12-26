@@ -33,28 +33,29 @@
   },
   "runtimeVersion": "2.78.0",
   "browser": {
-    "version": "1.15.1",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.1",
+    "version": "1.15.2",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.2",
     "files": {
       "Windows": {
-        "file": "DisplayXR-Browser-Setup-1.15.1.exe",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-Setup-1.15.1.exe",
-        "size": 226652928
+        "file": "DisplayXR-Browser-Setup-1.15.2.exe",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.2/DisplayXR-Browser-Setup-1.15.2.exe",
+        "size": 226677464
       },
       "macOS": {
-        "file": "DisplayXR-Browser-1.15.1-mac-arm64.dmg",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-1.15.1-mac-arm64.dmg",
-        "size": 232032097
+        "file": "DisplayXR-Browser-1.15.2-mac-arm64.dmg",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.2/DisplayXR-Browser-1.15.2-mac-arm64.dmg",
+        "size": 232052310
+      },
+      "Android": {
+        "file": "DisplayXR-Browser-1.15.2-android-arm64.apk",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.2/DisplayXR-Browser-1.15.2-android-arm64.apk",
+        "size": 357433954
       },
       "Linux": {
         "file": "displayxr-browser_1.15.1-1_amd64.deb",
         "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/displayxr-browser_1.15.1-1_amd64.deb",
-        "size": 140283276
-      },
-      "Android": {
-        "file": "DisplayXR-Browser-1.15.1-android-arm64.apk",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-1.15.1-android-arm64.apk",
-        "size": 357433954
+        "size": 140283276,
+        "version": "1.15.1"
       }
     }
   },
@@ -179,12 +180,17 @@
         "Windows": {
           "file": "DisplayXRGaussianSplatSetup-1.32.2.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.2/DisplayXRGaussianSplatSetup-1.32.2.exe",
-          "size": 80379257
+          "size": 80489448
         },
         "macOS": {
           "file": "DisplayXRGaussianSplat-1.32.2.pkg",
           "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.2/DisplayXRGaussianSplat-1.32.2.pkg",
           "size": 83257678
+        },
+        "Linux": {
+          "file": "displayxr-gaussiansplat_1.32.2_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.2/displayxr-gaussiansplat_1.32.2_amd64.deb",
+          "size": 79961464
         },
         "Android": {
           "file": "DisplayXRGaussianSplat-1.32.2.apk",
