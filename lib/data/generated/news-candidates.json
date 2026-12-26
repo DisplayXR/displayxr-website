@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-gaussiansplat@v1.32.2",
+    "repo": "displayxr-demo-gaussiansplat",
+    "tag": "v1.32.2",
+    "title": "v1.32.2",
+    "date": "2026-12-26",
+    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-modelviewer@v0.48.0",
     "repo": "displayxr-demo-modelviewer",
     "tag": "v0.48.0",
@@ -676,19 +687,6 @@
     "prerelease": false,
     "featureLines": [
       "On Android 3D devices (NP02J tablet, Lume Phone), the demo now starts in 3D after a device reboot even when the OEM blocks a cold start of the DisplayXR runtime: if the runtime's OpenXR broker is unreachable, the app wakes the runtime an…"
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-gaussiansplat@v1.31.1",
-    "repo": "displayxr-demo-gaussiansplat",
-    "tag": "v1.31.1",
-    "title": "v1.31.1",
-    "date": "2026-12-06",
-    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.31.1",
-    "prerelease": false,
-    "featureLines": [
-      "**Android: the demo connects to the runtime right after a reboot.** On the NP02J and the Lume Phone, the OEM blocks a cold start of the DisplayXR runtime, so a demo launched soon after a reboot could not reach the runtime's OpenXR broker…"
     ],
     "looksMechanical": false
   },
