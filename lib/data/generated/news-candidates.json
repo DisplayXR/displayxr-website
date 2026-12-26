@@ -1,5 +1,24 @@
 [
   {
+    "id": "displayxr-demo-modelviewer@v0.48.0",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.48.0",
+    "title": "v0.48.0",
+    "date": "2026-12-26",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.48.0",
+    "prerelease": false,
+    "featureLines": [
+      "**A new natural look.** Cloth, leather, stone and fur now look like the materials they are instead of plastic. Desktop also adds soft contact shading in creases and where surfaces meet, and the backdrop has a smooth glow behind the model.",
+      "**Models fill the window.** The model is framed and centred on the whole window, and the top bar, dock and rail are a translucent overlay. The model no longer moves when they show or hide.",
+      "**Balanced depth from every side.** A third of a model's depth stands in front of the screen at every angle while it turns, also for lopsided models such as a character with a long tail.",
+      "Natural materials by default, with contact shading on desktop and a smooth backdrop glow (#249)",
+      "Full-size textures for the Monster Hunter and Jetpack Cat samples on desktop (#249)",
+      "Full-window framing with a translucent top bar, dock and rail (#250)",
+      "A wait animation while a model loads; the previous model no longer stays on screen (#248)"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-leia-conversion@v0.4.1",
     "repo": "displayxr-leia-conversion",
     "tag": "v0.4.1",
@@ -399,17 +418,6 @@
     "title": "v0.1.0",
     "date": "2026-12-15",
     "url": "https://github.com/DisplayXR/displayxr-demo-marble/releases/tag/v0.1.0",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.45.2",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.45.2",
-    "title": "v0.45.2",
-    "date": "2026-12-15",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.45.2",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
