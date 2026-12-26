@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.15.2",
+    "repo": "displayxr-browser",
+    "tag": "v1.15.2",
+    "title": "DisplayXR Browser v1.15.2",
+    "date": "2026-12-26",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-gaussiansplat@v1.32.2",
     "repo": "displayxr-demo-gaussiansplat",
     "tag": "v1.32.2",
@@ -170,6 +181,20 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-runtime@v2.77.0",
+    "repo": "displayxr-runtime",
+    "tag": "v2.77.0",
+    "title": "DisplayXR Runtime v2.77.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.77.0",
+    "prerelease": false,
+    "featureLines": [
+      "Smoother 3D from the first second for apps that declare a see-through background but show opaque content (Model Viewer and others): on Windows the runtime now presents opaque frames through the plain window path and switches to the see-t…",
+      "feat(d3d11): the present chain follows the lazy-transparency verdict (#3080)"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-ultraleap@v0.2.5",
     "repo": "displayxr-ultraleap",
     "tag": "v0.2.5",
@@ -206,6 +231,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-installer@v2.9.65",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.65",
+    "title": "DisplayXR v2.9.65",
+    "date": "2026-12-20",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.65",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-demo-marble@v0.2.1",
     "repo": "displayxr-demo-marble",
     "tag": "v0.2.1",
@@ -219,12 +255,34 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-installer@v2.9.64",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.64",
+    "title": "DisplayXR v2.9.64",
+    "date": "2026-12-19",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.64",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-ultraleap@v0.2.4",
     "repo": "displayxr-ultraleap",
     "tag": "v0.2.4",
     "title": "v0.2.4",
     "date": "2026-12-19",
     "url": "https://github.com/DisplayXR/displayxr-ultraleap/releases/tag/v0.2.4",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-browser@v1.15.1",
+    "repo": "displayxr-browser",
+    "tag": "v1.15.1",
+    "title": "DisplayXR Browser v1.15.1",
+    "date": "2026-12-18",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.1",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
@@ -257,6 +315,26 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-browser@v1.15.0",
+    "repo": "displayxr-browser",
+    "tag": "v1.15.0",
+    "title": "DisplayXR Browser v1.15.0",
+    "date": "2026-12-17",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.0",
+    "prerelease": false,
+    "featureLines": [
+      "The browser now builds on Chromium 160 (before: 158), with the fixes and security updates that come with it.",
+      "On a Mac, the browser can now convert 2D videos and photos to 3D, as on Windows. It needs DisplayXR runtime 2.76.1 or newer and a converter for macOS, such as DXR Open Conversion 0.4.0 or newer (DisplayXROpenConversion-0.4.0.pkg, https:/…",
+      "On a Mac, this release also brings what the other platforms got in 1.14.9: overlapping 3D pictures keep their 3D, and automatic 3D is updated to version 0.9.9.",
+      "Known limits:",
+      "If the DisplayXR service restarts while the browser is open, 3D may not come back until you restart the browser.",
+      "A page that blends other content over its 3D canvas with CSS can show a menu or label in one eye only.",
+      "Auto-published from displayxr-browser-pvt @ 5541c4be321989f46eef1f75f6cd699a58d1ddb4.",
+      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…"
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-demo-avatar@v0.15.3",
     "repo": "displayxr-demo-avatar",
     "tag": "v0.15.3",
@@ -277,6 +355,26 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
+  },
+  {
+    "id": "displayxr-browser@v1.14.9",
+    "repo": "displayxr-browser",
+    "tag": "v1.14.9",
+    "title": "DisplayXR Browser v1.14.9",
+    "date": "2026-12-16",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.14.9",
+    "prerelease": false,
+    "featureLines": [
+      "On Android, the browser no longer crashes at every start after it was closed while a page was using the camera. If yours is stuck, installing this update fixes it without clearing data.",
+      "When 3D pictures overlap on a page, the one underneath no longer drops out of 3D.",
+      "On Windows and Linux, 3D content that stops changing, such as a still 3D picture, no longer falls back to 2D after a few seconds: the display stays in 3D while it is on screen.",
+      "Automatic 3D is updated to version 0.9.9.",
+      "Auto-published from displayxr-browser-pvt @ 039786ff8b33d927a41f384a633521a982a83196.",
+      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…",
+      "Android APK: release-signed (CN=DisplayXR Browser). If you have any preview up to and including 0.1.24 installed, UNINSTALL it before installing this one - those were debug-key signed and Android refuses an install that changes the signi…",
+      "Linux (.deb, x64): sudo apt install ./displayxr-browser_1.14.9-1_amd64.deb - needs displayxr-runtime (>= 2.62.0) from DisplayXR/displayxr-runtime releases. A newer .deb upgrades in place; there is no apt repository."
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-marble@v0.2.0",
@@ -407,6 +505,17 @@
     "date": "2026-12-14",
     "url": "https://github.com/DisplayXR/displayxr-unreal/releases/tag/v0.13.2",
     "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-demo-gaussiansplat@sample-splats-v1",
+    "repo": "displayxr-demo-gaussiansplat",
+    "tag": "sample-splats-v1",
+    "title": "Sample splats v1",
+    "date": "2026-12-13",
+    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/sample-splats-v1",
+    "prerelease": true,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -953,6 +1062,17 @@
       "Auto-published from displayxr-shell-pvt @ 2ee433e6ec661baa368818e930bc80ecbd2d41c9."
     ],
     "looksMechanical": false
+  },
+  {
+    "id": "displayxr-shell-releases@v2.4.1",
+    "repo": "displayxr-shell-releases",
+    "tag": "v2.4.1",
+    "title": "DisplayXR Shell v2.4.1",
+    "date": "2026-10-12",
+    "url": "https://github.com/DisplayXR/displayxr-shell-releases/releases/tag/v2.4.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
   },
   {
     "id": "displayxr-installer@android-bundle-latest",
