@@ -168,7 +168,7 @@ export default function CreatePage() {
             {STARTER_PROMPTS.length > 0 ? (
               <div className="space-y-3">
                 {STARTER_PROMPTS.map((p) => (
-                  <CodeSnippet key={p} code={p} label="ask" />
+                  <CodeSnippet key={p} wrap code={p} label="ask" />
                 ))}
               </div>
             ) : (
