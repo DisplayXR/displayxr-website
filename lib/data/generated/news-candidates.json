@@ -19,6 +19,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-demo-modelviewer@v0.48.1",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.48.1",
+    "title": "v0.48.1",
+    "date": "2026-12-26",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.48.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-runtime@v2.78.0",
     "repo": "displayxr-runtime",
     "tag": "v2.78.0",
@@ -40,14 +51,11 @@
     "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.79.0",
     "prerelease": true,
     "featureLines": [
-      "A window on a second 3D display now gets the same tracking quality as on the main one: the in-process weave moves to the graphics adapter that drives the window's screen and follows the window when it is dragged (all four graphics APIs),…",
-      "feat(hub): the D3D11 hub lives on, and follows, the window's screen (Vulkan tier) (1e3bd898e)",
-      "feat(d3d11): the in-process D3D11 hub follows the window's screen (1d5d97136)",
-      "feat(d3d12): resolve the reroute's adapter from the window's screen (4abb07ccb)",
-      "feat(gl): create the GL hub on the window's screen (827711904)",
-      "feat(hub): lazy transparency and the lazy present chain on segment-split frames (#3118) (927467236)",
-      "feat(hub): live re-home for the D3D12 reroute and for GL (#3118) (cf9df1334)",
-      "feat(hub): the frame period follows the chain's screen after a move (#3118) (849cf2e72)"
+      "**In this release:** a window on a second 3D display now gets the same tracking quality as on the main one. The in-process weave moves to the graphics adapter that drives the window's screen, and follows the window when it is dragged, wi…",
+      "**Also included, from v2.78.0:** the DisplayXR Browser and the DisplayXR Shell now work side by side. A 3D page in front of the Shell stays in 3D and follows the viewer, and an ordinary page returns the display to 2D, so its text is sharp.",
+      "The in-process weave runs on the graphics adapter of the window's screen, and moves with the window when it is dragged to another screen: D3D11, D3D12, OpenGL and Vulkan (#3118).",
+      "After such a move, the frame period follows the new screen (#3118).",
+      "Apps that can be transparent present on the direct path whenever their content is opaque. The lazy present chain that does this is on by default again (#3114), also for windows on a second screen (#3118)."
     ],
     "looksMechanical": false
   },
@@ -174,26 +182,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-modelviewer@v0.46.0",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.46.0",
-    "title": "v0.46.0",
-    "date": "2026-12-21",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.46.0",
-    "prerelease": false,
-    "featureLines": [
-      "**Animated models hold still.** They no longer auto-rotate by default, so the animation is what moves.",
-      "**A Library for your own models.** Add a folder and browse its models; each one gets a thumbnail made for you, in 3D, without having to open it first. On Android the Library also keeps a Recent list.",
-      "**Cut-outs and see-through materials.** glTF `alphaMode` MASK and BLEND are now supported: leaves, fences and decals cut out cleanly, and transparent surfaces are sorted so they layer correctly.",
-      "**Ollo, a new animated character, in the Samples.**",
-      "**Heavy models render much faster.** Dense, heavily shaded scenes now shade each pixel once, use a shader tailored to each material, and limit glass effects to the part of the screen the glass covers.",
-      "Library: \"Add folder...\" lists the folder's models with thumbnails made automatically, including for models never opened (#231, #232)",
-      "Android: Recent in the Library, folder access handed back when its last Recent entry is removed (#231)",
-      "Models load in the background, so the viewer stays responsive while a model opens (#232)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-plugin@v2.31.9",
