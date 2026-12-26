@@ -5,6 +5,7 @@ import { AnimateIn } from "@/components/ui/AnimateIn";
 import { Button } from "@/components/ui/Button";
 import { CodeSnippet } from "@/components/ui/CodeSnippet";
 import { Band, Eyebrow, H2, Lead, socialMeta } from "@/components/apps/Product";
+import { DexiCreateBand } from "@/components/dexi/DexiCreateBand";
 import {
   CHATGPT_CONNECTOR_URL,
   CLAUDE_CONNECTOR_URL,
@@ -187,6 +188,9 @@ export default function CreatePage() {
           </Step>
         </div>
       </Band>
+
+      {/* Example: Dexi, the mascot, as a live model */}
+      <DexiCreateBand />
 
       {/* What you can put in a page */}
       <Band>
