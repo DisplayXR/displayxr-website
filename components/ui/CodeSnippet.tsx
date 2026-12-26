@@ -3,8 +3,8 @@
 import { useState } from "react";
 import { Check, Copy } from "lucide-react";
 
-/** A copyable code block. `label` names the language or file. */
-export function CodeSnippet({ code, label }: { code: string; label?: string }) {
+/** A copyable code block. `label` names the language or file; `wrap` is for sentences, not code. */
+export function CodeSnippet({ code, label, wrap = false }: { code: string; label?: string; wrap?: boolean }) {
   const [copied, setCopied] = useState(false);
   const copy = async () => {
     try {
@@ -29,7 +29,11 @@ export function CodeSnippet({ code, label }: { code: string; label?: string }) {
           {copied ? "Copied" : "Copy"}
         </button>
       </div>
-      <pre className="overflow-x-auto p-4 text-[13px] leading-relaxed font-mono text-text-primary">
+      <pre
+        className={`p-4 text-[13px] leading-relaxed font-mono text-text-primary ${
+          wrap ? "whitespace-pre-wrap" : "overflow-x-auto"
+        }`}
+      >
         <code>{code}</code>
       </pre>
     </div>
