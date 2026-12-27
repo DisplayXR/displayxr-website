@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-gaussiansplat@v1.32.3",
+    "repo": "displayxr-demo-gaussiansplat",
+    "tag": "v1.32.3",
+    "title": "v1.32.3",
+    "date": "2026-12-27",
+    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.3",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.15.2",
     "repo": "displayxr-browser",
     "tag": "v1.15.2",
@@ -505,17 +516,6 @@
     "date": "2026-12-14",
     "url": "https://github.com/DisplayXR/displayxr-unreal/releases/tag/v0.13.2",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-demo-gaussiansplat@sample-splats-v1",
-    "repo": "displayxr-demo-gaussiansplat",
-    "tag": "sample-splats-v1",
-    "title": "Sample splats v1",
-    "date": "2026-12-13",
-    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/sample-splats-v1",
-    "prerelease": true,
     "featureLines": [],
     "looksMechanical": true
   },

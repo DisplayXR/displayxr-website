@@ -174,28 +174,28 @@
     {
       "id": "gauss_demo",
       "repo": "displayxr-demo-gaussiansplat",
-      "version": "1.32.2",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.2",
+      "version": "1.32.3",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.3",
       "files": {
         "Windows": {
-          "file": "DisplayXRGaussianSplatSetup-1.32.2.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.2/DisplayXRGaussianSplatSetup-1.32.2.exe",
-          "size": 80489448
+          "file": "DisplayXRGaussianSplatSetup-1.32.3.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.3/DisplayXRGaussianSplatSetup-1.32.3.exe",
+          "size": 80379289
         },
         "macOS": {
-          "file": "DisplayXRGaussianSplat-1.32.2.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.2/DisplayXRGaussianSplat-1.32.2.pkg",
-          "size": 83257678
+          "file": "DisplayXRGaussianSplat-1.32.3.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.3/DisplayXRGaussianSplat-1.32.3.pkg",
+          "size": 83257687
         },
         "Linux": {
-          "file": "displayxr-gaussiansplat_1.32.2_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.2/displayxr-gaussiansplat_1.32.2_amd64.deb",
-          "size": 79961464
+          "file": "displayxr-gaussiansplat_1.32.3_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.3/displayxr-gaussiansplat_1.32.3_amd64.deb",
+          "size": 79961462
         },
         "Android": {
-          "file": "DisplayXRGaussianSplat-1.32.2.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.2/DisplayXRGaussianSplat-1.32.2.apk",
-          "size": 36646548
+          "file": "DisplayXRGaussianSplat-1.32.3.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.3/DisplayXRGaussianSplat-1.32.3.apk",
+          "size": 36646544
         }
       }
     },
