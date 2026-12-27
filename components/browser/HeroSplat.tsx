@@ -2,6 +2,7 @@
 
 import { memo, useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import { loadSplatSdk, useInline3DNext } from "@/components/sdk-preview/Inline3DNext";
 
 /**
  * The /browser hero demonstrates itself: an interactive Gaussian splat behind
@@ -77,6 +78,7 @@ type SplatHandleLike = {
 };
 
 export function HeroSplat() {
+  const nextSdk = useInline3DNext();
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const handleRef = useRef<SplatHandleLike | null>(null);
   const startedRef = useRef(false);
@@ -116,10 +118,7 @@ export function HeroSplat() {
     startedRef.current = true;
     setPhase("loading");
     try {
-      const [{ sharedInline3D }, { addSplat }] = await Promise.all([
-        import("@displayxr/inline3d"),
-        import("@displayxr/inline3d/splat/playcanvas"),
-      ]);
+      const [{ sharedInline3D }, { addSplat }] = await loadSplatSdk(nextSdk);
       const wall = await sharedInline3D();
       setSupported(wall.supported);
       // A Streamed SOG loads by URL (its chunks are relative to lod-meta.json).
