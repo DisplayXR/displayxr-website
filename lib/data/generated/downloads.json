@@ -33,22 +33,22 @@
   },
   "runtimeVersion": "2.78.0",
   "browser": {
-    "version": "1.15.2",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.2",
+    "version": "1.15.3",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.3",
     "files": {
       "Windows": {
-        "file": "DisplayXR-Browser-Setup-1.15.2.exe",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.2/DisplayXR-Browser-Setup-1.15.2.exe",
-        "size": 226677464
+        "file": "DisplayXR-Browser-Setup-1.15.3.exe",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-Setup-1.15.3.exe",
+        "size": 226677480
       },
       "macOS": {
-        "file": "DisplayXR-Browser-1.15.2-mac-arm64.dmg",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.2/DisplayXR-Browser-1.15.2-mac-arm64.dmg",
-        "size": 232052310
+        "file": "DisplayXR-Browser-1.15.3-mac-arm64.dmg",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-1.15.3-mac-arm64.dmg",
+        "size": 232031742
       },
       "Android": {
-        "file": "DisplayXR-Browser-1.15.2-android-arm64.apk",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.2/DisplayXR-Browser-1.15.2-android-arm64.apk",
+        "file": "DisplayXR-Browser-1.15.3-android-arm64.apk",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-1.15.3-android-arm64.apk",
         "size": 357433954
       },
       "Linux": {
@@ -180,7 +180,7 @@
         "Windows": {
           "file": "DisplayXRGaussianSplatSetup-1.32.3.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.3/DisplayXRGaussianSplatSetup-1.32.3.exe",
-          "size": 80379289
+          "size": 80489440
         },
         "macOS": {
           "file": "DisplayXRGaussianSplat-1.32.3.pkg",
