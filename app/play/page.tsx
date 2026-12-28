@@ -20,7 +20,7 @@ import {
   VENDOR_GUIDE,
   type PlaySystem,
 } from "@/lib/data/play";
-import { DISCUSSIONS_URL, DOWNLOAD_HREF } from "@/lib/constants";
+import { CONTACT_EMAIL, DISCUSSIONS_URL, DOWNLOAD_HREF } from "@/lib/constants";
 import { socialMeta } from "@/components/apps/Product";
 import { play } from "@/lib/data/generated";
 import type { ReactNode } from "react";
@@ -390,17 +390,21 @@ export default function PlayPage() {
       <Band id="games">
         <AnimateIn>
           <Eyebrow>What plays today</Eyebrow>
-          <H2>What plays, and how.</H2>
+          <H2>Games compatible with DisplayXR Play</H2>
           <p className="mb-9 max-w-2xl text-lg leading-relaxed text-text-secondary">
-            Every game marked Plays or Partial was played in stereo by a person on a spatial display. A Refused row is a game Play turns off on purpose. Tested means checked with captures and logs on one PC. A title is named only once a release names it.
+            Every game marked Plays or Partial was played in stereo by a person on a spatial display. A Refused row is a game Play turns off on purpose. A blue row has a profile in a public release but has not yet been played by a person at a 3D display. A title is listed once a public release has a profile for it and its 3D picture has been seen.
           </p>
           <div className="mb-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-text-primary/90">
             <span className="text-text-secondary">Legend:</span>
             <span className="inline-flex items-center gap-1.5"><Dot color="green" />Plays</span>
-            <span className="inline-flex items-center gap-1.5"><Dot color="blue" />Tested</span>
+            <span className="inline-flex items-center gap-1.5"><Dot color="blue" />Not yet checked by a person</span>
             <span className="inline-flex items-center gap-1.5"><Dot color="yellow" />Partial</span>
             <span className="inline-flex items-center gap-1.5"><Dot color="gray" />Refused</span>
           </div>
+          {/* Wording, placement and plain-text titles per Leia counsel (Dec 28, 2026): keep it word for word, directly above the list. */}
+          <p className="mb-4 max-w-3xl text-sm leading-relaxed text-text-secondary">
+            DisplayXR Play is not affiliated with, sponsored by, or endorsed by the publishers of the games listed here. Game names may be trademarks of their respective owners.
+          </p>
           <div className="overflow-x-auto rounded-2xl border border-border bg-surface">
             <table className="w-full min-w-[900px] text-sm">
               <thead>
@@ -418,9 +422,6 @@ export default function PlayPage() {
                     <td className="px-4 py-4 font-medium text-text-primary">
                       {g.game}
                       {g.unnamed && <span className="font-normal text-text-secondary"> (named at release)</span>}
-                      {g.steamAppId && (
-                        <span className="mt-1 block text-xs font-normal text-text-secondary">Steam app {g.steamAppId}</span>
-                      )}
                       {(() => {
                         const a = gameAsset(g.slug);
                         return a ? (
@@ -456,6 +457,13 @@ export default function PlayPage() {
               Player reports go into the same table, marked as community reports.
             </p>
           </div>
+          <p className="mt-4 text-sm text-text-secondary">
+            Some Direct3D 11 games can show a black picture on some PCs. We are investigating.
+          </p>
+          <p className="mt-2 text-sm text-text-secondary">
+            A publisher who wants a title taken off this list can write to{" "}
+            <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:text-accent-hover">{CONTACT_EMAIL}</a>.
+          </p>
         </AnimateIn>
       </Band>
 

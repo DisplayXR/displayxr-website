@@ -1,8 +1,12 @@
 // DisplayXR Play: the games program page (/play). Hand-authored, like
 // lib/data/browser.ts. Game titles appear only once a public release carries
 // them (site rule). DXR Play's own notes name Steam app ids only; the site names
-// the titles a public release supports, with the app id beside them (David,
-// 2026-12-23). Names as on the Steam store.
+// the titles a public release has a profile for, as plain text (David, 2026-12-28,
+// after Leia counsel: heading "Games compatible with DisplayXR Play", the
+// disclaimer above the list, no logos or art, a limit beside a title, no games
+// with anti-cheat, no "tested"/"verified"/"certified", take a name down on a
+// publisher's request). Rows come from dxr-play; names as on the Steam store.
+// The app id stays in the data for checking against the profiles; it is not shown.
 
 import playData from "@/lib/data/generated/play.json";
 
@@ -103,7 +107,7 @@ export const SYSTEMS: PlaySystem[] = [
     // lib/data/generated/play.json (synced from the repo's releases).
     primary: { label: "Download for Windows", href: PLAY_WINDOWS_RELEASES },
     secondary: { label: "Read the guide", href: PLAY_WINDOWS_REPO },
-    note: "Few games have a tested profile so far. Others may stay flat, show faults or not start. Games run at a lower frame rate than in 2D.",
+    note: "Few games have a profile so far. Others may stay flat, show faults or not start. Games run at a lower frame rate than in 2D.",
   },
   {
     id: "android",
@@ -272,31 +276,85 @@ export const GAMES: GameRow[] = [
     notes: "Shadows, fog, sky, hand and HUD correct in both eyes.",
   },
   {
-    game: "Hellblade: Senua's Sacrifice",
-    steamAppId: "414340",
-    systems: "Windows",
-    route: "Engine stereo on Direct3D 12, graphics-layer stereo on Direct3D 11",
-    status: "tested",
-    statusLabel: "Tested with v0.1.4",
-    notes: "Direct3D 12 is its normal route. Checked by a person at a spatial display. May start below the display's full resolution; set that in the game.",
-  },
-  {
-    game: "Hellblade II: Senua's Saga",
+    game: "Senua's Saga: Hellblade II",
     steamAppId: "2461850",
     systems: "Windows",
     route: "Engine stereo on Direct3D 12",
+    status: "plays",
+    statusLabel: "Checked by a person at a 3D display (build before v0.1.5)",
+    notes: "No DLSS in 3D; pick another upscaler in the game's graphics settings. The picture lags a few frames behind a very fast camera turn.",
+  },
+  {
+    game: "Hellblade: Senua's Sacrifice",
+    steamAppId: "414340",
+    systems: "Windows",
+    route: "Engine stereo on Direct3D 12",
     status: "tested",
-    statusLabel: "Tested with v0.1.4",
-    notes: "Checked by a person at a spatial display. No DLSS in 3D; pick another upscaler in the game's graphics settings.",
+    statusLabel: "Checked with screen captures (v0.1.5)",
+    notes: "",
   },
   {
     game: "Stray",
     steamAppId: "1332010",
     systems: "Windows",
     route: "Engine stereo on Direct3D 11",
+    status: "plays",
+    statusLabel: "Checked by a person at a 3D display (earlier version)",
+    notes: "Start it from DXR Play; started from its store page it stays flat.",
+  },
+  {
+    game: "DRAGON BALL Z: KAKAROT",
+    steamAppId: "851850",
+    systems: "Windows",
+    route: "Engine stereo on Direct3D 11",
+    status: "plays",
+    statusLabel: "Checked by a person at a 3D display (earlier version)",
+    notes: "Starts with its default vsync, frame limit, sound and quality settings each time. The first time, start it once in 2D before setting it up.",
+  },
+  {
+    game: "Lies of P",
+    steamAppId: "1627720",
+    systems: "Windows",
+    route: "Engine stereo on Direct3D 11",
+    status: "plays",
+    statusLabel: "Checked by a person at a 3D display (earlier version)",
+    notes: "",
+  },
+  {
+    game: "The First Berserker: Khazan",
+    steamAppId: "2680010",
+    systems: "Windows",
+    route: "Engine stereo on Direct3D 11",
     status: "tested",
-    statusLabel: "Tested with v0.1.4",
-    notes: "Checked by a person at a spatial display. Start it from DXR Play; started another way it stays flat.",
+    statusLabel: "Not yet checked by a person at a 3D display",
+    notes: "",
+  },
+  {
+    game: "Hogwarts Legacy",
+    steamAppId: "990080",
+    systems: "Windows",
+    route: "Engine stereo on Direct3D 12",
+    status: "tested",
+    statusLabel: "Not yet checked by a person at a 3D display",
+    notes: "",
+  },
+  {
+    game: "Trackmania",
+    steamAppId: "2225070",
+    systems: "Windows",
+    route: "Graphics-layer stereo on Direct3D 11",
+    status: "plays",
+    statusLabel: "Checked by a person at a 3D display (earlier version)",
+    notes: "Play in windowed mode. Water and mirror reflections can look wrong; lower the reflection settings.",
+  },
+  {
+    game: "Outer Wilds",
+    steamAppId: "753640",
+    systems: "Windows",
+    route: "Graphics-layer stereo on Direct3D 11",
+    status: "plays",
+    statusLabel: "Checked by a person at a 3D display (earlier version)",
+    notes: "",
   },
   {
     game: "Unreal 4 action title",
@@ -411,7 +469,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
       },
       {
         q: "Does a game that is not in the table work?",
-        a: "It may, but few games have a tested profile so far. You can try Direct3D 11 and 12 games from your Steam library; others may stay flat, show faults or not start. If that happens, choose Remove in DXR Play, and report it on the displayxr-play repository with the Steam app id, your graphics card and driver version.",
+        a: "It may, but few games have a profile so far. You can try Direct3D 11 and 12 games from your Steam library; others may stay flat, show faults or not start. If that happens, choose Remove in DXR Play, and report it on the displayxr-play repository with the Steam app id, your graphics card and driver version.",
       },
       {
         q: "Does 3D break when the game updates?",
@@ -484,8 +542,8 @@ export const FAQ_GROUPS: FaqGroup[] = [
         a: "The DisplayXR project maintains them in the open, as it does the runtime. Their source is public under open-source licenses, so a display maker can carry them on without asking anyone.",
       },
       {
-        q: "How is a title tested, and can we curate our own list?",
-        a: "A title is listed as playing when a person has played it in stereo on a spatial display and the result is recorded with a captured eye pair; community reports are marked as such. Tested means checked with captures and logs on one PC. A display maker can ship its own default profiles and its own list with a device; the project's table stays the shared one, and a title that plays on one display plays on every display with a plug-in.",
+        q: "How is a title checked, and can we curate our own list?",
+        a: "A title is listed as playing when a person has played it in stereo on a spatial display and the result is recorded with a captured eye pair; community reports are marked as such. A title marked \u201cnot yet checked by a person\u201d was checked with captures and logs on one PC. A display maker can ship its own default profiles and its own list with a device; the project's table stays the shared one, and a title that plays on one display plays on every display with a plug-in.",
       },
       {
         q: "What does it cost?",
