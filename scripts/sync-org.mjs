@@ -418,6 +418,18 @@ async function buildDownloads(versions) {
   for (const os of PLATFORM_ORDER) if (inst && !bundle[os]) warn(`installer ${inst.tag}: no ${os} bundle asset`);
   const androidApp = inst?.files.find((f) => /^DisplayXR-Installer-.*\.apk$/.test(f.name)) || null;
   const sums = inst?.files.find((f) => f.name === "SHA256SUMS") || null;
+  // What the bundle CONTAINS is frozen at its tag: read the installer's own
+  // versions.json at that tag, never runtime main (which moves with every single
+  // release, e.g. runtime 2.78.1 while bundle 2.9.67 carries 2.78.0). Unreadable
+  // = show no version rather than a wrong one.
+  let bundleRuntime = null;
+  if (inst) {
+    try {
+      bundleRuntime = ((await rawJson("displayxr-installer", "versions.json", inst.tag)).runtime || "").replace(/^v/, "") || null;
+    } catch (e) {
+      warn(`displayxr-installer ${inst.tag}: versions.json — ${e.message}`);
+    }
+  }
 
   const br = await resolve("displayxr-browser", versions.browser);
   const brFiles = br ? withFeed(pickPerOs(br.files)) : {};
@@ -454,7 +466,7 @@ async function buildDownloads(versions) {
   }
   return {
     installer: inst ? { version: inst.version, releaseUrl: inst.releaseUrl, files: withFeed(bundle), androidApp: androidApp && { file: androidApp.name, url: androidApp.url, size: androidApp.size }, checksumsUrl: sums?.url || null } : null,
-    runtimeVersion: (versions.runtime || "").replace(/^v/, "") || null,
+    runtimeVersion: bundleRuntime,
     browser: br ? { version: br.version, releaseUrl: br.releaseUrl, files: brFiles } : null,
     windowsSigner: signer,
     parts,
