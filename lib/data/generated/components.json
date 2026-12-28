@@ -142,30 +142,30 @@
   {
     "id": "installer",
     "name": "All-in-one Installer",
-    "version": "v2.9.66",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.66",
-    "releaseDate": "2026-12-23",
+    "version": "v2.9.67",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.67",
+    "releaseDate": "2026-12-27",
     "platforms": "Windows · macOS · Linux · Android",
     "downloads": [
       {
         "platform": "Windows",
-        "file": "DisplayXRBundle-2.9.66.exe",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66.exe"
+        "file": "DisplayXRBundle-2.9.67.exe",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.67/DisplayXRBundle-2.9.67.exe"
       },
       {
         "platform": "macOS",
-        "file": "DisplayXRBundle-2.9.66.pkg",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66.pkg"
+        "file": "DisplayXRBundle-2.9.67.pkg",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.67/DisplayXRBundle-2.9.67.pkg"
       },
       {
         "platform": "Linux",
-        "file": "DisplayXRBundle-2.9.66-linux-amd64.tar.gz",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXRBundle-2.9.66-linux-amd64.tar.gz"
+        "file": "DisplayXRBundle-2.9.67-linux-amd64.tar.gz",
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.67/DisplayXRBundle-2.9.67-linux-amd64.tar.gz"
       },
       {
         "platform": "Android",
         "file": "DisplayXR-Installer-0.7.2.apk",
-        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/DisplayXR-Installer-0.7.2.apk"
+        "url": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.67/DisplayXR-Installer-0.7.2.apk"
       }
     ],
     "repoUrl": "https://github.com/DisplayXR/displayxr-installer"

@@ -50,7 +50,7 @@
     "title": "DisplayXR v2.9.67",
     "date": "2026-12-27",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.67",
-    "prerelease": true,
+    "prerelease": false,
     "featureLines": [
       "**DisplayXR Runtime 2.78.0** (was 2.76.10): 3D web pages keep their 3D and follow the right viewer while DXR Shell is running, and the display returns to 2D when a page stops showing 3D (DisplayXR/displayxr-runtime#3100, DisplayXR/displa…",
       "**DXR Model Viewer 0.48.1** (was 0.46.1): a natural look for cloth, leather, stone and fur, models framed on the whole window, balanced depth from every side, and animated models that play by themselves. \"Add folder\" no longer freezes th…",
