@@ -31,7 +31,7 @@
     },
     "checksumsUrl": "https://github.com/DisplayXR/displayxr-installer/releases/download/v2.9.66/SHA256SUMS"
   },
-  "runtimeVersion": "2.78.0",
+  "runtimeVersion": "2.78.1",
   "browser": {
     "version": "1.15.3",
     "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.3",
@@ -64,28 +64,28 @@
     {
       "id": "runtime",
       "repo": "displayxr-runtime",
-      "version": "2.78.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.78.0",
+      "version": "2.78.1",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.78.1",
       "files": {
         "Windows": {
-          "file": "DisplayXRSetup-2.78.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.78.0/DisplayXRSetup-2.78.0.exe",
-          "size": 51006504
+          "file": "DisplayXRSetup-2.78.1.exe",
+          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.78.1/DisplayXRSetup-2.78.1.exe",
+          "size": 50738541
         },
         "macOS": {
-          "file": "DisplayXR-Installer-2.78.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.78.0/DisplayXR-Installer-2.78.0.pkg",
-          "size": 50622881
+          "file": "DisplayXR-Installer-2.78.1.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.78.1/DisplayXR-Installer-2.78.1.pkg",
+          "size": 50622890
         },
         "Linux": {
-          "file": "displayxr-runtime_2.78.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.78.0/displayxr-runtime_2.78.0_amd64.deb",
-          "size": 44297044
+          "file": "displayxr-runtime_2.78.1_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.78.1/displayxr-runtime_2.78.1_amd64.deb",
+          "size": 44296936
         },
         "Android": {
-          "file": "DisplayXR-Runtime-Leia-2.78.0-android-arm64.apk",
-          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.78.0/DisplayXR-Runtime-Leia-2.78.0-android-arm64.apk",
-          "size": 45200039
+          "file": "DisplayXR-Runtime-Leia-2.78.1-android-arm64.apk",
+          "url": "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.78.1/DisplayXR-Runtime-Leia-2.78.1-android-arm64.apk",
+          "size": 45201355
         }
       }
     },
@@ -98,7 +98,7 @@
         "Windows": {
           "file": "DisplayXRLeiaSRSetup-2.31.10.exe",
           "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.10/DisplayXRLeiaSRSetup-2.31.10.exe",
-          "size": 882258
+          "size": 1010696
         },
         "macOS": {
           "file": "DisplayXRLeiaSRPlugin-2.31.10.pkg",

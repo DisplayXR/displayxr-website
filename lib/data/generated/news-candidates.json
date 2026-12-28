@@ -11,6 +11,17 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-runtime@v2.78.1",
+    "repo": "displayxr-runtime",
+    "tag": "v2.78.1",
+    "title": "DisplayXR Runtime v2.78.1",
+    "date": "2026-12-28",
+    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.78.1",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.15.3",
     "repo": "displayxr-browser",
     "tag": "v1.15.3",
@@ -250,20 +261,6 @@
     "prerelease": true,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-runtime@v2.77.0",
-    "repo": "displayxr-runtime",
-    "tag": "v2.77.0",
-    "title": "DisplayXR Runtime v2.77.0",
-    "date": "2026-12-22",
-    "url": "https://github.com/DisplayXR/displayxr-runtime/releases/tag/v2.77.0",
-    "prerelease": false,
-    "featureLines": [
-      "Smoother 3D from the first second for apps that declare a see-through background but show opaque content (Model Viewer and others): on Windows the runtime now presents opaque frames through the plain window path and switches to the see-t…",
-      "feat(d3d11): the present chain follows the lazy-transparency verdict (#3080)"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-ultraleap@v0.2.5",
