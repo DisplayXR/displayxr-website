@@ -289,8 +289,8 @@ export const GAMES: GameRow[] = [
     steamAppId: "414340",
     systems: "Windows",
     route: "Engine stereo on Direct3D 12",
-    status: "tested",
-    statusLabel: "Checked with screen captures (v0.1.5)",
+    status: "plays",
+    statusLabel: "Checked by a person at a 3D display (earlier version)",
     notes: "",
   },
   {
