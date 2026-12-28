@@ -18,13 +18,13 @@
     ]
   },
   "windows": {
-    "version": "v0.1.4",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-play/releases/tag/v0.1.4",
-    "releaseDate": "2026-12-15",
+    "version": "v0.1.5",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-play/releases/tag/v0.1.5",
+    "releaseDate": "2026-12-27",
     "repoUrl": "https://github.com/DisplayXR/displayxr-play",
     "installer": {
-      "file": "DXRPlaySetup-0.1.4.exe",
-      "url": "https://github.com/DisplayXR/displayxr-play/releases/download/v0.1.4/DXRPlaySetup-0.1.4.exe"
+      "file": "DXRPlaySetup-0.1.5.exe",
+      "url": "https://github.com/DisplayXR/displayxr-play/releases/download/v0.1.5/DXRPlaySetup-0.1.5.exe"
     }
   }
 }

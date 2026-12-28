@@ -22,6 +22,44 @@
     "looksMechanical": true
   },
   {
+    "id": "displayxr-installer@v2.9.67",
+    "repo": "displayxr-installer",
+    "tag": "v2.9.67",
+    "title": "DisplayXR v2.9.67",
+    "date": "2026-12-27",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.67",
+    "prerelease": true,
+    "featureLines": [
+      "**DisplayXR Runtime 2.78.0** (was 2.76.10): 3D web pages keep their 3D and follow the right viewer while DXR Shell is running, and the display returns to 2D when a page stops showing 3D (DisplayXR/displayxr-runtime#3100, DisplayXR/displa…",
+      "**DXR Model Viewer 0.48.1** (was 0.46.1): a natural look for cloth, leather, stone and fur, models framed on the whole window, balanced depth from every side, and animated models that play by themselves. \"Add folder\" no longer freezes th…",
+      "**DXR Splat Viewer 1.32.3** (was 1.32.1): adding a folder no longer freezes the app, and the window keeps its size when you change scenes on a scaled display.",
+      "**DXR Browser 1.15.3** (was 1.15.1): 3D stays right when a picture runs past the edge of the window, and starts by itself when the DisplayXR service starts after the browser. Linux stays on 1.15.1.",
+      "**DXR Leia Conversion 0.4.1** (was 0.4.0): fixes for depth precision and for updates from older versions.",
+      "This release is for Windows, macOS and Linux. **Android:** there is no new tablet zip. The newest one is still at [`displayxr-tablet-bundle.zip`](https://github.com/DisplayXR/displayxr-installer/releases/download/android-bundle-latest/di…"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-play@v0.1.5",
+    "repo": "displayxr-play",
+    "tag": "v0.1.5",
+    "title": "DXR Play v0.1.5 (Windows)",
+    "date": "2026-12-27",
+    "url": "https://github.com/DisplayXR/displayxr-play/releases/tag/v0.1.5",
+    "prerelease": false,
+    "featureLines": [
+      "Steam app 851850 now fills the display and stays that way. Before, it could go back to a smaller picture after a while.",
+      "Steam app 414340 now starts at your display's full resolution.",
+      "In most games with a tested profile, each eye is now drawn at the size your display asks for. On graphics cards with less video memory it can be lower. You can still set **Render scale** for each game, and 2461850 now keeps to it.",
+      "Automatic depth stays within limits, so it no longer jumps as far when the scene changes. With a fixed screen plane, the distance also stays within a limit.",
+      "now uses a fixed screen plane and a lower 3D strength by default. You can change both in DXR Play.",
+      "3D no longer drops to a side-by-side picture when you turn the camera fast. In 2461850, a picture fault in one eye on very fast turns is now avoided.",
+      "3D stays on when a game stops responding for a while.",
+      "A cause of picture tearing is fixed."
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-browser@v1.15.2",
     "repo": "displayxr-browser",
     "tag": "v1.15.2",
@@ -275,17 +313,6 @@
       "**Windows:** the app, its Start-menu shortcut and the installer now use the rounded DisplayXR icon."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.64",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.64",
-    "title": "DisplayXR v2.9.64",
-    "date": "2026-12-19",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.64",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-ultraleap@v0.2.4",
