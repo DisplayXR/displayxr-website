@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-leia-plugin@v2.31.10",
+    "repo": "displayxr-leia-plugin",
+    "tag": "v2.31.10",
+    "title": "v2.31.10",
+    "date": "2026-12-28",
+    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.10",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.15.3",
     "repo": "displayxr-browser",
     "tag": "v1.15.3",
@@ -533,17 +544,6 @@
     "title": "DisplayXR v0.13.2",
     "date": "2026-12-14",
     "url": "https://github.com/DisplayXR/displayxr-unreal/releases/tag/v0.13.2",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
-  },
-  {
-    "id": "displayxr-leia-plugin@v2.31.6",
-    "repo": "displayxr-leia-plugin",
-    "tag": "v2.31.6",
-    "title": "v2.31.6",
-    "date": "2026-12-13",
-    "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.6",
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true

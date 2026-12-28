@@ -59,30 +59,30 @@
   {
     "id": "leia_plugin",
     "name": "Leia SR Plug-in",
-    "version": "v2.31.9",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.9",
-    "releaseDate": "2026-12-21",
+    "version": "v2.31.10",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/tag/v2.31.10",
+    "releaseDate": "2026-12-28",
     "platforms": "Windows · macOS · Linux · Android",
     "downloads": [
       {
         "platform": "Windows",
-        "file": "DisplayXRLeiaSRSetup-2.31.9.exe",
-        "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.9/DisplayXRLeiaSRSetup-2.31.9.exe"
+        "file": "DisplayXRLeiaSRSetup-2.31.10.exe",
+        "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.10/DisplayXRLeiaSRSetup-2.31.10.exe"
       },
       {
         "platform": "macOS",
-        "file": "DisplayXRLeiaSRPlugin-2.31.9.pkg",
-        "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.9/DisplayXRLeiaSRPlugin-2.31.9.pkg"
+        "file": "DisplayXRLeiaSRPlugin-2.31.10.pkg",
+        "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.10/DisplayXRLeiaSRPlugin-2.31.10.pkg"
       },
       {
         "platform": "Linux",
-        "file": "displayxr-leia-sr_2.31.9_amd64.deb",
-        "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.9/displayxr-leia-sr_2.31.9_amd64.deb"
+        "file": "displayxr-leia-sr_2.31.10_amd64.deb",
+        "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.10/displayxr-leia-sr_2.31.10_amd64.deb"
       },
       {
         "platform": "Android",
-        "file": "displayxr-leia-cnsdk-v2.31.9-android-arm64-v8a.tar.gz",
-        "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.9/displayxr-leia-cnsdk-v2.31.9-android-arm64-v8a.tar.gz"
+        "file": "displayxr-leia-cnsdk-v2.31.10-android-arm64-v8a.tar.gz",
+        "url": "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.10/displayxr-leia-cnsdk-v2.31.10-android-arm64-v8a.tar.gz"
       }
     ],
     "repoUrl": "https://github.com/DisplayXR/displayxr-leia-plugin"
