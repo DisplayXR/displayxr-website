@@ -7,8 +7,17 @@
     "date": "2026-12-29",
     "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.33.0",
     "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
+    "featureLines": [
+      "**Walk around inside a place.** On Windows, macOS and Linux, a scene that has ground to stand on now offers View > **Scene**: you stand inside it at eye height and walk, with floors, slopes and walls that hold. On Windows you can also cl…",
+      "**Android adapts its render quality by itself.** The viewer lowers the render resolution when frames arrive late and raises it again when there is room. You can also choose a fixed level in **More > Render quality**.",
+      "**Your own scenes in the Android Library.** Add folders from your device, and find the scenes you opened before under Recent.",
+      "**The castle and stone-circle samples now have real depth when you move your head.** Site scans open on the display rig, at the size and framing their author chose.",
+      "Walking (Windows, macOS, Linux): WASD walks, drag looks, Shift is faster, E and Q rise and sink, the wheel changes how tall you are, and Space returns to the start. View > Object goes back. It works outdoors and in rooms, and starts on o…",
+      "Click to walk, double-click to run (Windows only): the walk stops in front of anything solid, and ends as soon as you move or look yourself. (#208)",
+      "Site scans open on the display rig, without the backdrop wall behind them. (#199)",
+      "One comfort rule for every scene on the display rig and for walking: where the background would be uncomfortably deep, the viewer reduces the depth just enough. (#199, #202)"
+    ],
+    "looksMechanical": false
   },
   {
     "id": "displayxr-leia-plugin@v2.31.10",

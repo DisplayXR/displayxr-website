@@ -180,12 +180,17 @@
         "Windows": {
           "file": "DisplayXRGaussianSplatSetup-1.33.0.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.33.0/DisplayXRGaussianSplatSetup-1.33.0.exe",
-          "size": 80446301
+          "size": 80556392
         },
         "macOS": {
           "file": "DisplayXRGaussianSplat-1.33.0.pkg",
           "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.33.0/DisplayXRGaussianSplat-1.33.0.pkg",
           "size": 83323393
+        },
+        "Linux": {
+          "file": "displayxr-gaussiansplat_1.33.0_amd64.deb",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.33.0/displayxr-gaussiansplat_1.33.0_amd64.deb",
+          "size": 80049976
         },
         "Android": {
           "file": "DisplayXRGaussianSplat-1.33.0.apk",
