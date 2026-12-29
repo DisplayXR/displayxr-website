@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-demo-gaussiansplat@v1.33.0",
+    "repo": "displayxr-demo-gaussiansplat",
+    "tag": "v1.33.0",
+    "title": "v1.33.0",
+    "date": "2026-12-29",
+    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.33.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.31.10",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.31.10",
@@ -467,26 +478,6 @@
       "Steam app 414340 now has a frame rate limit, which keeps the PC cooler. It starts after the opening logos.",
       "3D no longer stops when a game takes longer than 30 seconds to load.",
       "**Updating from an earlier version:** install over it, then press **Set up again** on each game. Until you do, the game keeps running on the old files."
-    ],
-    "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-gaussiansplat@v1.32.0",
-    "repo": "displayxr-demo-gaussiansplat",
-    "tag": "v1.32.0",
-    "title": "v1.32.0",
-    "date": "2026-12-14",
-    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.0",
-    "prerelease": false,
-    "featureLines": [
-      "**A new in-app Library and viewer chrome on every platform** (Windows, macOS, Linux, Android and the browser viewer). Pick a scene from the Library and control it from the new viewer chrome, which replaces the old top bars and drawn HUDs.",
-      "**Five bundled samples with 3D thumbnails**: Butterfly, KAWS Family, Venus de Milo, Zafra Castle and Stonehenge. The installers are larger as a result (about 80 MB on desktop).",
-      "**Stored viewpoints**: a scene file can carry its own viewpoints (`extras.displayxr.views`, a rig per view), and the viewer moves smoothly around the focus from one to the next.",
-      "**Windows: a Render quality choice** (key R: Full / Balanced / Performance, default Full), and the graphics splat renderer is now the default on every GPU.",
-      "Library and viewer chrome on Windows, macOS, Linux (the `.deb` ships the thumbnails), Android (touch chrome) and the shared browser viewer.",
-      "Five Library samples fetched at build time, with a backdrop wall and capture-camera info (#183).",
-      "Stored viewpoints read from the scene file, one rig per view, stepped with a smooth move flown about the focus: PageUp/PageDown or `[` `]` to step, Home, Space, and P prints the current pose.",
-      "A scene file can reduce its own depth on the display rig (a per-view `dxr.ipd_factor`)."
     ],
     "looksMechanical": false
   },
