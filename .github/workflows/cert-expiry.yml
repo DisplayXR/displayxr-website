@@ -1,0 +1,27 @@
+name: cert-expiry
+
+# Fails (GitHub emails the repo's watchers) when a displayxr.org certificate
+# expires within 14 days. www.displayxr.org ran on a *.displayxr.org wildcard
+# that Vercel could not renew once the name servers moved to Cloudflare, and it
+# expired unnoticed on 2026-12-28.
+on:
+  schedule:
+    - cron: "17 14 * * *"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check certificates
+        run: |
+          days=14
+          hosts="displayxr.org www.displayxr.org gallery.displayxr.org chat.displayxr.org mcp.displayxr.org updates.displayxr.org dl.displayxr.org feed.displayxr.org"
+          fail=0
+          for h in $hosts; do
+            end=$(echo | timeout 20 openssl s_client -servername "$h" -connect "$h:443" 2>/dev/null | openssl x509 -noout -enddate 2>/dev/null | cut -d= -f2)
+            if [ -z "$end" ]; then echo "::error::$h: no certificate read"; fail=1; continue; fi
+            left=$(( ( $(date -d "$end" +%s) - $(date +%s) ) / 86400 ))
+            if [ "$left" -lt "$days" ]; then echo "::error::$h expires in $left days ($end)"; fail=1; else echo "$h: $left days ($end)"; fi
+          done
+          exit $fail
