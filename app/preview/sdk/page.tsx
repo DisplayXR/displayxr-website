@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import { HeroSplat } from "@/components/browser/HeroSplat";
-import { DexiNotFoundView } from "@/components/dexi/DexiNotFoundView";
-import { DexiCreateBand } from "@/components/dexi/DexiCreateBand";
 import { Inline3DNextProvider } from "@/components/sdk-preview/Inline3DNext";
 
-// Hidden tester page: the /browser hero and Dexi on the web SDK version under
+// Hidden tester page: the /browser hero alone (no second 3D canvas, so speed compares like for like) on the web SDK version under
 // test (the "inline3d-next" alias), next to the live pages on the pinned one.
 // Delete once the site moves to that version.
 export const metadata: Metadata = {
@@ -38,8 +36,6 @@ export default function SdkPreviewPage() {
           </div>
         </section>
       </div>
-      <DexiNotFoundView />
-      <DexiCreateBand />
     </Inline3DNextProvider>
   );
 }
