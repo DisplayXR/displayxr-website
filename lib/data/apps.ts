@@ -45,7 +45,7 @@ export const MEDIA_PLAYER_PRO_RELEASE = `${MEDIA_PLAYER_REPO}/releases/tag/pro-v
 export const MEDIA_PLAYER_PRO_ALL_RELEASES = `${MEDIA_PLAYER_REPO}/releases?q=pro-v&expanded=true`;
 
 export const GALLERY_LIVE_URL = flagship("gallery").url;
-export const CHAT_URL = "https://displayxr-chat.vercel.app";
+export const CHAT_URL = "https://chat.displayxr.org";
 export const APP_SHARE_ADR =
   "https://github.com/DisplayXR/displayxr-runtime/blob/main/docs/adr/ADR-061-3d-screen-share.md";
 export const APP_SHARE_SPEC =
