@@ -299,7 +299,7 @@ export const GAMES: GameRow[] = [
     systems: "Windows",
     route: "Engine stereo on Direct3D 11",
     status: "plays",
-    statusLabel: "Checked by a person at a 3D display (earlier version)",
+    statusLabel: "Checked by a person at a 3D display (v0.1.5)",
     notes: "Start it from DXR Play; started from its store page it stays flat.",
   },
   {
