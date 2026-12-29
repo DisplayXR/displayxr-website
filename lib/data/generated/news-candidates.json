@@ -20,6 +20,17 @@
     "looksMechanical": false
   },
   {
+    "id": "displayxr-demo-gaussiansplat@v1.34.0",
+    "repo": "displayxr-demo-gaussiansplat",
+    "tag": "v1.34.0",
+    "title": "v1.34.0",
+    "date": "2026-12-29",
+    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.34.0",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-leia-plugin@v2.31.10",
     "repo": "displayxr-leia-plugin",
     "tag": "v2.31.10",
@@ -489,17 +500,6 @@
       "**Updating from an earlier version:** install over it, then press **Set up again** on each game. Until you do, the game keeps running on the old files."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-demo-gaussiansplat@v1.32.1",
-    "repo": "displayxr-demo-gaussiansplat",
-    "tag": "v1.32.1",
-    "title": "v1.32.1",
-    "date": "2026-12-14",
-    "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.32.1",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-play@v0.1.3",

@@ -174,28 +174,23 @@
     {
       "id": "gauss_demo",
       "repo": "displayxr-demo-gaussiansplat",
-      "version": "1.33.0",
-      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.33.0",
+      "version": "1.34.0",
+      "releaseUrl": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.34.0",
       "files": {
         "Windows": {
-          "file": "DisplayXRGaussianSplatSetup-1.33.0.exe",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.33.0/DisplayXRGaussianSplatSetup-1.33.0.exe",
-          "size": 80556392
+          "file": "DisplayXRGaussianSplatSetup-1.34.0.exe",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.34.0/DisplayXRGaussianSplatSetup-1.34.0.exe",
+          "size": 80463082
         },
         "macOS": {
-          "file": "DisplayXRGaussianSplat-1.33.0.pkg",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.33.0/DisplayXRGaussianSplat-1.33.0.pkg",
-          "size": 83323393
-        },
-        "Linux": {
-          "file": "displayxr-gaussiansplat_1.33.0_amd64.deb",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.33.0/displayxr-gaussiansplat_1.33.0_amd64.deb",
-          "size": 80049976
+          "file": "DisplayXRGaussianSplat-1.34.0.pkg",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.34.0/DisplayXRGaussianSplat-1.34.0.pkg",
+          "size": 83334395
         },
         "Android": {
-          "file": "DisplayXRGaussianSplat-1.33.0.apk",
-          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.33.0/DisplayXRGaussianSplat-1.33.0.apk",
-          "size": 36767544
+          "file": "DisplayXRGaussianSplat-1.34.0.apk",
+          "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.34.0/DisplayXRGaussianSplat-1.34.0.apk",
+          "size": 36781124
         }
       }
     },
