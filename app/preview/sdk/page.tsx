@@ -25,11 +25,11 @@ export default function SdkPreviewPage() {
           <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-[#050507]" />
           <div aria-hidden className="pointer-events-none absolute inset-y-0 right-0 w-[12%] bg-gradient-to-l from-[#050507]/80 to-transparent" />
           <div aria-hidden className="pointer-events-none absolute inset-y-0 left-0 w-[6%] bg-gradient-to-r from-[#050507] to-transparent" />
-          {/* Wide, low hero (past ~1.9:1, e.g. a tablet in landscape): the splat's far edges show at the
+          {/* Wide, low hero (past ~1.8:1, e.g. a tablet in landscape): the splat's far edges show at the
               top corners, so a wider, stronger side fade covers them (web-sdk, 2026-12-29). */}
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(90deg,#050507_3%,transparent_16%,transparent_84%,#050507_97%)] [@media(min-aspect-ratio:17/9)]:block"
+            className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(90deg,#050507_3%,transparent_16%,transparent_84%,#050507_97%)] [@media(min-aspect-ratio:9/5)]:block"
           />
           <div className="pointer-events-none relative z-10 mx-auto flex min-h-[88vh] max-w-[1200px] items-center px-6 md:px-12 py-24">
             <h1 className="text-5xl md:text-7xl font-display tracking-tight text-white leading-[1.02]">
