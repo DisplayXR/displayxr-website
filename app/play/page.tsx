@@ -243,9 +243,10 @@ export default function PlayPage() {
           <div id="community" className="mt-14 scroll-mt-24">
             <h3 className="mb-2 text-xl font-semibold text-text-primary">From other authors</h3>
             <p className="mb-6 max-w-2xl text-sm leading-relaxed text-text-secondary">
-              Emulators by AndrewGDX with a DisplayXR output, on Android. They are AndrewGDX&apos;s projects: support,
-              updates and issues go to the author&apos;s repositories. Bring your own software: no games, BIOS or
-              firmware are shipped or linked.
+              Apps by other authors with a DisplayXR output: emulators by AndrewGDX on Android, and a console
+              capture bridge by NTM-3D on Windows. They are their authors&apos; projects: support, updates and
+              issues go to the authors&apos; repositories. Bring your own software: no games or BIOS are shipped
+              or linked.
             </p>
             <div className="grid gap-5 md:grid-cols-2">
               {COMMUNITY_APPS.map((a) => (
@@ -268,7 +269,7 @@ export default function PlayPage() {
                   </ul>
                   <div className="mt-auto flex flex-wrap gap-2.5 pt-2">
                     <Button href={a.download} variant="secondary">
-                      Download APK (zip)
+                      {a.downloadLabel ?? "Download APK (zip)"}
                     </Button>
                     <Button href={a.repo} variant="secondary">
                       Source

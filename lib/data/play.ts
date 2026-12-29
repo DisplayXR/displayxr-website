@@ -65,6 +65,8 @@ export interface CommunityApp {
   facts: string[];
   release: { label: string; href: string };
   download: string;
+  /** Button text for `download`; default "Download APK (zip)". */
+  downloadLabel?: string;
   repo: string;
 }
 
@@ -88,6 +90,22 @@ export const COMMUNITY_APPS: CommunityApp[] = [
     release: { label: "v2.8.2-stereoscopic", href: "https://github.com/AndrewGDX/pcsx2-stereoscopic/releases/tag/v2.8.2-stereoscopic" },
     download: "https://github.com/AndrewGDX/pcsx2-stereoscopic/releases/download/v2.8.2-stereoscopic/armsx2-android-arm64-displayxr.zip",
     repo: "https://github.com/AndrewGDX/pcsx2-stereoscopic",
+  },
+  // Listed with NTM-3D's consent (relayed by dxr-play). Credit the handle only.
+  {
+    id: "3dconsolebridge",
+    name: "3DConsoleBridge",
+    author: { name: "NTM-3D", href: "https://github.com/NTM-3D" },
+    text: "A Windows app that shows the 3D picture of a game console, brought in through an HDMI capture card, on a spatial display with DisplayXR, and also on AR glasses and 3D TVs. It switches between 2D and 3D by itself.",
+    facts: [
+      "Windows 10 or later, DirectX 11; needs the DisplayXR runtime for its DisplayXR output",
+      "Needs a USB 3 capture card with a MacroSilicon MS2130 or MS2130S chip",
+      "Full resolution per eye needs the author's capture-card firmware. Flashing it can break the card and is at your own risk; without it, 3D runs at 1920x1080.",
+    ],
+    release: { label: "v1.0", href: "https://github.com/NTM-3D/3DConsoleBridge/releases/tag/v1.0" },
+    download: "https://github.com/NTM-3D/3DConsoleBridge/releases/download/v1.0/3DConsoleBridge-1.0-windows.zip",
+    downloadLabel: "Download for Windows (zip)",
+    repo: "https://github.com/NTM-3D/3DConsoleBridge",
   },
 ];
 
