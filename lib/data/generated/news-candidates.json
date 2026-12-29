@@ -27,6 +27,35 @@
     "date": "2026-12-29",
     "url": "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/tag/v1.34.0",
     "prerelease": false,
+    "featureLines": [
+      "**More control over photo scenes on Android.** For a splat lifted from one photograph, the \"3D depth\" control now works, and a new \"Focus\" control moves the plane that sits at the screen nearer or further.",
+      "**Scenes arrive in a new way.** When you open a scene, the previous one disappears at once and a ring of dots with \"Loading\" shows until the new one is ready. The new scene then assembles from a swarm of dots, from the focus point outward.",
+      "Android: \"3D depth\" works on photo scenes. It lowers eye separation and head movement together. (#214)",
+      "Android: a \"Focus\" control for photo scenes in the More menu. (#214)",
+      "All platforms: a ring of dots with \"Loading\" shows while a scene opens. It replaces the previous scene, which used to stay on screen until the new one was ready. (#214)",
+      "All platforms: a scene that has just loaded assembles from a swarm of dots, from the focus point outward. This is skipped when the system asks for reduced motion. (#214)"
+    ],
+    "looksMechanical": false
+  },
+  {
+    "id": "displayxr-demo-modelviewer@v0.48.2",
+    "repo": "displayxr-demo-modelviewer",
+    "tag": "v0.48.2",
+    "title": "v0.48.2",
+    "date": "2026-12-29",
+    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.48.2",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-installer@android-bundle-2026-12-28",
+    "repo": "displayxr-installer",
+    "tag": "android-bundle-2026-12-28",
+    "title": "Android tablet bundle android-bundle-2026-12-28",
+    "date": "2026-12-29",
+    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-2026-12-28",
+    "prerelease": true,
     "featureLines": [],
     "looksMechanical": true
   },
@@ -226,20 +255,6 @@
     "looksMechanical": false
   },
   {
-    "id": "displayxr-demo-modelviewer@v0.46.1",
-    "repo": "displayxr-demo-modelviewer",
-    "tag": "v0.46.1",
-    "title": "v0.46.1",
-    "date": "2026-12-23",
-    "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/tag/v0.46.1",
-    "prerelease": false,
-    "featureLines": [
-      "**Ollo is now a furry character.** The animated sample is a new model with fur and a face that moves, and it plays five animations: Idle, Wave, Talk, Happy and Boop. It replaces the earlier toy robot in the Samples.",
-      "New furry Ollo sample, with a new Library thumbnail in 2D and 3D (#244)"
-    ],
-    "looksMechanical": false
-  },
-  {
     "id": "displayxr-installer@v2.9.66",
     "repo": "displayxr-installer",
     "tag": "v2.9.66",
@@ -328,17 +343,6 @@
       "**Windows:** no change to the game."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-installer@v2.9.65",
-    "repo": "displayxr-installer",
-    "tag": "v2.9.65",
-    "title": "DisplayXR v2.9.65",
-    "date": "2026-12-20",
-    "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/v2.9.65",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-demo-marble@v0.2.1",
@@ -1093,7 +1097,7 @@
     "id": "displayxr-installer@android-bundle-latest",
     "repo": "displayxr-installer",
     "tag": "android-bundle-latest",
-    "title": "Android tablet bundle (latest) — v2.9.66",
+    "title": "Android tablet bundle (latest) — android-bundle-2026-12-28",
     "date": "2026-10-07",
     "url": "https://github.com/DisplayXR/displayxr-installer/releases/tag/android-bundle-latest",
     "prerelease": true,
