@@ -68,7 +68,7 @@ export default function BrowserPage() {
             top corners, so a wider, stronger side fade covers them (web-sdk, 2026-12-29). */}
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(90deg,#050507_3%,transparent_16%,transparent_84%,#050507_97%)] [@media(min-aspect-ratio:9/5)]:block"
+          className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(90deg,#050507_3%,#050507d0_7%,#05050780_11%,#05050738_15%,#05050710_19%,transparent_23%,transparent_77%,#05050710_81%,#05050738_85%,#05050780_89%,#050507d0_93%,#050507_97%)] [@media(min-aspect-ratio:9/5)]:block"
         />
         <div className="pointer-events-none relative z-10 mx-auto flex min-h-[88vh] max-w-[1200px] items-center px-6 md:px-12 py-24">
           <div className="max-w-xl">
