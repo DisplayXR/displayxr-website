@@ -461,7 +461,8 @@ export default function PlayPage() {
           {/* David, 2026-12-30: name a title here once its profile is merged for
               the next release; it moves into the table when that release is public. */}
           <p className="mt-4 text-sm text-text-secondary">
-            Coming in the next version of DXR Play for Windows: Little Nightmares II.
+            Coming in the next version of DXR Play for Windows:{" "}
+            <a href="https://store.steampowered.com/app/860510/" className="text-accent hover:text-accent-hover">Little Nightmares II</a>.
           </p>
           <p className="mt-2 text-sm text-text-secondary">
             A publisher who wants a title taken off this list can write to{" "}
