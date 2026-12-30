@@ -1,7 +1,7 @@
 "use client";
 
 import { memo, useEffect, useRef, useState } from "react";
-import { inline3DSupported, useAutostartSupported } from "@/components/preview/AutostartSupported";
+import { inline3DSupported } from "@/lib/inline3d/supported";
 import Image from "next/image";
 
 /**
@@ -79,7 +79,6 @@ export function GallerySpatialView() {
   const stopRef = useRef<(() => void) | null>(null);
   const [phase, setPhase] = useState<Phase>("poster");
   const [supported, setSupported] = useState<boolean | null>(null);
-  const autoSupported = useAutostartSupported();
   const [touch, setTouch] = useState(false);
   // Leaves the DOM once live: never a full-size layer parked at opacity 0
   // over a woven canvas (rule 8), and a hard cut in 3D (rule 11).
@@ -181,9 +180,9 @@ export function GallerySpatialView() {
       connection?: { saveData?: boolean; effectiveType?: string };
     }).connection;
     const slow = !!conn && (conn.saveData === true || conn.effectiveType === "2g" || conn.effectiveType === "slow-2g");
-    // Touch devices keep the "Try 3D" chip, except (tester flag) where inline
-    // 3D is supported: there the tile starts by itself near the viewport.
-    if (slow || (!fine && !autoSupported) || !boxRef.current) return;
+    // Touch devices keep the "Try 3D" chip, except where inline 3D is
+    // supported (a 3D display): there the tile starts by itself near the viewport.
+    if (slow || !boxRef.current) return;
     let idleId: number | null = null;
     let cancelled = false;
     const ric =
