@@ -142,6 +142,10 @@ export function HeroSplat() {
         // Coarser levels stand in while finer ones stream; the budget clears
         // the full count, so the settled frame is the original resolution.
         perf: { splatBudget: SPLAT_BUDGET, lodUnderfillLimit: 3 },
+        // SDK >= 1.74 (preview only for now): on a slow device lower only the
+        // render resolution, never below half the window, and keep every
+        // splat. No renderScale, or autoQuality leaves the resolution alone.
+        ...(nextSdk ? { autoQuality: true } : {}),
       }) as unknown as SplatHandleLike;
       handleRef.current = handle;
       // For tests and curious devs: window.__heroSplatStats() → SDK stats().
