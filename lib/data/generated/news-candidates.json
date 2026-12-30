@@ -1,5 +1,32 @@
 [
   {
+    "id": "displayxr-browser@v1.15.4",
+    "repo": "displayxr-browser",
+    "tag": "v1.15.4",
+    "title": "DisplayXR Browser v1.15.4",
+    "date": "2026-12-30",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.4",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
+    "id": "displayxr-play@v0.1.6",
+    "repo": "displayxr-play",
+    "tag": "v0.1.6",
+    "title": "DXR Play v0.1.6 (Windows)",
+    "date": "2026-12-30",
+    "url": "https://github.com/DisplayXR/displayxr-play/releases/tag/v0.1.6",
+    "prerelease": false,
+    "featureLines": [
+      "3D no longer drops to 2D for a moment during play, when the display loses track of your eyes or in a scene with little depth. Seen in Steam app 2461850; the fix applies to every game on the same route.",
+      "Some Direct3D 11 games showed a black picture. This is fixed. It was checked on one PC with one game (Steam app 753640), on its title screen and menu, not in gameplay.",
+      "In Direct3D 11 games that DXR Play converts itself, the display no longer switches back and forth between 2D and 3D on dark or still scenes.",
+      "**Updating from an earlier version:** install over it, then press **Set up again** on each game. Until you do, the game keeps running on the old files."
+    ],
+    "looksMechanical": false
+  },
+  {
     "id": "displayxr-demo-gaussiansplat@v1.33.0",
     "repo": "displayxr-demo-gaussiansplat",
     "tag": "v1.33.0",
@@ -405,26 +432,6 @@
     "prerelease": false,
     "featureLines": [],
     "looksMechanical": true
-  },
-  {
-    "id": "displayxr-browser@v1.15.0",
-    "repo": "displayxr-browser",
-    "tag": "v1.15.0",
-    "title": "DisplayXR Browser v1.15.0",
-    "date": "2026-12-17",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.0",
-    "prerelease": false,
-    "featureLines": [
-      "The browser now builds on Chromium 160 (before: 158), with the fixes and security updates that come with it.",
-      "On a Mac, the browser can now convert 2D videos and photos to 3D, as on Windows. It needs DisplayXR runtime 2.76.1 or newer and a converter for macOS, such as DXR Open Conversion 0.4.0 or newer (DisplayXROpenConversion-0.4.0.pkg, https:/…",
-      "On a Mac, this release also brings what the other platforms got in 1.14.9: overlapping 3D pictures keep their 3D, and automatic 3D is updated to version 0.9.9.",
-      "Known limits:",
-      "If the DisplayXR service restarts while the browser is open, 3D may not come back until you restart the browser.",
-      "A page that blends other content over its 3D canvas with CSS can show a menu or label in one eye only.",
-      "Auto-published from displayxr-browser-pvt @ 5541c4be321989f46eef1f75f6cd699a58d1ddb4.",
-      "**Security updates follow Chrome stable.** Every Chrome stable point release is rebuilt and published automatically when the browser's own code is untouched upstream, and verified on a DisplayXR display first when it is not. Not affiliat…"
-    ],
-    "looksMechanical": false
   },
   {
     "id": "displayxr-demo-avatar@v0.15.3",

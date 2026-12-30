@@ -33,22 +33,22 @@
   },
   "runtimeVersion": "2.78.0",
   "browser": {
-    "version": "1.15.3",
-    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.3",
+    "version": "1.15.4",
+    "releaseUrl": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.4",
     "files": {
       "Windows": {
-        "file": "DisplayXR-Browser-Setup-1.15.3.exe",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-Setup-1.15.3.exe",
-        "size": 226677480
+        "file": "DisplayXR-Browser-Setup-1.15.4.exe",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.4/DisplayXR-Browser-Setup-1.15.4.exe",
+        "size": 226687248
       },
       "macOS": {
-        "file": "DisplayXR-Browser-1.15.3-mac-arm64.dmg",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-1.15.3-mac-arm64.dmg",
-        "size": 232031742
+        "file": "DisplayXR-Browser-1.15.4-mac-arm64.dmg",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.4/DisplayXR-Browser-1.15.4-mac-arm64.dmg",
+        "size": 232061431
       },
       "Android": {
-        "file": "DisplayXR-Browser-1.15.3-android-arm64.apk",
-        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-1.15.3-android-arm64.apk",
+        "file": "DisplayXR-Browser-1.15.4-android-arm64.apk",
+        "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.4/DisplayXR-Browser-1.15.4-android-arm64.apk",
         "size": 357433954
       },
       "Linux": {
