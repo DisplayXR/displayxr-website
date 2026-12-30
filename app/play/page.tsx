@@ -421,7 +421,12 @@ export default function PlayPage() {
                 {GAMES.map((g) => (
                   <tr key={g.game}>
                     <td className="px-4 py-4 font-medium text-text-primary">
-                      {g.game}
+                      {/* Plain text Steam link (David, Interlace #6018 and #6024): no art, no parameters. */}
+                      {g.steamAppId && !g.unnamed ? (
+                        <a href={`https://store.steampowered.com/app/${g.steamAppId}/`} className="text-accent hover:text-accent-hover">{g.game}</a>
+                      ) : (
+                        g.game
+                      )}
                       {g.unnamed && <span className="font-normal text-text-secondary"> (named at release)</span>}
                       {(() => {
                         const a = gameAsset(g.slug);
