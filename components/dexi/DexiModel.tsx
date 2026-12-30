@@ -1,7 +1,6 @@
 "use client";
 
 import { memo, useEffect, useImperativeHandle, useRef, useState } from "react";
-import { loadModelSdk, useInline3DNext } from "@/components/sdk-preview/Inline3DNext";
 
 /**
  * Dexi, the DisplayXR mascot, as a live inline-3D model (David said yes on
@@ -132,7 +131,6 @@ export function DexiModel({
   ref?: React.Ref<DexiHandle>;
   label?: string;
 }) {
-  const nextSdk = useInline3DNext();
   const boxRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const handleRef = useRef<ModelHandleLike | null>(null);
@@ -158,7 +156,10 @@ export function DexiModel({
     startedRef.current = true;
     setPhase("loading");
     try {
-      const [{ sharedInline3D }, { addModel }] = await loadModelSdk(nextSdk);
+      const [{ sharedInline3D }, { addModel }] = await Promise.all([
+        import("@displayxr/inline3d"),
+        import("@displayxr/inline3d/model"),
+      ]);
       const wall = await sharedInline3D();
       const handle = addModel(wall, canvasRef.current, GLB, {
         engine: "playcanvas",
