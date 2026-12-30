@@ -1,6 +1,7 @@
 "use client";
 
 import { memo, useEffect, useRef, useState } from "react";
+import { inline3DSupported, useAutostartSupported } from "@/components/preview/AutostartSupported";
 import Image from "next/image";
 
 /**
@@ -78,6 +79,7 @@ export function GallerySpatialView() {
   const stopRef = useRef<(() => void) | null>(null);
   const [phase, setPhase] = useState<Phase>("poster");
   const [supported, setSupported] = useState<boolean | null>(null);
+  const autoSupported = useAutostartSupported();
   const [touch, setTouch] = useState(false);
   // Leaves the DOM once live: never a full-size layer parked at opacity 0
   // over a woven canvas (rule 8), and a hard cut in 3D (rule 11).
@@ -179,8 +181,11 @@ export function GallerySpatialView() {
       connection?: { saveData?: boolean; effectiveType?: string };
     }).connection;
     const slow = !!conn && (conn.saveData === true || conn.effectiveType === "2g" || conn.effectiveType === "slow-2g");
-    if (!fine || slow || !boxRef.current) return;
+    // Touch devices keep the "Try 3D" chip, except (tester flag) where inline
+    // 3D is supported: there the tile starts by itself near the viewport.
+    if (slow || (!fine && !autoSupported) || !boxRef.current) return;
     let idleId: number | null = null;
+    let cancelled = false;
     const ric =
       (window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number })
         .requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 1200));
@@ -194,8 +199,13 @@ export function GallerySpatialView() {
       },
       { rootMargin: "400px 0px" },
     );
-    io.observe(boxRef.current);
+    const box = boxRef.current;
+    void (async () => {
+      if (!fine && !(await inline3DSupported())) return;
+      if (!cancelled) io.observe(box);
+    })();
     return () => {
+      cancelled = true;
       io.disconnect();
       if (idleId != null) {
         const cic = (window as Window & { cancelIdleCallback?: (id: number) => void }).cancelIdleCallback;

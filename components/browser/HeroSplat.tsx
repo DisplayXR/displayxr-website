@@ -1,6 +1,7 @@
 "use client";
 
 import { memo, useEffect, useRef, useState } from "react";
+import { inline3DSupported, useAutostartSupported } from "@/components/preview/AutostartSupported";
 import Image from "next/image";
 
 /**
@@ -84,6 +85,7 @@ export function HeroSplat() {
   const resizeOffRef = useRef<(() => void) | null>(null);
   const [phase, setPhase] = useState<Phase>("poster");
   const [supported, setSupported] = useState<boolean | null>(null);
+  const autoSupported = useAutostartSupported();
   const [touch, setTouch] = useState(false);
   // The poster leaves the DOM once the splat is live. Over a woven canvas a
   // full-size layer must never linger at opacity 0 (woven-canvas rule 8: hide
@@ -219,15 +221,24 @@ export function HeroSplat() {
       connection?: { saveData?: boolean; effectiveType?: string };
     }).connection;
     const slow = !!conn && (conn.saveData === true || conn.effectiveType === "2g" || conn.effectiveType === "slow-2g");
-    if (!fine || slow) return;
+    // Touch devices keep the "Try 3D" chip, except (tester flag) where inline
+    // 3D is supported: there the scene starts by itself, as with a mouse.
+    if (slow || (!fine && !autoSupported)) return;
+    let cancelled = false;
+    let id: number | null = null;
     const ric =
       (window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number })
         .requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 1200));
-    const id = ric(() => void start(), { timeout: 3000 });
+    void (async () => {
+      if (!fine && !(await inline3DSupported())) return;
+      if (!cancelled) id = ric(() => void start(), { timeout: 3000 });
+    })();
     return () => {
+      cancelled = true;
+      if (id == null) return;
       const cic = (window as Window & { cancelIdleCallback?: (id: number) => void }).cancelIdleCallback;
-      if (cic) cic(id as number);
-      else window.clearTimeout(id as number);
+      if (cic) cic(id);
+      else window.clearTimeout(id);
     };
     // start() is stable for this component's lifetime.
     // eslint-disable-next-line react-hooks/exhaustive-deps
