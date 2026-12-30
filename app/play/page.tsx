@@ -459,9 +459,6 @@ export default function PlayPage() {
             </p>
           </div>
           <p className="mt-4 text-sm text-text-secondary">
-            Some Direct3D 11 games can show a black picture on some PCs. We are investigating.
-          </p>
-          <p className="mt-2 text-sm text-text-secondary">
             A publisher who wants a title taken off this list can write to{" "}
             <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:text-accent-hover">{CONTACT_EMAIL}</a>.
           </p>

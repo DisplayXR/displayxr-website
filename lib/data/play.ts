@@ -299,7 +299,7 @@ export const GAMES: GameRow[] = [
     systems: "Windows",
     route: "Engine stereo on Direct3D 12",
     status: "plays",
-    statusLabel: "Checked by a person at a 3D display (build before v0.1.5)",
+    statusLabel: "Checked by a person at a 3D display (v0.1.6)",
     notes: "No DLSS in 3D; pick another upscaler in the game's graphics settings. The picture lags a few frames behind a very fast camera turn.",
   },
   {

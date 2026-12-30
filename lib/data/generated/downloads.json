@@ -208,7 +208,7 @@
         "Windows": {
           "file": "DisplayXRModelViewerSetup-0.48.2.exe",
           "url": "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.48.2/DisplayXRModelViewerSetup-0.48.2.exe",
-          "size": 115303914
+          "size": 115421800
         },
         "macOS": {
           "file": "DisplayXRModelViewer-0.48.2.pkg",
