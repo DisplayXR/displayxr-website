@@ -458,7 +458,12 @@ export default function PlayPage() {
               Player reports go into the same table, marked as community reports.
             </p>
           </div>
+          {/* David, 2026-12-30: name a title here once its profile is merged for
+              the next release; it moves into the table when that release is public. */}
           <p className="mt-4 text-sm text-text-secondary">
+            Coming in the next version of DXR Play for Windows: Little Nightmares II.
+          </p>
+          <p className="mt-2 text-sm text-text-secondary">
             A publisher who wants a title taken off this list can write to{" "}
             <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:text-accent-hover">{CONTACT_EMAIL}</a>.
           </p>
