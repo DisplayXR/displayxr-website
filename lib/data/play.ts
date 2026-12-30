@@ -62,7 +62,8 @@ export interface CommunityApp {
   name: string;
   author: { name: string; href: string };
   text: string;
-  facts: string[];
+  /** A fact, or a fact with one phrase in it linked. */
+  facts: (string | { text: string; linkText: string; href: string })[];
   release: { label: string; href: string };
   download: string;
   /** Button text for `download`; default "Download APK (zip)". */
@@ -99,8 +100,13 @@ export const COMMUNITY_APPS: CommunityApp[] = [
     text: "A Windows app that shows the 3D picture of a game console, brought in through an HDMI capture card, on a spatial display with DisplayXR, and also on AR glasses and 3D TVs. It switches between 2D and 3D by itself.",
     facts: [
       "Windows 10 or later, DirectX 11; needs the DisplayXR runtime for its DisplayXR output",
-      "Needs a USB 3 capture card with a MacroSilicon MS2130 or MS2130S chip",
-      "Full resolution per eye needs the author's capture-card firmware. Flashing it can break the card and is at your own risk; without it, 3D runs at 1920x1080.",
+      "Full-resolution 3D: a USB 3 capture card with a MacroSilicon MS2130 or MS2130S chip and the author's firmware on it. Flashing can break the card and is at your own risk.",
+      "Other capture cards: an EDID emulator with the author's settings in front of the card, so that the console sends 3D. The picture is then squeezed into 1920x1080.",
+      {
+        text: "Some consoles need more hardware. See the author's guide for the connection.",
+        linkText: "the author's guide",
+        href: "https://github.com/NTM-3D/3DConsoleBridge#hardware-connection",
+      },
     ],
     release: { label: "v1.0", href: "https://github.com/NTM-3D/3DConsoleBridge/releases/tag/v1.0" },
     download: "https://github.com/NTM-3D/3DConsoleBridge/releases/download/v1.0/3DConsoleBridge-1.0-windows.zip",

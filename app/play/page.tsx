@@ -263,9 +263,17 @@ export default function PlayPage() {
                   </div>
                   <p className="text-sm text-text-secondary">{a.text}</p>
                   <ul className="flex list-disc flex-col gap-1 pl-5 text-sm text-text-primary/90">
-                    {a.facts.map((f) => (
-                      <li key={f}>{f}</li>
-                    ))}
+                    {a.facts.map((f) => {
+                      if (typeof f === "string") return <li key={f}>{f}</li>;
+                      const [before, after] = f.text.split(f.linkText);
+                      return (
+                        <li key={f.text}>
+                          {before}
+                          <a href={f.href} className="text-accent hover:text-accent-hover">{f.linkText}</a>
+                          {after}
+                        </li>
+                      );
+                    })}
                   </ul>
                   <div className="mt-auto flex flex-wrap gap-2.5 pt-2">
                     <Button href={a.download} variant="secondary">
