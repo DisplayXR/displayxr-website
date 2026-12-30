@@ -47,6 +47,29 @@ const SOG_URL =
 // (the SDK's default streamed budget is 600k).
 const SPLAT_BUDGET = 1_250_000;
 
+// Lighter single-file versions of the same scene, decimated ahead of time
+// (splat-transform 3.13.1 --decimate-adaptive from the streamed finest level,
+// SOG v2 because playcanvas 2.22.3 smears v3; camera as the top-level key),
+// as the Gallery does for phones and tablets.
+// /preview/sdk ONLY: the live page keeps the full scene (David's condition
+// above) until he says otherwise. 35 % = 412,877 splats, 50 % = 589,824.
+const LITE_URLS = {
+  lite35: "https://fbocp00kywsybakc.public.blob.vercel-storage.com/media/browser-hero/lite-v2/hero-lite-35.sog",
+  lite50: "https://fbocp00kywsybakc.public.blob.vercel-storage.com/media/browser-hero/lite-v2/hero-lite-50.sog",
+} as const;
+type HeroScene = "full" | keyof typeof LITE_URLS;
+
+// The Gallery's rule (lowMemoryDevice): a coarse pointer or 4 GB or less gets
+// the lite file. ?scene=full|lite35|lite50 overrides it, for comparisons.
+function heroScene(): HeroScene {
+  const q = new URLSearchParams(window.location.search).get("scene");
+  if (q === "full" || q === "lite50") return q;
+  if (q === "lite" || q === "lite35") return "lite35";
+  const coarse = window.matchMedia?.("(pointer: coarse)").matches ?? false;
+  const mem = (navigator as Navigator & { deviceMemory?: number }).deviceMemory;
+  return coarse || (typeof mem === "number" && mem <= 4) ? "lite35" : "full";
+}
+
 const POSTER = "/media/browser-hero-poster.webp";
 const MAX_X = 0.18;
 const MAX_Y = 0.12;
@@ -121,8 +144,13 @@ export function HeroSplat() {
       const [{ sharedInline3D }, { addSplat }] = await loadSplatSdk(nextSdk);
       const wall = await sharedInline3D();
       setSupported(wall.supported);
-      // A Streamed SOG loads by URL (its chunks are relative to lod-meta.json).
-      const handle = addSplat(wall, canvasRef.current, SOG_URL, {
+      // A Streamed SOG loads by URL (its chunks are relative to lod-meta.json);
+      // a single lite .sog goes in as bytes, as in the Gallery.
+      const scene: HeroScene = nextSdk ? heroScene() : "full";
+      (window as Window & { __heroScene?: HeroScene }).__heroScene = scene;
+      const source = scene === "full" ? SOG_URL : await (await fetch(LITE_URLS[scene])).arrayBuffer();
+      if (!canvasRef.current) return;
+      const handle = addSplat(wall, canvasRef.current, source as never, {
         engine: "playcanvas",
         rig: "auto",
         orbit: true,
