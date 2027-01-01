@@ -1,5 +1,16 @@
 [
   {
+    "id": "displayxr-browser@v1.15.6",
+    "repo": "displayxr-browser",
+    "tag": "v1.15.6",
+    "title": "DisplayXR Browser v1.15.6",
+    "date": "2027-01-01",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.6",
+    "prerelease": false,
+    "featureLines": [],
+    "looksMechanical": true
+  },
+  {
     "id": "displayxr-browser@v1.15.5",
     "repo": "displayxr-browser",
     "tag": "v1.15.5",
@@ -178,17 +189,6 @@
       "A cause of picture tearing is fixed."
     ],
     "looksMechanical": false
-  },
-  {
-    "id": "displayxr-browser@v1.15.2",
-    "repo": "displayxr-browser",
-    "tag": "v1.15.2",
-    "title": "DisplayXR Browser v1.15.2",
-    "date": "2026-12-26",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.2",
-    "prerelease": false,
-    "featureLines": [],
-    "looksMechanical": true
   },
   {
     "id": "displayxr-demo-gaussiansplat@v1.32.2",
